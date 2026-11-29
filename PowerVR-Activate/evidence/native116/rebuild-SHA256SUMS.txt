@@ -1,0 +1,1 @@
+92a30946beecd97a8e75e5e3e1a061c23110aaca7579ccaace75d7f4f2998899  /home/alex/RG35XX/Work/PowerVR-Activate-build/module/hdmi_compat.ko

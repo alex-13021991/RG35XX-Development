@@ -1,0 +1,11 @@
+make: вход в каталог «/home/alex/RG35XX/Work/hdmi-compat/source/s500_kernel-rg35xx»
+
+  WARNING: Symbol version dump /home/alex/RG35XX/Work/hdmi-compat/source/s500_kernel-rg35xx/Module.symvers
+           is missing; modules will have no dependencies and modversions.
+
+  CC [M]  /home/alex/RG35XX/Work/hdmi-compat/module/hdmi_compat.o
+  Building modules, stage 2.
+  MODPOST 1 modules
+  CC      /home/alex/RG35XX/Work/hdmi-compat/module/hdmi_compat.mod.o
+  LD [M]  /home/alex/RG35XX/Work/hdmi-compat/module/hdmi_compat.ko
+make: выход из каталога «/home/alex/RG35XX/Work/hdmi-compat/source/s500_kernel-rg35xx»

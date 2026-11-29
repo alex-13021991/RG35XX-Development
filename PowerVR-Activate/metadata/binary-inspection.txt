@@ -1,0 +1,46 @@
+drm.ko
+
+String dump of section '.modinfo':
+  [     0]  parmtype=timestamp_monotonic:int
+  [    21]  parmtype=timestamp_precision_usec:int
+  [    47]  parmtype=vblankoffdelay:int
+  [    63]  parmtype=debug:int
+  [    76]  parm=timestamp_monotonic:Use monotonic timestamps
+  [    a8]  parm=timestamp_precision_usec:Max. error on timestamps [usecs]
+  [    e7]  parm=vblankoffdelay:Delay until vblank irq auto-disable [msecs]
+  [   127]  parm=debug:Enable debug output
+  [   146]  license=GPL and additional rights
+  [   168]  description=DRM shared core routines
+  [   18d]  author=Gareth Hughes, Leif Delgass, José Fonseca, Jon Smirl
+  [   1ca]  parm=edid_fixup:Minimum number of valid EDID header bytes (0-8, default 6)
+  [   215]  parmtype=edid_fixup:int
+  [   230]  depends=
+  [   239]  intree=Y
+  [   242]  vermagic=3.10.37 SMP preempt mod_unload ARMv7 p2v8 
+
+
+hdmi_compat.ko
+
+String dump of section '.modinfo':
+  [     0]  version=0.1
+  [     c]  description=Linux 3.10 HDMI AVI initializer compatibility export
+  [    4d]  license=Dual MIT/GPL
+  [    64]  srcversion=E94EC0E7DDF25E690775869
+  [    88]  depends=
+  [    91]  vermagic=3.10.37 SMP preempt mod_unload ARMv7 p2v8 
+
+
+pvrsrvkm.ko
+
+String dump of section '.modinfo':
+  [     0]  license=Dual MIT/GPL
+  [    15]  author=Imagination Technologies Ltd. <gpl-support@imgtec.com>
+  [    53]  license=Dual MIT/GPL
+  [    68]  author=Imagination Technologies Ltd. <gpl-support@imgtec.com>
+  [    a6]  license=Dual MIT/GPL
+  [    bb]  author=Imagination Technologies Ltd. <gpl-support@imgtec.com>
+  [    fc]  alias=of:N*T*Cactions,atm7039c-gpu*
+  [   120]  depends=drm
+  [   12c]  intree=Y
+  [   135]  vermagic=3.10.37 SMP preempt mod_unload ARMv7 p2v8 
+

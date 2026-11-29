@@ -1,0 +1,98 @@
+----------------------- Start -----------------------
+Try calling PVRSRVConnect with an invalid argument:
+ OK
+Call PVRSRVConnect with a valid argument:
+ OK
+Try calling PVRSRVEnumerateDevices with invalid puiNumDevices:
+ OK
+Get number of devices from PVRSRVEnumerateDevices:
+ OK
+.... Reported 1 devices
+.... Device Number  | Device Type
+            0000    | PVRSRV_DEVICE_ID_SGX
+Attempt to acquire device 0:
+ OK
+Getting SGX Client info
+ OK
+.... ui32ProcessID:360
+Display Class API: enumerate devices
+ OK
+PVRSRVEnumerateDeviceClass() returns 2 display device(s)
+ OK
+Attempt to create memory context for SGX:
+ OK
+Display Class API: open device
+ OK
+Display Class API: Get display info
+ OK
+.... Name:PowerVR OMAP Linux Display Driver
+.... MaxSwapChains:1
+.... MaxSwapChainBuffers:4
+.... MinSwapInterval:0
+.... MaxSwapInterval:1
+Display Class API: enumerate display formats
+ OK
+ OK
+.... Display format 0 - Pixelformat:1
+Display Class API: enumerate display dimensions
+ OK
+ OK
+.... Display dimensions 0 - ByteStride:1280 Width:640 Height:480
+Display Class API: get the system (primary) buffer
+ OK
+.... Shared heap 0 - HeapID:0x7000000 DevVAddr:0x10000000 Size:0xc1fff000 Attr:0x2014200
+.... Shared heap 1 - HeapID:0x7000001 DevVAddr:0xe2000000 Size:0xcfff000 Attr:0x2024200
+.... Shared heap 2 - HeapID:0x7000002 DevVAddr:0xf2000000 Size:0x7f000 Attr:0x2024200
+.... Shared heap 3 - HeapID:0x7000003 DevVAddr:0xf4000000 Size:0x4fff000 Attr:0x2024200
+.... Shared heap 4 - HeapID:0x7000004 DevVAddr:0xf9000000 Size:0x4fff000 Attr:0x2014200
+.... Shared heap 5 - HeapID:0x7000005 DevVAddr:0xfe000000 Size:0x1fff000 Attr:0x2014200
+.... Shared heap 6 - HeapID:0x7000006 DevVAddr:0xf0000000 Size:0x1fff000 Attr:0x2014200
+.... Shared heap 7 - HeapID:0x7000007 DevVAddr:0xf2400000 Size:0x1bff000 Attr:0x2014200
+.... Shared heap 8 - HeapID:0x7000008 DevVAddr:0xef000000 Size:0xfff000 Attr:0x2024200
+.... Shared heap 9 - HeapID:0x7000009 DevVAddr:0xd2000000 Size:0x0 Attr:0x2024200
+.... Shared heap 10 - HeapID:0x700000a DevVAddr:0xd2000000 Size:0xffff000 Attr:0x2014200
+.... Shared heap 11 - HeapID:0x700000c DevVAddr:0x100000 Size:0x7eff000 Attr:0x2014200
+Display Class API: map display surface to SGX
+ OK
+Misc Info API: Query the SGX features from host driver
+ OK
+.... SGX Host driver DDK version: 1.14.0.3625561
+Misc Info API: Query the SGX features from microkernel
+ OK
+.... Hardware core designer: 0, HW core revision: 1.1.5
+.... Hardware core ID: 119
+.... SGX microkernel DDK version: 1.14.0.3625561
+.... SGX microkernel software core ID: SGX 544, revision: 10105
+SGX microkernel build options
+.... DEBUG: disabled
+.... PDUMP: disabled
+.... PVRSRV_USSE_EDM_STATUS_DEBUG: disabled
+.... SUPPORT_HW_RECOVERY: disabled
+.... PVR_SECURE_HANDLES: enabled
+.... SGX_BYPASS_SYSTEM_CACHE: disabled
+.... SGX_DMS_AGE_ENABLE: disabled
+.... SGX_FAST_DPM_INIT: disabled
+.... SGX_FEATURE_WRITEBACK_DCU: disabled
+.... SGX_FEATURE_MP: enabled
+.... SGX_FEATURE_MP_CORE_COUNT: 1
+.... SGX_FEATURE_SYSTEM_CACHE: enabled
+.... SGX_SUPPORT_HWPROFILING: disabled
+.... SUPPORT_ACTIVE_POWER_MANAGEMENT: enabled
+.... SUPPORT_DISPLAYCONTROLLER_TILING: disabled
+.... SUPPORT_PERCONTEXT_PB: enabled
+.... SUPPORT_SGX_HWPERF: disabled
+.... SUPPORT_SGX_MMU_DUMMY_PAGE: disabled
+.... SUPPORT_SGX_PRIORITY_SCHEDULING: enabled
+SLCSize = 0, ClockSpeed = 400000000
+Display Class API: unmap display surface from SGX
+ OK
+Attempt to destroy memory context for SGX:
+ OK
+Display Class API: close the device
+ OK
+SGXReleaseClientInfo:
+ OK
+PVRSRVDisconnect:
+ OK
+---------------------End loop 1---------------------
+rc=0

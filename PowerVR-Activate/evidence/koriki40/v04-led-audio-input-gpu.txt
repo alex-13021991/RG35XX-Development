@@ -1,0 +1,57 @@
+PowerVR-GarlicOS-1.4.9 v0.4
+Charging
+GPIOs 0-131, owl-gpio-chip:
+ gpio-14  (gpio-keys-polled    ) in  lo
+ gpio-15  (gpio-keys-polled    ) in  lo
+ gpio-16  (gpio-keys-polled    ) in  lo
+ gpio-18  (inner_work_led_ctl  ) out lo
+ gpio-19  (gpio-keys-polled    ) in  lo
+ gpio-20  (gpio-keys-polled    ) in  lo
+ gpio-21  (inner_low_power_led_) out hi
+ gpio-22  (inner_charger_led_ct) out lo
+ gpio-23  (inner_otg_sw_ctl    ) out lo
+ gpio-25  (actions,atm7059tc-us) out lo
+ gpio-28  (earphone_dect       ) in  lo
+ gpio-35  (?                   ) in  hi
+ gpio-36  (?                   ) out hi
+ gpio-40  (speaker_en_gpios    ) out hi
+ gpio-41  (card_detect_gpio    ) in  lo
+ gpio-71  (gpio-keys-polled    ) in  hi
+ gpio-72  (gpio-keys-polled    ) in  hi
+ gpio-73  (gpio-keys-polled    ) in  hi
+ gpio-78  (inner_charger_led_ct) out lo
+ gpio-81  (earphone_dect_new   ) in  lo
+ gpio-84  (gpio-keys-polled    ) in  hi
+ gpio-85  (gpio-keys-polled    ) in  hi
+ gpio-86  (gpio-keys-polled    ) in  hi
+ gpio-87  (gpio-keys-polled    ) in  hi
+ gpio-88  (gpio-keys-polled    ) in  hi
+ gpio-89  (gpio-keys-polled    ) in  hi
+ gpio-90  (gpio-keys-polled    ) in  hi
+ gpio-91  (gpio-keys-polled    ) in  hi
+ gpio-92  (gpio-keys-polled    ) in  hi
+ gpio-93  (gpio-keys-polled    ) in  hi
+ gpio-95  (inner_otg_en_ctl    ) out lo
+ gpio-106 (inner_otg_id        ) in  lo
+ gpio-114 (gpio-keys-polled    ) in  hi
+ gpio-115 (gpio-keys-polled    ) in  hi
+ gpio-116 (gpio-keys-polled    ) in  hi
+ gpio-117 (gpio-keys-polled    ) in  hi
+
+GPIOs 241-247, platform/atc2603c-sgpio.0, atc2603c-sgpio-chip, can sleep:
+
+GPIOs 248-255, platform/atc2603c-gpio.0, atc260x-gpio-chip, can sleep:
+Linux localhost 3.10.37 #40 SMP PREEMPT Wed Dec 13 01:46:08 UTC 2023 armv7l GNU/Linux
+Gamepad REGISTERED
+Audio REGISTERED
+Version SGX_DDK_Linux_XOrg sgxddk MAIN@3625561 (release) omap_linux
+System Version String: SGX revision = 115
+crw-rw-rw-    1 0        1003     226,   0 Nov 29 12:19 /dev/dri/card0
+PowerVR READY
+gles_rc=0
+GL_VENDOR=Imagination Technologies
+GL_RENDERER=PowerVR SGX 544MP
+GL_VERSION=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+640x480 shader triangle: 300 frames, 57626 us total, 192 us/frame (offscreen, no vsync)
+center pixel=66,69,123,255 GL_error=0x0
+GLES TEST PASS

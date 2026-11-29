@@ -1,0 +1,4 @@
+Неподдерживаемая система. Нужны оригинальная RG35XX, GarlicOS 1.4.9 и родное ядро #116. Ничего не изменено.
+REJECT_RC=1
+
+Kernel, DTB, hardware modules, installed marker, hook and install.log unchanged.

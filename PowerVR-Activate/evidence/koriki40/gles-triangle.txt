@@ -1,0 +1,12 @@
+eglInitialize=1 EGL=1.4 error=0x3000
+EGL vendor=Imagination Technologies
+EGL version=1.4 build 1.14@3625561 (MAIN)
+EGL extensions=EGL_IMG_client_api_ogl EGL_KHR_image EGL_KHR_image_base EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_renderbuffer_image EGL_KHR_vg_parent_image EGL_IMG_cl_image EGL_KHR_fence_sync EGL_IMG_context_priority EGL_IMG_hibernate_process EGL_IMG_image_plane_attribs EGL_KHR_surfaceless_context EGL_KHR_wait_sync EGL_KHR_create_context 
+choose=1 configs=1 error=0x3000
+surface=0x156140 context=0x156d58 current=1 error=0x3000
+GL_VENDOR=Imagination Technologies
+GL_RENDERER=PowerVR SGX 544MP
+GL_VERSION=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+640x480 shader triangle: 300 frames, 61825 us total, 206 us/frame (offscreen, no vsync)
+center pixel=66,69,123,255 GL_error=0x0
+rc=0

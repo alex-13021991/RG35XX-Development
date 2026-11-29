@@ -1,0 +1,37 @@
+make: вход в каталог «/home/alex/RG35XX/Work/hdmi-compat/source/s500_kernel-rg35xx»
+  CHK     include/generated/uapi/linux/version.h
+  CHK     include/generated/utsrelease.h
+  HOSTCC  scripts/basic/fixdep
+  Generating include/generated/mach-types.h
+  CC      scripts/mod/empty.o
+  HOSTCC  scripts/mod/mk_elfconfig
+  HOSTCC  scripts/kallsyms
+  HOSTCC  scripts/dtc/checks.o
+  HOSTCC  scripts/conmakehash
+  HOSTCC  scripts/selinux/mdp/mdp
+  HOSTCC  scripts/selinux/genheaders/genheaders
+  HOSTCC  scripts/dtc/data.o
+  CC      scripts/mod/devicetable-offsets.s
+  HOSTCC  scripts/dtc/dtc-lexer.lex.o
+  CC      kernel/bounds.s
+  HOSTCC  scripts/dtc/dtc-parser.tab.o
+  GEN     include/generated/bounds.h
+  CC      arch/arm/kernel/asm-offsets.s
+  GEN     scripts/mod/devicetable-offsets.h
+  HOSTCC  scripts/dtc/dtc.o
+  HOSTCC  scripts/dtc/flattree.o
+  HOSTCC  scripts/dtc/fstree.o
+  GEN     include/generated/asm-offsets.h
+  CALL    scripts/checksyscalls.sh
+  HOSTCC  scripts/dtc/livetree.o
+  HOSTCC  scripts/sortextable
+  HOSTCC  scripts/dtc/srcpos.o
+  MKELF   scripts/mod/elfconfig.h
+  HOSTCC  scripts/mod/file2alias.o
+  HOSTCC  scripts/dtc/treesource.o
+  HOSTCC  scripts/dtc/util.o
+  HOSTCC  scripts/mod/modpost.o
+  HOSTCC  scripts/mod/sumversion.o
+  HOSTLD  scripts/dtc/dtc
+  HOSTLD  scripts/mod/modpost
+make: выход из каталога «/home/alex/RG35XX/Work/hdmi-compat/source/s500_kernel-rg35xx»

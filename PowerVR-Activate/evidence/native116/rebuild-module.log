@@ -1,0 +1,11 @@
+make: вход в каталог «/home/alex/RG35XX/Work/PowerVR-Activate-build/s500_kernel-81cc77b59250341b9abe90ed4188cde7b7aa1eeb»
+
+  WARNING: Symbol version dump /home/alex/RG35XX/Work/PowerVR-Activate-build/s500_kernel-81cc77b59250341b9abe90ed4188cde7b7aa1eeb/Module.symvers
+           is missing; modules will have no dependencies and modversions.
+
+  CC [M]  /home/alex/RG35XX/Work/PowerVR-Activate-build/module/hdmi_compat.o
+  Building modules, stage 2.
+  MODPOST 1 modules
+  CC      /home/alex/RG35XX/Work/PowerVR-Activate-build/module/hdmi_compat.mod.o
+  LD [M]  /home/alex/RG35XX/Work/PowerVR-Activate-build/module/hdmi_compat.ko
+make: выход из каталога «/home/alex/RG35XX/Work/PowerVR-Activate-build/s500_kernel-81cc77b59250341b9abe90ed4188cde7b7aa1eeb»

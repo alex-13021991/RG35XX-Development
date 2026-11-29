@@ -1,0 +1,23 @@
+*.md text eol=lf
+*.txt text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.json text eol=lf
+*.ko binary
+*.zip binary
+*.gz binary
+fdt-enable binary
+audio-test binary
+SHA256SUMS text eol=lf
+PAYLOAD-SHA256SUMS text eol=lf
+variants/** -text !eol
+evidence/** -text !eol
+licenses/** -text !eol
+
+# Keep captured logs, third-party licenses and frozen release contents verbatim.
+evidence/** -whitespace
+variants/** -whitespace
+licenses/** -whitespace
+metadata/binary-inspection.txt -whitespace

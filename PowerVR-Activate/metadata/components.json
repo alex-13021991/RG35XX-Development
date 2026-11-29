@@ -1,0 +1,510 @@
+{
+  "schema": 1,
+  "prepared_date": "2026-11-29",
+  "device": "Anbernic RG35XX original",
+  "stock_kernel_sha256": "1942cdac2445802d39415f7abbe50a70952fc0f350c99cc2f6878464183e8e8f",
+  "koriki_release_url": "https://github.com/rg35xx-cfw/Koriki/releases/tag/koriki_rg35xx_v1.0.2_update",
+  "variants": {
+    "native116": {
+      "release_file": "variants/native116/PowerVR-GarlicOS-1.4.9-RG35XX-native116-v0.5.zip",
+      "release_sha256": "eba857899a5d2bec856edd6518672fb6d379214c34b1f0591339b3db257e0290",
+      "kernel_policy": "read-only stock #116 check; no uImage in archive",
+      "modules": {
+        "drm.ko": {
+          "size": 958136,
+          "sha256": "bf016ea3266e5a2e964d86f863f6c598b3b0487dfe00af23d4708efa48fb061c"
+        },
+        "hdmi_compat.ko": {
+          "size": 26276,
+          "sha256": "b6293e0e49abb3146e6f67bea5fd07cf6a2b21a8f1b3bf90633d1ef0722931eb"
+        },
+        "pvrsrvkm.ko": {
+          "size": 1349300,
+          "sha256": "b54eee5ed5cc8a4b1c1d9072f7fcde3524a21f3620c847e7a35669806c1a3077"
+        }
+      },
+      "runtime": {
+        "gles-probe": {
+          "size": 10480,
+          "sha256": "03f874d617990aa31752e0c279bdd8235bc3dd54d0636e3a622e8699d589d1cc"
+        },
+        "ld-linux-armhf.so.3": {
+          "size": 169952,
+          "sha256": "8c003c2a2352bd7c4c9eeee7cb9cd275af3f5afd53c17e26e284225bc91b9100"
+        },
+        "libEGL.so": {
+          "size": 6360,
+          "sha256": "067d0c32c19ae5768cee4229e3b0142b7226105d038031eb0b836991c32499f4"
+        },
+        "libEGL.so.1": {
+          "size": 6360,
+          "sha256": "067d0c32c19ae5768cee4229e3b0142b7226105d038031eb0b836991c32499f4"
+        },
+        "libEGL.so.1.14.3625561": {
+          "size": 6360,
+          "sha256": "067d0c32c19ae5768cee4229e3b0142b7226105d038031eb0b836991c32499f4"
+        },
+        "libGLES_CM.so": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLES_CM.so.1": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLES_CM.so.1.14.3625561": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLESv1_CM.so": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLESv1_CM.so.1": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLESv2.so": {
+          "size": 408716,
+          "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326"
+        },
+        "libGLESv2.so.1": {
+          "size": 408716,
+          "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326"
+        },
+        "libGLESv2.so.1.14.3625561": {
+          "size": 408716,
+          "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326"
+        },
+        "libGLESv2.so.2": {
+          "size": 408716,
+          "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326"
+        },
+        "libIMGegl.so": {
+          "size": 71668,
+          "sha256": "8ca774e28092330b12949b5269efecc2e0f12de7aadf25a6c91b683de34a8e85"
+        },
+        "libIMGegl.so.1": {
+          "size": 71668,
+          "sha256": "8ca774e28092330b12949b5269efecc2e0f12de7aadf25a6c91b683de34a8e85"
+        },
+        "libIMGegl.so.1.14.3625561": {
+          "size": 71668,
+          "sha256": "8ca774e28092330b12949b5269efecc2e0f12de7aadf25a6c91b683de34a8e85"
+        },
+        "libc.so.6": {
+          "size": 1278112,
+          "sha256": "d95eab9d00ddf1f00832089aa899840089429b6c0ced491491629b61c311b86f"
+        },
+        "libdl.so.2": {
+          "size": 5368,
+          "sha256": "e89e3409aac75ee02cfdbe20f2e782cfa6c9ca4c4c6199dc571ac1977b1cbd38"
+        },
+        "libdrm.so.2": {
+          "size": 40844,
+          "sha256": "070b34fbd7b71de64c4cbfb1bcbed530ef185913320cbd35544674236e3ec2c6"
+        },
+        "libgcc_s.so.1": {
+          "size": 120300,
+          "sha256": "5f74b4dcea180cfc1b611ff0c4d93a203f4d48055542c443fa20112318f9f9fe"
+        },
+        "libglslcompiler.so": {
+          "size": 212432,
+          "sha256": "56d31eb497126c6cfd5fd9d0c0fa783dc570d863638989cdf697915c33c2e050"
+        },
+        "libglslcompiler.so.1": {
+          "size": 212432,
+          "sha256": "56d31eb497126c6cfd5fd9d0c0fa783dc570d863638989cdf697915c33c2e050"
+        },
+        "libglslcompiler.so.1.14.3625561": {
+          "size": 212432,
+          "sha256": "56d31eb497126c6cfd5fd9d0c0fa783dc570d863638989cdf697915c33c2e050"
+        },
+        "libm.so.6": {
+          "size": 263424,
+          "sha256": "84dfaa59213cb78074ffdef436db59a73bee910a8d07935d843c7afcde5016c1"
+        },
+        "libpthread.so.0": {
+          "size": 7544,
+          "sha256": "33a11f50e025624f530dddcaaba576d33803eeedb8c2afc3414afe99b93f18fc"
+        },
+        "libpvr2d.so": {
+          "size": 20560,
+          "sha256": "e906e624c4bf2e9e28f53cdfe624a6cf99fe25282d080dab01c1bc4a001374f0"
+        },
+        "libpvr2d.so.1": {
+          "size": 20560,
+          "sha256": "e906e624c4bf2e9e28f53cdfe624a6cf99fe25282d080dab01c1bc4a001374f0"
+        },
+        "libpvr2d.so.1.14.3625561": {
+          "size": 20560,
+          "sha256": "e906e624c4bf2e9e28f53cdfe624a6cf99fe25282d080dab01c1bc4a001374f0"
+        },
+        "libpvrPVR2D_BLITWSEGL.so": {
+          "size": 5084,
+          "sha256": "48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5"
+        },
+        "libpvrPVR2D_BLITWSEGL.so.1": {
+          "size": 5084,
+          "sha256": "48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5"
+        },
+        "libpvrPVR2D_BLITWSEGL.so.1.14.3625561": {
+          "size": 5084,
+          "sha256": "48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5"
+        },
+        "libpvrPVR2D_DRIWSEGL.so": {
+          "size": 16208,
+          "sha256": "2a44af1c9b413d57a6a0548da14151f0f3c4c505d0e0deee92fccd953a43dbea"
+        },
+        "libpvrPVR2D_DRIWSEGL.so.1": {
+          "size": 16208,
+          "sha256": "2a44af1c9b413d57a6a0548da14151f0f3c4c505d0e0deee92fccd953a43dbea"
+        },
+        "libpvrPVR2D_DRIWSEGL.so.1.14.3625561": {
+          "size": 16208,
+          "sha256": "2a44af1c9b413d57a6a0548da14151f0f3c4c505d0e0deee92fccd953a43dbea"
+        },
+        "libpvrPVR2D_FLIPWSEGL.so": {
+          "size": 5980,
+          "sha256": "5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942"
+        },
+        "libpvrPVR2D_FLIPWSEGL.so.1": {
+          "size": 5980,
+          "sha256": "5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942"
+        },
+        "libpvrPVR2D_FLIPWSEGL.so.1.14.3625561": {
+          "size": 5980,
+          "sha256": "5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942"
+        },
+        "libpvrPVR2D_FRONTWSEGL.so": {
+          "size": 5372,
+          "sha256": "d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538"
+        },
+        "libpvrPVR2D_FRONTWSEGL.so.1": {
+          "size": 5372,
+          "sha256": "d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538"
+        },
+        "libpvrPVR2D_FRONTWSEGL.so.1.14.3625561": {
+          "size": 5372,
+          "sha256": "d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538"
+        },
+        "libpvrPVR2D_LINUXFBWSEGL.so": {
+          "size": 5312,
+          "sha256": "6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8"
+        },
+        "libpvrPVR2D_LINUXFBWSEGL.so.1": {
+          "size": 5312,
+          "sha256": "6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8"
+        },
+        "libpvrPVR2D_LINUXFBWSEGL.so.1.14.3625561": {
+          "size": 5312,
+          "sha256": "6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8"
+        },
+        "librt.so.1": {
+          "size": 5420,
+          "sha256": "7cdea1e9f92bbf325e8c71920484855db94c7d08b83047ca8b89e0f29506ed04"
+        },
+        "libsrv_init.so": {
+          "size": 92464,
+          "sha256": "00f145158e5d8a45181f9e55577412cfa59832949db3302936aab8837e528b17"
+        },
+        "libsrv_init.so.1": {
+          "size": 92464,
+          "sha256": "00f145158e5d8a45181f9e55577412cfa59832949db3302936aab8837e528b17"
+        },
+        "libsrv_init.so.1.14.3625561": {
+          "size": 92464,
+          "sha256": "00f145158e5d8a45181f9e55577412cfa59832949db3302936aab8837e528b17"
+        },
+        "libsrv_um.so": {
+          "size": 182088,
+          "sha256": "1d31c289c5fca4a5ddc82317a63ae22b516356afb7ccdf7fdac9048b7c78e608"
+        },
+        "libsrv_um.so.1": {
+          "size": 182088,
+          "sha256": "1d31c289c5fca4a5ddc82317a63ae22b516356afb7ccdf7fdac9048b7c78e608"
+        },
+        "libsrv_um.so.1.14.3625561": {
+          "size": 182088,
+          "sha256": "1d31c289c5fca4a5ddc82317a63ae22b516356afb7ccdf7fdac9048b7c78e608"
+        },
+        "libusc.so": {
+          "size": 975752,
+          "sha256": "460e1e92c4261fd4df28358349e49dd17df5c74ead21e21d04bd7c42c8375d7e"
+        },
+        "libusc.so.1": {
+          "size": 975752,
+          "sha256": "460e1e92c4261fd4df28358349e49dd17df5c74ead21e21d04bd7c42c8375d7e"
+        },
+        "libusc.so.1.14.3625561": {
+          "size": 975752,
+          "sha256": "460e1e92c4261fd4df28358349e49dd17df5c74ead21e21d04bd7c42c8375d7e"
+        },
+        "pvrsrvctl": {
+          "size": 6708,
+          "sha256": "b971f325fe7a49639e36c3fe2c46d1ce418e3a2aefdedbfd4489cfb1093bddbc"
+        },
+        "services_test": {
+          "size": 10756,
+          "sha256": "61797af828f4576a8af29e3571f52a747b79f6e104bc554b0298e4c90d375999"
+        },
+        "sgx_init_test": {
+          "size": 11596,
+          "sha256": "5bc63c75860e91b317b05b9f340300898787214da249d9d17287c16a6b3e11b4"
+        }
+      }
+    },
+    "koriki40": {
+      "release_file": "variants/koriki40/PowerVR-GarlicOS-1.4.9-RG35XX-v0.4.zip",
+      "release_sha256": "d8932a43f086cd1e5e63306c64b948fd11ac4381c24eda7521172e3df964cc7b",
+      "kernel_policy": "replaces kernel with Koriki #40",
+      "modules": {
+        "drm.ko": {
+          "size": 958136,
+          "sha256": "bf016ea3266e5a2e964d86f863f6c598b3b0487dfe00af23d4708efa48fb061c"
+        },
+        "pvrsrvkm.ko": {
+          "size": 1349300,
+          "sha256": "b54eee5ed5cc8a4b1c1d9072f7fcde3524a21f3620c847e7a35669806c1a3077"
+        }
+      },
+      "runtime": {
+        "gles-probe": {
+          "size": 10480,
+          "sha256": "03f874d617990aa31752e0c279bdd8235bc3dd54d0636e3a622e8699d589d1cc"
+        },
+        "ld-linux-armhf.so.3": {
+          "size": 169952,
+          "sha256": "8c003c2a2352bd7c4c9eeee7cb9cd275af3f5afd53c17e26e284225bc91b9100"
+        },
+        "libEGL.so": {
+          "size": 6360,
+          "sha256": "067d0c32c19ae5768cee4229e3b0142b7226105d038031eb0b836991c32499f4"
+        },
+        "libEGL.so.1": {
+          "size": 6360,
+          "sha256": "067d0c32c19ae5768cee4229e3b0142b7226105d038031eb0b836991c32499f4"
+        },
+        "libEGL.so.1.14.3625561": {
+          "size": 6360,
+          "sha256": "067d0c32c19ae5768cee4229e3b0142b7226105d038031eb0b836991c32499f4"
+        },
+        "libGLES_CM.so": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLES_CM.so.1": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLES_CM.so.1.14.3625561": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLESv1_CM.so": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLESv1_CM.so.1": {
+          "size": 402316,
+          "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b"
+        },
+        "libGLESv2.so": {
+          "size": 408716,
+          "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326"
+        },
+        "libGLESv2.so.1": {
+          "size": 408716,
+          "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326"
+        },
+        "libGLESv2.so.1.14.3625561": {
+          "size": 408716,
+          "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326"
+        },
+        "libGLESv2.so.2": {
+          "size": 408716,
+          "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326"
+        },
+        "libIMGegl.so": {
+          "size": 71668,
+          "sha256": "8ca774e28092330b12949b5269efecc2e0f12de7aadf25a6c91b683de34a8e85"
+        },
+        "libIMGegl.so.1": {
+          "size": 71668,
+          "sha256": "8ca774e28092330b12949b5269efecc2e0f12de7aadf25a6c91b683de34a8e85"
+        },
+        "libIMGegl.so.1.14.3625561": {
+          "size": 71668,
+          "sha256": "8ca774e28092330b12949b5269efecc2e0f12de7aadf25a6c91b683de34a8e85"
+        },
+        "libc.so.6": {
+          "size": 1278112,
+          "sha256": "d95eab9d00ddf1f00832089aa899840089429b6c0ced491491629b61c311b86f"
+        },
+        "libdl.so.2": {
+          "size": 5368,
+          "sha256": "e89e3409aac75ee02cfdbe20f2e782cfa6c9ca4c4c6199dc571ac1977b1cbd38"
+        },
+        "libdrm.so.2": {
+          "size": 40844,
+          "sha256": "070b34fbd7b71de64c4cbfb1bcbed530ef185913320cbd35544674236e3ec2c6"
+        },
+        "libgcc_s.so.1": {
+          "size": 120300,
+          "sha256": "5f74b4dcea180cfc1b611ff0c4d93a203f4d48055542c443fa20112318f9f9fe"
+        },
+        "libglslcompiler.so": {
+          "size": 212432,
+          "sha256": "56d31eb497126c6cfd5fd9d0c0fa783dc570d863638989cdf697915c33c2e050"
+        },
+        "libglslcompiler.so.1": {
+          "size": 212432,
+          "sha256": "56d31eb497126c6cfd5fd9d0c0fa783dc570d863638989cdf697915c33c2e050"
+        },
+        "libglslcompiler.so.1.14.3625561": {
+          "size": 212432,
+          "sha256": "56d31eb497126c6cfd5fd9d0c0fa783dc570d863638989cdf697915c33c2e050"
+        },
+        "libm.so.6": {
+          "size": 263424,
+          "sha256": "84dfaa59213cb78074ffdef436db59a73bee910a8d07935d843c7afcde5016c1"
+        },
+        "libpthread.so.0": {
+          "size": 7544,
+          "sha256": "33a11f50e025624f530dddcaaba576d33803eeedb8c2afc3414afe99b93f18fc"
+        },
+        "libpvr2d.so": {
+          "size": 20560,
+          "sha256": "e906e624c4bf2e9e28f53cdfe624a6cf99fe25282d080dab01c1bc4a001374f0"
+        },
+        "libpvr2d.so.1": {
+          "size": 20560,
+          "sha256": "e906e624c4bf2e9e28f53cdfe624a6cf99fe25282d080dab01c1bc4a001374f0"
+        },
+        "libpvr2d.so.1.14.3625561": {
+          "size": 20560,
+          "sha256": "e906e624c4bf2e9e28f53cdfe624a6cf99fe25282d080dab01c1bc4a001374f0"
+        },
+        "libpvrPVR2D_BLITWSEGL.so": {
+          "size": 5084,
+          "sha256": "48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5"
+        },
+        "libpvrPVR2D_BLITWSEGL.so.1": {
+          "size": 5084,
+          "sha256": "48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5"
+        },
+        "libpvrPVR2D_BLITWSEGL.so.1.14.3625561": {
+          "size": 5084,
+          "sha256": "48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5"
+        },
+        "libpvrPVR2D_DRIWSEGL.so": {
+          "size": 16208,
+          "sha256": "2a44af1c9b413d57a6a0548da14151f0f3c4c505d0e0deee92fccd953a43dbea"
+        },
+        "libpvrPVR2D_DRIWSEGL.so.1": {
+          "size": 16208,
+          "sha256": "2a44af1c9b413d57a6a0548da14151f0f3c4c505d0e0deee92fccd953a43dbea"
+        },
+        "libpvrPVR2D_DRIWSEGL.so.1.14.3625561": {
+          "size": 16208,
+          "sha256": "2a44af1c9b413d57a6a0548da14151f0f3c4c505d0e0deee92fccd953a43dbea"
+        },
+        "libpvrPVR2D_FLIPWSEGL.so": {
+          "size": 5980,
+          "sha256": "5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942"
+        },
+        "libpvrPVR2D_FLIPWSEGL.so.1": {
+          "size": 5980,
+          "sha256": "5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942"
+        },
+        "libpvrPVR2D_FLIPWSEGL.so.1.14.3625561": {
+          "size": 5980,
+          "sha256": "5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942"
+        },
+        "libpvrPVR2D_FRONTWSEGL.so": {
+          "size": 5372,
+          "sha256": "d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538"
+        },
+        "libpvrPVR2D_FRONTWSEGL.so.1": {
+          "size": 5372,
+          "sha256": "d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538"
+        },
+        "libpvrPVR2D_FRONTWSEGL.so.1.14.3625561": {
+          "size": 5372,
+          "sha256": "d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538"
+        },
+        "libpvrPVR2D_LINUXFBWSEGL.so": {
+          "size": 5312,
+          "sha256": "6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8"
+        },
+        "libpvrPVR2D_LINUXFBWSEGL.so.1": {
+          "size": 5312,
+          "sha256": "6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8"
+        },
+        "libpvrPVR2D_LINUXFBWSEGL.so.1.14.3625561": {
+          "size": 5312,
+          "sha256": "6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8"
+        },
+        "librt.so.1": {
+          "size": 5420,
+          "sha256": "7cdea1e9f92bbf325e8c71920484855db94c7d08b83047ca8b89e0f29506ed04"
+        },
+        "libsrv_init.so": {
+          "size": 92464,
+          "sha256": "00f145158e5d8a45181f9e55577412cfa59832949db3302936aab8837e528b17"
+        },
+        "libsrv_init.so.1": {
+          "size": 92464,
+          "sha256": "00f145158e5d8a45181f9e55577412cfa59832949db3302936aab8837e528b17"
+        },
+        "libsrv_init.so.1.14.3625561": {
+          "size": 92464,
+          "sha256": "00f145158e5d8a45181f9e55577412cfa59832949db3302936aab8837e528b17"
+        },
+        "libsrv_um.so": {
+          "size": 182088,
+          "sha256": "1d31c289c5fca4a5ddc82317a63ae22b516356afb7ccdf7fdac9048b7c78e608"
+        },
+        "libsrv_um.so.1": {
+          "size": 182088,
+          "sha256": "1d31c289c5fca4a5ddc82317a63ae22b516356afb7ccdf7fdac9048b7c78e608"
+        },
+        "libsrv_um.so.1.14.3625561": {
+          "size": 182088,
+          "sha256": "1d31c289c5fca4a5ddc82317a63ae22b516356afb7ccdf7fdac9048b7c78e608"
+        },
+        "libusc.so": {
+          "size": 975752,
+          "sha256": "460e1e92c4261fd4df28358349e49dd17df5c74ead21e21d04bd7c42c8375d7e"
+        },
+        "libusc.so.1": {
+          "size": 975752,
+          "sha256": "460e1e92c4261fd4df28358349e49dd17df5c74ead21e21d04bd7c42c8375d7e"
+        },
+        "libusc.so.1.14.3625561": {
+          "size": 975752,
+          "sha256": "460e1e92c4261fd4df28358349e49dd17df5c74ead21e21d04bd7c42c8375d7e"
+        },
+        "pvrsrvctl": {
+          "size": 6708,
+          "sha256": "b971f325fe7a49639e36c3fe2c46d1ce418e3a2aefdedbfd4489cfb1093bddbc"
+        },
+        "services_test": {
+          "size": 10756,
+          "sha256": "61797af828f4576a8af29e3571f52a747b79f6e104bc554b0298e4c90d375999"
+        },
+        "sgx_init_test": {
+          "size": 11596,
+          "sha256": "5bc63c75860e91b317b05b9f340300898787214da249d9d17287c16a6b3e11b4"
+        }
+      },
+      "uImage_sha256": "492a854dce5f924a3b80128b6a4eebf3554da98d24f4e2978779508da299d93f"
+    }
+  },
+  "libdrm_upstream": {
+    "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+    "path": "v2/usr/local/XSGX/lib/libdrm.so.2.4.0",
+    "git_blob": "d69aec3a446ffce41391a299e42fe615b2c0a791",
+    "sha256": "070b34fbd7b71de64c4cbfb1bcbed530ef185913320cbd35544674236e3ec2c6"
+  }
+}
