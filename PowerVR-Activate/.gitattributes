@@ -21,3 +21,7 @@ evidence/** -whitespace
 variants/** -whitespace
 licenses/** -whitespace
 metadata/binary-inspection.txt -whitespace
+
+# Preserve tested prebuilt bytes.
+binaries/native116/** -text !eol
+binaries/ELF-REPORTS.txt -text !eol -whitespace

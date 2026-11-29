@@ -1,0 +1,74 @@
+{
+  "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+  "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+  "files": {
+    "v2/libEGL.so": {
+      "git_blob": "297c5ad14399772cf3c455f370501d0134ababed",
+      "sha256": "aabc0596fdce3f7b45622bfd5f98845c3951d81c329d5c94acce56fa90c00483"
+    },
+    "v2/libGLES_CM.so": {
+      "git_blob": "141d51bc8d001d51946ed8cca160c4e4da2fe1dd",
+      "sha256": "346fcf7ebe2c9ddfef2ae2f05a11621152487fe55f831c18cbf1fc7c0bc8bcfa"
+    },
+    "v2/libGLESv2.so": {
+      "git_blob": "55132c3afb0427d793e56b056f15464bf27875d7",
+      "sha256": "543bb2823097cab535e2b7443c224ad60e409df83448bf905da372c2cd11819e"
+    },
+    "v2/libIMGegl.so": {
+      "git_blob": "ca0ec940ff002a3b8e533c07a0499972aec74e02",
+      "sha256": "59da5e1cf95f1d7a481015c429069ab97ea84652df048dea423c61629af9d324"
+    },
+    "v2/libglslcompiler.so": {
+      "git_blob": "8059867c186cf189540f026c2a2463b1652b29c5",
+      "sha256": "55946f7d231c839aabb7852e674ce58f24b095e5706466e4fc85ef25682e1c2a"
+    },
+    "v2/libpvr2d.so": {
+      "git_blob": "1b4032849c3500a650b27f56a001de5a51329c47",
+      "sha256": "7799ec4d7e6cb3db5429f49c90555e63c0b286826bdfead5cfae486e97749b74"
+    },
+    "v2/libpvrPVR2D_BLITWSEGL.so": {
+      "git_blob": "21c38c8c431bec8a0c40456c8f097105684801e6",
+      "sha256": "fc0526ebdbe952620880cd5c6d4c3cd7095f4fb4578c209780f61384f998b1ad"
+    },
+    "v2/libpvrPVR2D_DRIWSEGL.so": {
+      "git_blob": "0947e9b29941035707e4ae4f944282b3ba52393b",
+      "sha256": "3dfd09ac14445ae94051d63e2368026649eabf79031477d6856a9b6eb705fd41"
+    },
+    "v2/libpvrPVR2D_FLIPWSEGL.so": {
+      "git_blob": "4f705e558d3db9c64415c190aefc778307a2122f",
+      "sha256": "dfb4f224b77cd422b97f9efe2753b63fa7d8bf1b5eb002b82ac33663c3df48f9"
+    },
+    "v2/libpvrPVR2D_FRONTWSEGL.so": {
+      "git_blob": "8b9d75e81461610f8d82dbc7acf96398c1ce108d",
+      "sha256": "dc68bb6dcc8b5bba5d1a8d11ec6da7744d8fe47c72f8c785927400b6b36c8bb7"
+    },
+    "v2/libpvrPVR2D_LINUXFBWSEGL.so": {
+      "git_blob": "fc600be6f293e56695e3504e4ef8d76e40295341",
+      "sha256": "77734bd40f7b0390e14757bfbc5d0acd1690fe8f7ed436a351c5e5bc6e377996"
+    },
+    "v2/libsrv_init.so": {
+      "git_blob": "d4f2bed0fc38a84cf6fbaf879cd1558d29636616",
+      "sha256": "e209f3dda4b79c11cd46eda6731def2fe525685aff13f2c38d32fca2a0a78f5d"
+    },
+    "v2/libsrv_um.so": {
+      "git_blob": "8a46d1a375c2373a291438f6efdaf7d7184ae113",
+      "sha256": "4053c55e67cbe49e56efe06bdc6b1716be6d01f4ca82bb9599c70659e8aa65f7"
+    },
+    "v2/libusc.so": {
+      "git_blob": "93c3ade51eb8d91ec4a394561646d88516308b0e",
+      "sha256": "612a7df461723f0e1535653ba60da357758f0109dfff1dd75aa5ac0fe1a4ebbe"
+    },
+    "v2/pvrsrvctl": {
+      "git_blob": "572a940216debf49abba982b37fdb485c8ea5645",
+      "sha256": "c3c5b0a9dcfd2f0b5c6b24a50b3dd91ce5573c9c5e4187667fa31af00f4329e2"
+    },
+    "v2/services_test": {
+      "git_blob": "687804dd166fb41235e7248b2d2815c012df6292",
+      "sha256": "9d081d0dd8a09505d86f677def3934cc23f777c914526751659a7fd01a7b8af1"
+    },
+    "v2/sgx_init_test": {
+      "git_blob": "b76f2405c3f02db70a122b950bb4e0a07f99c0eb",
+      "sha256": "d5be5535e67ca80e6fb88aea00cc5519df7fc5db06158738243ee909defb854c"
+    }
+  }
+}

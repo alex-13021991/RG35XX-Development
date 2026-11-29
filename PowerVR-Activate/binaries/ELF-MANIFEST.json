@@ -1,0 +1,3939 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "method": "ELF .comment, DW_AT_producer, embedded GNU CC banner; optional exact SHF_ALLOC comparison to upstream reference",
+  "readelf": "GNU readelf (GNU Binutils for Ubuntu) 2.42",
+  "files": [
+    {
+      "path": "modules/drm.ko",
+      "size": 958136,
+      "sha256": "bf016ea3266e5a2e964d86f863f6c598b3b0487dfe00af23d4708efa48fb061c",
+      "build_id": [
+        "ce7fd688afeac603c83c7ab0a9704f6309767fab"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [],
+      "soname": [],
+      "needed": [],
+      "compiler_comment": [
+        "GCC: (Linaro GCC 4.9-2017.01) 4.9.4"
+      ],
+      "compiler_banner": [],
+      "dwarf_producers": [
+        "DW_AT_producer    : (indirect string, offset: 0x106d8): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x110ed): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x124d3): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x1417a): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x15aa6): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x161e0): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x16848): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x17e1e): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x1926a): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x1aa7f): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x1bfa2): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x1caf): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x1f2ef): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x21f86): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x24bf3): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x25e): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x266cc): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x26d01): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x28155): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x299e6): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x2b99a): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x2ce2d): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x2debb): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x356f): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x4a97): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x50e5): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x6421): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x7c17): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x88e): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x95cc): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0xbcba): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0xd2dd): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0xe848): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack"
+      ],
+      "compiler_confidence": "direct ELF evidence",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              REL (Relocatable file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000000, Version5 EABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [
+        "parmtype=timestamp_monotonic:int",
+        "parmtype=timestamp_precision_usec:int",
+        "parmtype=vblankoffdelay:int",
+        "parmtype=debug:int",
+        "parm=timestamp_monotonic:Use monotonic timestamps",
+        "parm=timestamp_precision_usec:Max. error on timestamps [usecs]",
+        "parm=vblankoffdelay:Delay until vblank irq auto-disable [msecs]",
+        "parm=debug:Enable debug output",
+        "license=GPL and additional rights",
+        "description=DRM shared core routines",
+        "author=Gareth Hughes, Leif Delgass, José Fonseca, Jon Smirl",
+        "parm=edid_fixup:Minimum number of valid EDID header bytes (0-8, default 6)",
+        "parmtype=edid_fixup:int",
+        "depends=",
+        "intree=Y",
+        "vermagic=3.10.37 SMP preempt mod_unload ARMv7 p2v8"
+      ],
+      "version_banners": []
+    },
+    {
+      "path": "modules/hdmi_compat.ko",
+      "size": 26276,
+      "sha256": "b6293e0e49abb3146e6f67bea5fd07cf6a2b21a8f1b3bf90633d1ef0722931eb",
+      "build_id": [
+        "cdb6d60c58874f528ffdc2ae6ea694da3e438814"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [],
+      "soname": [],
+      "needed": [],
+      "compiler_comment": [
+        "GCC: (Buildroot 2018.02.9) 7.3.0"
+      ],
+      "compiler_banner": [],
+      "dwarf_producers": [
+        "DW_AT_producer    : (indirect string, offset: 0x13e4): GNU C11 7.3.0 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0xd81): GNU C11 7.3.0 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack"
+      ],
+      "compiler_confidence": "direct ELF evidence",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              REL (Relocatable file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000000, Version5 EABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [
+        "version=0.1",
+        "description=Linux 3.10 HDMI AVI initializer compatibility export",
+        "license=Dual MIT/GPL",
+        "srcversion=E94EC0E7DDF25E690775869",
+        "depends=",
+        "vermagic=3.10.37 SMP preempt mod_unload ARMv7 p2v8"
+      ],
+      "version_banners": []
+    },
+    {
+      "path": "modules/pvrsrvkm.ko",
+      "size": 1349300,
+      "sha256": "b54eee5ed5cc8a4b1c1d9072f7fcde3524a21f3620c847e7a35669806c1a3077",
+      "build_id": [
+        "bbd30e10ddd3837569f47c94f5373bbb3b176a8d"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [],
+      "soname": [],
+      "needed": [],
+      "compiler_comment": [
+        "GCC: (Linaro GCC 4.9-2017.01) 4.9.4"
+      ],
+      "compiler_banner": [],
+      "dwarf_producers": [
+        "DW_AT_producer    : (indirect string, offset: 0x111cc): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x14041): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x1519a): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x17757): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x1a98f): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x1e03b): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x21739): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x24dbf): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x25544): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x278cd): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x29c76): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x2a149): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x2a8b5): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x2d41c): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x3133b): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x337e1): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x3512): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x35e99): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x39a64): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x3cf3e): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x433b3): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x450da): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x4755): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x47b52): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x4914b): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x4afea): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x4e208): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x51d04): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x5608a): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x56e9a): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x59155): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x5aaab): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x5cf5c): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x5f06b): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x612d8): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x63d17): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x67580): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x699d9): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x6cab0): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x6ea04): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0x730e): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0xa823): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0xb6e9): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0xce08): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack",
+        "DW_AT_producer    : (indirect string, offset: 0xf7f8): GNU C 4.9.4 -mlittle-endian -mabi=aapcs-linux -mno-thumb-interwork -marm -march=armv7-a -mfloat-abi=soft -mtune=cortex-a9 -mfpu=vfpv3-d16 -mtls-dialect=gnu -g -O2 -fno-strict-aliasing -fno-common -fno-delete-null-pointer-checks -fno-dwarf2-cfi-asm -funwind-tables -fno-stack-protector -fomit-frame-pointer -femit-struct-debug-baseonly -fno-var-tracking -fno-strict-overflow -fconserve-stack"
+      ],
+      "compiler_confidence": "direct ELF evidence",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              REL (Relocatable file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000000, Version5 EABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [
+        "license=Dual MIT/GPL",
+        "author=Imagination Technologies Ltd. <gpl-support@imgtec.com>",
+        "license=Dual MIT/GPL",
+        "author=Imagination Technologies Ltd. <gpl-support@imgtec.com>",
+        "license=Dual MIT/GPL",
+        "author=Imagination Technologies Ltd. <gpl-support@imgtec.com>",
+        "alias=of:N*T*Cactions,atm7039c-gpu*",
+        "depends=drm",
+        "intree=Y",
+        "vermagic=3.10.37 SMP preempt mod_unload ARMv7 p2v8"
+      ],
+      "version_banners": [
+        "SGX_DDK_Linux_XOrg sgxddk MAIN@3625561",
+        "SGX_DDK_Linux_XOrg sgxddk MAIN@3625561"
+      ]
+    },
+    {
+      "path": "runtime/gles-probe",
+      "size": 10480,
+      "sha256": "03f874d617990aa31752e0c279bdd8235bc3dd54d0636e3a622e8699d589d1cc",
+      "build_id": [],
+      "interpreter": [
+        "/mnt/mmc/CFW/PowerVR/runtime/ld-linux-armhf.so.3"
+      ],
+      "rpath": [],
+      "runpath": [],
+      "soname": [],
+      "needed": [
+        "libdl.so.2",
+        "libc.so.6",
+        "libgcc_s.so.1"
+      ],
+      "compiler_comment": [
+        "GCC: (Buildroot 2018.02.9) 7.3.0"
+      ],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "direct ELF evidence",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              EXEC (Executable file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000400, Version5 EABI, hard-float ABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"Cortex-A9\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3",
+        "Tag_Advanced_SIMD_arch: NEONv1",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_MPextension_use: Allowed",
+        "Tag_Virtualization_use: TrustZone"
+      ],
+      "module_info": [],
+      "version_banners": []
+    },
+    {
+      "path": "runtime/ld-linux-armhf.so.3",
+      "size": 169952,
+      "sha256": "8c003c2a2352bd7c4c9eeee7cb9cd275af3f5afd53c17e26e284225bc91b9100",
+      "build_id": [],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [],
+      "soname": [
+        "ld-linux-armhf.so.3"
+      ],
+      "needed": [],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "unknown: no direct compiler identification in supplied ELF",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000400, Version5 EABI, hard-float ABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_rounding: Needed",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Size",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_MPextension_use: Allowed",
+        "Tag_Virtualization_use: TrustZone"
+      ],
+      "module_info": [],
+      "version_banners": [
+        "ld.so (Buildroot) stable release version 2.37."
+      ]
+    },
+    {
+      "path": "runtime/libEGL.so",
+      "size": 6360,
+      "sha256": "067d0c32c19ae5768cee4229e3b0142b7226105d038031eb0b836991c32499f4",
+      "build_id": [
+        "f3499780761ce541a123bf68dd1d6ccee26c24c1"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libIMGegl.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libEGL.so",
+        "git_blob": "297c5ad14399772cf3c455f370501d0134ababed",
+        "sha256": "aabc0596fdce3f7b45622bfd5f98845c3951d81c329d5c94acce56fa90c00483",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libEGL.so.1",
+      "size": 6360,
+      "sha256": "067d0c32c19ae5768cee4229e3b0142b7226105d038031eb0b836991c32499f4",
+      "build_id": [
+        "f3499780761ce541a123bf68dd1d6ccee26c24c1"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libIMGegl.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libEGL.so",
+        "git_blob": "297c5ad14399772cf3c455f370501d0134ababed",
+        "sha256": "aabc0596fdce3f7b45622bfd5f98845c3951d81c329d5c94acce56fa90c00483",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libEGL.so.1.14.3625561",
+      "size": 6360,
+      "sha256": "067d0c32c19ae5768cee4229e3b0142b7226105d038031eb0b836991c32499f4",
+      "build_id": [
+        "f3499780761ce541a123bf68dd1d6ccee26c24c1"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libIMGegl.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libEGL.so",
+        "git_blob": "297c5ad14399772cf3c455f370501d0134ababed",
+        "sha256": "aabc0596fdce3f7b45622bfd5f98845c3951d81c329d5c94acce56fa90c00483",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libGLES_CM.so",
+      "size": 402316,
+      "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b",
+      "build_id": [
+        "452e52139cbff5c8e1e4279a14b04c3dd4d3a1f0"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libusc.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libGLES_CM.so",
+        "git_blob": "141d51bc8d001d51946ed8cca160c4e4da2fe1dd",
+        "sha256": "346fcf7ebe2c9ddfef2ae2f05a11621152487fe55f831c18cbf1fc7c0bc8bcfa",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libGLES_CM.so.1",
+      "size": 402316,
+      "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b",
+      "build_id": [
+        "452e52139cbff5c8e1e4279a14b04c3dd4d3a1f0"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libusc.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libGLES_CM.so",
+        "git_blob": "141d51bc8d001d51946ed8cca160c4e4da2fe1dd",
+        "sha256": "346fcf7ebe2c9ddfef2ae2f05a11621152487fe55f831c18cbf1fc7c0bc8bcfa",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libGLES_CM.so.1.14.3625561",
+      "size": 402316,
+      "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b",
+      "build_id": [
+        "452e52139cbff5c8e1e4279a14b04c3dd4d3a1f0"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libusc.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libGLES_CM.so",
+        "git_blob": "141d51bc8d001d51946ed8cca160c4e4da2fe1dd",
+        "sha256": "346fcf7ebe2c9ddfef2ae2f05a11621152487fe55f831c18cbf1fc7c0bc8bcfa",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libGLESv1_CM.so",
+      "size": 402316,
+      "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b",
+      "build_id": [
+        "452e52139cbff5c8e1e4279a14b04c3dd4d3a1f0"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libusc.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libGLES_CM.so",
+        "git_blob": "141d51bc8d001d51946ed8cca160c4e4da2fe1dd",
+        "sha256": "346fcf7ebe2c9ddfef2ae2f05a11621152487fe55f831c18cbf1fc7c0bc8bcfa",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libGLESv1_CM.so.1",
+      "size": 402316,
+      "sha256": "8163b611cb408015ef5c26eba5074ba217776a2e7e2483f7e83169b10240a43b",
+      "build_id": [
+        "452e52139cbff5c8e1e4279a14b04c3dd4d3a1f0"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libusc.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libGLES_CM.so",
+        "git_blob": "141d51bc8d001d51946ed8cca160c4e4da2fe1dd",
+        "sha256": "346fcf7ebe2c9ddfef2ae2f05a11621152487fe55f831c18cbf1fc7c0bc8bcfa",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libGLESv2.so",
+      "size": 408716,
+      "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326",
+      "build_id": [
+        "f18b9b3604d400e5bf4da0d89b0162b9c00e7244"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [
+        "OpenGL ES 2.0 build 1.14@3625561 (MAIN)"
+      ],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libGLESv2.so",
+        "git_blob": "55132c3afb0427d793e56b056f15464bf27875d7",
+        "sha256": "543bb2823097cab535e2b7443c224ad60e409df83448bf905da372c2cd11819e",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libGLESv2.so.1",
+      "size": 408716,
+      "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326",
+      "build_id": [
+        "f18b9b3604d400e5bf4da0d89b0162b9c00e7244"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [
+        "OpenGL ES 2.0 build 1.14@3625561 (MAIN)"
+      ],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libGLESv2.so",
+        "git_blob": "55132c3afb0427d793e56b056f15464bf27875d7",
+        "sha256": "543bb2823097cab535e2b7443c224ad60e409df83448bf905da372c2cd11819e",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libGLESv2.so.1.14.3625561",
+      "size": 408716,
+      "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326",
+      "build_id": [
+        "f18b9b3604d400e5bf4da0d89b0162b9c00e7244"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [
+        "OpenGL ES 2.0 build 1.14@3625561 (MAIN)"
+      ],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libGLESv2.so",
+        "git_blob": "55132c3afb0427d793e56b056f15464bf27875d7",
+        "sha256": "543bb2823097cab535e2b7443c224ad60e409df83448bf905da372c2cd11819e",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libGLESv2.so.2",
+      "size": 408716,
+      "sha256": "533765244971cf68d9de92f9d9eb6adb60bd0335d665231d5a8d56ba041bf326",
+      "build_id": [
+        "f18b9b3604d400e5bf4da0d89b0162b9c00e7244"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [
+        "OpenGL ES 2.0 build 1.14@3625561 (MAIN)"
+      ],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libGLESv2.so",
+        "git_blob": "55132c3afb0427d793e56b056f15464bf27875d7",
+        "sha256": "543bb2823097cab535e2b7443c224ad60e409df83448bf905da372c2cd11819e",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libIMGegl.so",
+      "size": 71668,
+      "sha256": "8ca774e28092330b12949b5269efecc2e0f12de7aadf25a6c91b683de34a8e85",
+      "build_id": [
+        "aa40730edbdf178ea0242c992f52ec01dddf792f"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libIMGegl.so",
+        "git_blob": "ca0ec940ff002a3b8e533c07a0499972aec74e02",
+        "sha256": "59da5e1cf95f1d7a481015c429069ab97ea84652df048dea423c61629af9d324",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libIMGegl.so.1",
+      "size": 71668,
+      "sha256": "8ca774e28092330b12949b5269efecc2e0f12de7aadf25a6c91b683de34a8e85",
+      "build_id": [
+        "aa40730edbdf178ea0242c992f52ec01dddf792f"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libIMGegl.so",
+        "git_blob": "ca0ec940ff002a3b8e533c07a0499972aec74e02",
+        "sha256": "59da5e1cf95f1d7a481015c429069ab97ea84652df048dea423c61629af9d324",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libIMGegl.so.1.14.3625561",
+      "size": 71668,
+      "sha256": "8ca774e28092330b12949b5269efecc2e0f12de7aadf25a6c91b683de34a8e85",
+      "build_id": [
+        "aa40730edbdf178ea0242c992f52ec01dddf792f"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libIMGegl.so",
+        "git_blob": "ca0ec940ff002a3b8e533c07a0499972aec74e02",
+        "sha256": "59da5e1cf95f1d7a481015c429069ab97ea84652df048dea423c61629af9d324",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libc.so.6",
+      "size": 1278112,
+      "sha256": "d95eab9d00ddf1f00832089aa899840089429b6c0ced491491629b61c311b86f",
+      "build_id": [],
+      "interpreter": [
+        "/lib/ld-linux-armhf.so.3"
+      ],
+      "rpath": [],
+      "runpath": [],
+      "soname": [
+        "libc.so.6"
+      ],
+      "needed": [
+        "ld-linux-armhf.so.3"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [
+        "Compiled by GNU CC version 11.4.0."
+      ],
+      "dwarf_producers": [],
+      "compiler_confidence": "direct ELF evidence",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000400, Version5 EABI, hard-float ABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3",
+        "Tag_Advanced_SIMD_arch: NEONv1",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_rounding: Needed",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_user_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Size",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_MPextension_use: Allowed",
+        "Tag_Virtualization_use: TrustZone"
+      ],
+      "module_info": [],
+      "version_banners": [
+        "GNU C Library (Buildroot) stable release version 2.37."
+      ]
+    },
+    {
+      "path": "runtime/libdl.so.2",
+      "size": 5368,
+      "sha256": "e89e3409aac75ee02cfdbe20f2e782cfa6c9ca4c4c6199dc571ac1977b1cbd38",
+      "build_id": [],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [],
+      "soname": [
+        "libdl.so.2"
+      ],
+      "needed": [
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "unknown: no direct compiler identification in supplied ELF",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000400, Version5 EABI, hard-float ABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_rounding: Needed",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_MPextension_use: Allowed",
+        "Tag_Virtualization_use: TrustZone"
+      ],
+      "module_info": [],
+      "version_banners": []
+    },
+    {
+      "path": "runtime/libdrm.so.2",
+      "size": 40844,
+      "sha256": "070b34fbd7b71de64c4cbfb1bcbed530ef185913320cbd35544674236e3ec2c6",
+      "build_id": [
+        "d7e3302758f18bb5879a1410b38751303ee6b882"
+      ],
+      "interpreter": [],
+      "rpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "runpath": [],
+      "soname": [
+        "libdrm.so.2"
+      ],
+      "needed": [
+        "librt.so.1",
+        "libc.so.6"
+      ],
+      "compiler_comment": [
+        "GCC: (crosstool-NG linaro-1.13.1-4.7-2013.04-20130415 - Linaro GCC 2013.04) 4.7.3 20130328 (prerelease)"
+      ],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "direct ELF evidence",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000002, Version5 EABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_DIV_use: Not allowed"
+      ],
+      "module_info": [],
+      "version_banners": []
+    },
+    {
+      "path": "runtime/libgcc_s.so.1",
+      "size": 120300,
+      "sha256": "5f74b4dcea180cfc1b611ff0c4d93a203f4d48055542c443fa20112318f9f9fe",
+      "build_id": [],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [],
+      "soname": [
+        "libgcc_s.so.1"
+      ],
+      "needed": [
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "unknown: no direct compiler identification in supplied ELF",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000400, Version5 EABI, hard-float ABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_MPextension_use: Allowed",
+        "Tag_Virtualization_use: TrustZone"
+      ],
+      "module_info": [],
+      "version_banners": []
+    },
+    {
+      "path": "runtime/libglslcompiler.so",
+      "size": 212432,
+      "sha256": "56d31eb497126c6cfd5fd9d0c0fa783dc570d863638989cdf697915c33c2e050",
+      "build_id": [
+        "3959ee84c083799ccdfa884199e65a47f6766729"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libusc.so",
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libglslcompiler.so",
+        "git_blob": "8059867c186cf189540f026c2a2463b1652b29c5",
+        "sha256": "55946f7d231c839aabb7852e674ce58f24b095e5706466e4fc85ef25682e1c2a",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libglslcompiler.so.1",
+      "size": 212432,
+      "sha256": "56d31eb497126c6cfd5fd9d0c0fa783dc570d863638989cdf697915c33c2e050",
+      "build_id": [
+        "3959ee84c083799ccdfa884199e65a47f6766729"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libusc.so",
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libglslcompiler.so",
+        "git_blob": "8059867c186cf189540f026c2a2463b1652b29c5",
+        "sha256": "55946f7d231c839aabb7852e674ce58f24b095e5706466e4fc85ef25682e1c2a",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libglslcompiler.so.1.14.3625561",
+      "size": 212432,
+      "sha256": "56d31eb497126c6cfd5fd9d0c0fa783dc570d863638989cdf697915c33c2e050",
+      "build_id": [
+        "3959ee84c083799ccdfa884199e65a47f6766729"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libusc.so",
+        "libm.so.6",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libglslcompiler.so",
+        "git_blob": "8059867c186cf189540f026c2a2463b1652b29c5",
+        "sha256": "55946f7d231c839aabb7852e674ce58f24b095e5706466e4fc85ef25682e1c2a",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libm.so.6",
+      "size": 263424,
+      "sha256": "84dfaa59213cb78074ffdef436db59a73bee910a8d07935d843c7afcde5016c1",
+      "build_id": [],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [],
+      "soname": [
+        "libm.so.6"
+      ],
+      "needed": [
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "unknown: no direct compiler identification in supplied ELF",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000400, Version5 EABI, hard-float ABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_rounding: Needed",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_user_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_MPextension_use: Allowed",
+        "Tag_Virtualization_use: TrustZone"
+      ],
+      "module_info": [],
+      "version_banners": []
+    },
+    {
+      "path": "runtime/libpthread.so.0",
+      "size": 7544,
+      "sha256": "33a11f50e025624f530dddcaaba576d33803eeedb8c2afc3414afe99b93f18fc",
+      "build_id": [],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [],
+      "soname": [
+        "libpthread.so.0"
+      ],
+      "needed": [
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "unknown: no direct compiler identification in supplied ELF",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000400, Version5 EABI, hard-float ABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_rounding: Needed",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_MPextension_use: Allowed",
+        "Tag_Virtualization_use: TrustZone"
+      ],
+      "module_info": [],
+      "version_banners": []
+    },
+    {
+      "path": "runtime/libpvr2d.so",
+      "size": 20560,
+      "sha256": "e906e624c4bf2e9e28f53cdfe624a6cf99fe25282d080dab01c1bc4a001374f0",
+      "build_id": [
+        "c42f77707a9c728f6750e27238de03c9e7441de6"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvr2d.so",
+        "git_blob": "1b4032849c3500a650b27f56a001de5a51329c47",
+        "sha256": "7799ec4d7e6cb3db5429f49c90555e63c0b286826bdfead5cfae486e97749b74",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvr2d.so.1",
+      "size": 20560,
+      "sha256": "e906e624c4bf2e9e28f53cdfe624a6cf99fe25282d080dab01c1bc4a001374f0",
+      "build_id": [
+        "c42f77707a9c728f6750e27238de03c9e7441de6"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvr2d.so",
+        "git_blob": "1b4032849c3500a650b27f56a001de5a51329c47",
+        "sha256": "7799ec4d7e6cb3db5429f49c90555e63c0b286826bdfead5cfae486e97749b74",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvr2d.so.1.14.3625561",
+      "size": 20560,
+      "sha256": "e906e624c4bf2e9e28f53cdfe624a6cf99fe25282d080dab01c1bc4a001374f0",
+      "build_id": [
+        "c42f77707a9c728f6750e27238de03c9e7441de6"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvr2d.so",
+        "git_blob": "1b4032849c3500a650b27f56a001de5a51329c47",
+        "sha256": "7799ec4d7e6cb3db5429f49c90555e63c0b286826bdfead5cfae486e97749b74",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_BLITWSEGL.so",
+      "size": 5084,
+      "sha256": "48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5",
+      "build_id": [
+        "e880ca858977f562812f0397abc6acf945acc30e"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_BLITWSEGL.so",
+        "git_blob": "21c38c8c431bec8a0c40456c8f097105684801e6",
+        "sha256": "fc0526ebdbe952620880cd5c6d4c3cd7095f4fb4578c209780f61384f998b1ad",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_BLITWSEGL.so.1",
+      "size": 5084,
+      "sha256": "48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5",
+      "build_id": [
+        "e880ca858977f562812f0397abc6acf945acc30e"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_BLITWSEGL.so",
+        "git_blob": "21c38c8c431bec8a0c40456c8f097105684801e6",
+        "sha256": "fc0526ebdbe952620880cd5c6d4c3cd7095f4fb4578c209780f61384f998b1ad",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_BLITWSEGL.so.1.14.3625561",
+      "size": 5084,
+      "sha256": "48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5",
+      "build_id": [
+        "e880ca858977f562812f0397abc6acf945acc30e"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_BLITWSEGL.so",
+        "git_blob": "21c38c8c431bec8a0c40456c8f097105684801e6",
+        "sha256": "fc0526ebdbe952620880cd5c6d4c3cd7095f4fb4578c209780f61384f998b1ad",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_DRIWSEGL.so",
+      "size": 16208,
+      "sha256": "2a44af1c9b413d57a6a0548da14151f0f3c4c505d0e0deee92fccd953a43dbea",
+      "build_id": [
+        "c98e4233605b0df50c09b61d1d6415e8d0108bcb"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libdbm.so",
+        "libsrv_um.so",
+        "libm.so.6",
+        "libdl.so.2",
+        "libdrm.so.2",
+        "libX11.so.6",
+        "libXext.so.6",
+        "libXfixes.so.3",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_DRIWSEGL.so",
+        "git_blob": "0947e9b29941035707e4ae4f944282b3ba52393b",
+        "sha256": "3dfd09ac14445ae94051d63e2368026649eabf79031477d6856a9b6eb705fd41",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_DRIWSEGL.so.1",
+      "size": 16208,
+      "sha256": "2a44af1c9b413d57a6a0548da14151f0f3c4c505d0e0deee92fccd953a43dbea",
+      "build_id": [
+        "c98e4233605b0df50c09b61d1d6415e8d0108bcb"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libdbm.so",
+        "libsrv_um.so",
+        "libm.so.6",
+        "libdl.so.2",
+        "libdrm.so.2",
+        "libX11.so.6",
+        "libXext.so.6",
+        "libXfixes.so.3",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_DRIWSEGL.so",
+        "git_blob": "0947e9b29941035707e4ae4f944282b3ba52393b",
+        "sha256": "3dfd09ac14445ae94051d63e2368026649eabf79031477d6856a9b6eb705fd41",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_DRIWSEGL.so.1.14.3625561",
+      "size": 16208,
+      "sha256": "2a44af1c9b413d57a6a0548da14151f0f3c4c505d0e0deee92fccd953a43dbea",
+      "build_id": [
+        "c98e4233605b0df50c09b61d1d6415e8d0108bcb"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libdbm.so",
+        "libsrv_um.so",
+        "libm.so.6",
+        "libdl.so.2",
+        "libdrm.so.2",
+        "libX11.so.6",
+        "libXext.so.6",
+        "libXfixes.so.3",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_DRIWSEGL.so",
+        "git_blob": "0947e9b29941035707e4ae4f944282b3ba52393b",
+        "sha256": "3dfd09ac14445ae94051d63e2368026649eabf79031477d6856a9b6eb705fd41",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_FLIPWSEGL.so",
+      "size": 5980,
+      "sha256": "5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942",
+      "build_id": [
+        "409f4b02e31f8fb1fca0bf4b1bbe97b6d326b18b"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_FLIPWSEGL.so",
+        "git_blob": "4f705e558d3db9c64415c190aefc778307a2122f",
+        "sha256": "dfb4f224b77cd422b97f9efe2753b63fa7d8bf1b5eb002b82ac33663c3df48f9",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_FLIPWSEGL.so.1",
+      "size": 5980,
+      "sha256": "5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942",
+      "build_id": [
+        "409f4b02e31f8fb1fca0bf4b1bbe97b6d326b18b"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_FLIPWSEGL.so",
+        "git_blob": "4f705e558d3db9c64415c190aefc778307a2122f",
+        "sha256": "dfb4f224b77cd422b97f9efe2753b63fa7d8bf1b5eb002b82ac33663c3df48f9",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_FLIPWSEGL.so.1.14.3625561",
+      "size": 5980,
+      "sha256": "5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942",
+      "build_id": [
+        "409f4b02e31f8fb1fca0bf4b1bbe97b6d326b18b"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_FLIPWSEGL.so",
+        "git_blob": "4f705e558d3db9c64415c190aefc778307a2122f",
+        "sha256": "dfb4f224b77cd422b97f9efe2753b63fa7d8bf1b5eb002b82ac33663c3df48f9",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_FRONTWSEGL.so",
+      "size": 5372,
+      "sha256": "d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538",
+      "build_id": [
+        "0e7478cdb6ccec997004d9277d71360cead3dceb"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_FRONTWSEGL.so",
+        "git_blob": "8b9d75e81461610f8d82dbc7acf96398c1ce108d",
+        "sha256": "dc68bb6dcc8b5bba5d1a8d11ec6da7744d8fe47c72f8c785927400b6b36c8bb7",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_FRONTWSEGL.so.1",
+      "size": 5372,
+      "sha256": "d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538",
+      "build_id": [
+        "0e7478cdb6ccec997004d9277d71360cead3dceb"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_FRONTWSEGL.so",
+        "git_blob": "8b9d75e81461610f8d82dbc7acf96398c1ce108d",
+        "sha256": "dc68bb6dcc8b5bba5d1a8d11ec6da7744d8fe47c72f8c785927400b6b36c8bb7",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_FRONTWSEGL.so.1.14.3625561",
+      "size": 5372,
+      "sha256": "d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538",
+      "build_id": [
+        "0e7478cdb6ccec997004d9277d71360cead3dceb"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_FRONTWSEGL.so",
+        "git_blob": "8b9d75e81461610f8d82dbc7acf96398c1ce108d",
+        "sha256": "dc68bb6dcc8b5bba5d1a8d11ec6da7744d8fe47c72f8c785927400b6b36c8bb7",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_LINUXFBWSEGL.so",
+      "size": 5312,
+      "sha256": "6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8",
+      "build_id": [
+        "691a2d00340961242dcf31df93fcaebc3fc4d455"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_LINUXFBWSEGL.so",
+        "git_blob": "fc600be6f293e56695e3504e4ef8d76e40295341",
+        "sha256": "77734bd40f7b0390e14757bfbc5d0acd1690fe8f7ed436a351c5e5bc6e377996",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_LINUXFBWSEGL.so.1",
+      "size": 5312,
+      "sha256": "6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8",
+      "build_id": [
+        "691a2d00340961242dcf31df93fcaebc3fc4d455"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_LINUXFBWSEGL.so",
+        "git_blob": "fc600be6f293e56695e3504e4ef8d76e40295341",
+        "sha256": "77734bd40f7b0390e14757bfbc5d0acd1690fe8f7ed436a351c5e5bc6e377996",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libpvrPVR2D_LINUXFBWSEGL.so.1.14.3625561",
+      "size": 5312,
+      "sha256": "6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8",
+      "build_id": [
+        "691a2d00340961242dcf31df93fcaebc3fc4d455"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libpvr2d.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libpvrPVR2D_LINUXFBWSEGL.so",
+        "git_blob": "fc600be6f293e56695e3504e4ef8d76e40295341",
+        "sha256": "77734bd40f7b0390e14757bfbc5d0acd1690fe8f7ed436a351c5e5bc6e377996",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/librt.so.1",
+      "size": 5420,
+      "sha256": "7cdea1e9f92bbf325e8c71920484855db94c7d08b83047ca8b89e0f29506ed04",
+      "build_id": [],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [],
+      "soname": [
+        "librt.so.1"
+      ],
+      "needed": [
+        "libc.so.6",
+        "ld-linux-armhf.so.3"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "unknown: no direct compiler identification in supplied ELF",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000400, Version5 EABI, hard-float ABI"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_rounding: Needed",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_MPextension_use: Allowed",
+        "Tag_Virtualization_use: TrustZone"
+      ],
+      "module_info": [],
+      "version_banners": []
+    },
+    {
+      "path": "runtime/libsrv_init.so",
+      "size": 92464,
+      "sha256": "00f145158e5d8a45181f9e55577412cfa59832949db3302936aab8837e528b17",
+      "build_id": [
+        "4244f2bfa7695ba9e8d64297c7a921f32649467f"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000002, Version5 EABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_DIV_use: Not allowed"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libsrv_init.so",
+        "git_blob": "d4f2bed0fc38a84cf6fbaf879cd1558d29636616",
+        "sha256": "e209f3dda4b79c11cd46eda6731def2fe525685aff13f2c38d32fca2a0a78f5d",
+        "compiler_comment": [
+          "GCC: (crosstool-NG linaro-1.13.1-4.7-2013.04-20130415 - Linaro GCC 2013.04) 4.7.3 20130328 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libsrv_init.so.1",
+      "size": 92464,
+      "sha256": "00f145158e5d8a45181f9e55577412cfa59832949db3302936aab8837e528b17",
+      "build_id": [
+        "4244f2bfa7695ba9e8d64297c7a921f32649467f"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000002, Version5 EABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_DIV_use: Not allowed"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libsrv_init.so",
+        "git_blob": "d4f2bed0fc38a84cf6fbaf879cd1558d29636616",
+        "sha256": "e209f3dda4b79c11cd46eda6731def2fe525685aff13f2c38d32fca2a0a78f5d",
+        "compiler_comment": [
+          "GCC: (crosstool-NG linaro-1.13.1-4.7-2013.04-20130415 - Linaro GCC 2013.04) 4.7.3 20130328 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libsrv_init.so.1.14.3625561",
+      "size": 92464,
+      "sha256": "00f145158e5d8a45181f9e55577412cfa59832949db3302936aab8837e528b17",
+      "build_id": [
+        "4244f2bfa7695ba9e8d64297c7a921f32649467f"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000002, Version5 EABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_DIV_use: Not allowed"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libsrv_init.so",
+        "git_blob": "d4f2bed0fc38a84cf6fbaf879cd1558d29636616",
+        "sha256": "e209f3dda4b79c11cd46eda6731def2fe525685aff13f2c38d32fca2a0a78f5d",
+        "compiler_comment": [
+          "GCC: (crosstool-NG linaro-1.13.1-4.7-2013.04-20130415 - Linaro GCC 2013.04) 4.7.3 20130328 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libsrv_um.so",
+      "size": 182088,
+      "sha256": "1d31c289c5fca4a5ddc82317a63ae22b516356afb7ccdf7fdac9048b7c78e608",
+      "build_id": [
+        "34ffb6c38b6bce47d3666ce9251dc3322382679a"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libdl.so.2",
+        "libpthread.so.0",
+        "librt.so.1",
+        "libdrm.so.2",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000002, Version5 EABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_DIV_use: Not allowed"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libsrv_um.so",
+        "git_blob": "8a46d1a375c2373a291438f6efdaf7d7184ae113",
+        "sha256": "4053c55e67cbe49e56efe06bdc6b1716be6d01f4ca82bb9599c70659e8aa65f7",
+        "compiler_comment": [
+          "GCC: (crosstool-NG linaro-1.13.1-4.7-2013.04-20130415 - Linaro GCC 2013.04) 4.7.3 20130328 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libsrv_um.so.1",
+      "size": 182088,
+      "sha256": "1d31c289c5fca4a5ddc82317a63ae22b516356afb7ccdf7fdac9048b7c78e608",
+      "build_id": [
+        "34ffb6c38b6bce47d3666ce9251dc3322382679a"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libdl.so.2",
+        "libpthread.so.0",
+        "librt.so.1",
+        "libdrm.so.2",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000002, Version5 EABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_DIV_use: Not allowed"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libsrv_um.so",
+        "git_blob": "8a46d1a375c2373a291438f6efdaf7d7184ae113",
+        "sha256": "4053c55e67cbe49e56efe06bdc6b1716be6d01f4ca82bb9599c70659e8aa65f7",
+        "compiler_comment": [
+          "GCC: (crosstool-NG linaro-1.13.1-4.7-2013.04-20130415 - Linaro GCC 2013.04) 4.7.3 20130328 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libsrv_um.so.1.14.3625561",
+      "size": 182088,
+      "sha256": "1d31c289c5fca4a5ddc82317a63ae22b516356afb7ccdf7fdac9048b7c78e608",
+      "build_id": [
+        "34ffb6c38b6bce47d3666ce9251dc3322382679a"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libdl.so.2",
+        "libpthread.so.0",
+        "librt.so.1",
+        "libdrm.so.2",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000002, Version5 EABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_ABI_optimization_goals: Aggressive Speed",
+        "Tag_CPU_unaligned_access: v6",
+        "Tag_DIV_use: Not allowed"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libsrv_um.so",
+        "git_blob": "8a46d1a375c2373a291438f6efdaf7d7184ae113",
+        "sha256": "4053c55e67cbe49e56efe06bdc6b1716be6d01f4ca82bb9599c70659e8aa65f7",
+        "compiler_comment": [
+          "GCC: (crosstool-NG linaro-1.13.1-4.7-2013.04-20130415 - Linaro GCC 2013.04) 4.7.3 20130328 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libusc.so",
+      "size": 975752,
+      "sha256": "460e1e92c4261fd4df28358349e49dd17df5c74ead21e21d04bd7c42c8375d7e",
+      "build_id": [
+        "1860d9173210d1aad922dd0bd9d5c6c630e158f7"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libusc.so",
+        "git_blob": "93c3ade51eb8d91ec4a394561646d88516308b0e",
+        "sha256": "612a7df461723f0e1535653ba60da357758f0109dfff1dd75aa5ac0fe1a4ebbe",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libusc.so.1",
+      "size": 975752,
+      "sha256": "460e1e92c4261fd4df28358349e49dd17df5c74ead21e21d04bd7c42c8375d7e",
+      "build_id": [
+        "1860d9173210d1aad922dd0bd9d5c6c630e158f7"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libusc.so",
+        "git_blob": "93c3ade51eb8d91ec4a394561646d88516308b0e",
+        "sha256": "612a7df461723f0e1535653ba60da357758f0109dfff1dd75aa5ac0fe1a4ebbe",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/libusc.so.1.14.3625561",
+      "size": 975752,
+      "sha256": "460e1e92c4261fd4df28358349e49dd17df5c74ead21e21d04bd7c42c8375d7e",
+      "build_id": [
+        "1860d9173210d1aad922dd0bd9d5c6c630e158f7"
+      ],
+      "interpreter": [],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/libusc.so",
+        "git_blob": "93c3ade51eb8d91ec4a394561646d88516308b0e",
+        "sha256": "612a7df461723f0e1535653ba60da357758f0109dfff1dd75aa5ac0fe1a4ebbe",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/pvrsrvctl",
+      "size": 6708,
+      "sha256": "b971f325fe7a49639e36c3fe2c46d1ce418e3a2aefdedbfd4489cfb1093bddbc",
+      "build_id": [
+        "58ed23dc3fa99cb55261a9ddc41e445efdd0fccc"
+      ],
+      "interpreter": [
+        "/lib/ld-linux-armhf.so.3"
+      ],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_init.so",
+        "libsrv_um.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_rounding: Needed",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/pvrsrvctl",
+        "git_blob": "572a940216debf49abba982b37fdb485c8ea5645",
+        "sha256": "c3c5b0a9dcfd2f0b5c6b24a50b3dd91ce5573c9c5e4187667fa31af00f4329e2",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/services_test",
+      "size": 10756,
+      "sha256": "61797af828f4576a8af29e3571f52a747b79f6e104bc554b0298e4c90d375999",
+      "build_id": [
+        "f636051ea1151344cf8dc7b78daad402c8428bf0"
+      ],
+      "interpreter": [
+        "/lib/ld-linux-armhf.so.3"
+      ],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_rounding: Needed",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/services_test",
+        "git_blob": "687804dd166fb41235e7248b2d2815c012df6292",
+        "sha256": "9d081d0dd8a09505d86f677def3934cc23f777c914526751659a7fd01a7b8af1",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    },
+    {
+      "path": "runtime/sgx_init_test",
+      "size": 11596,
+      "sha256": "5bc63c75860e91b317b05b9f340300898787214da249d9d17287c16a6b3e11b4",
+      "build_id": [
+        "e3801a3d78747872cc7b3878d274ab3e6dbbdd49"
+      ],
+      "interpreter": [
+        "/lib/ld-linux-armhf.so.3"
+      ],
+      "rpath": [],
+      "runpath": [
+        "/usr/local/XSGX/lib"
+      ],
+      "soname": [],
+      "needed": [
+        "libsrv_um.so",
+        "libc.so.6"
+      ],
+      "compiler_comment": [],
+      "compiler_banner": [],
+      "dwarf_producers": [],
+      "compiler_confidence": "indirect: exact .text match to upstream ELF with compiler comment; other allocated sections differ, so full linked image is not identical",
+      "abi_header": [
+        "Class:                             ELF32",
+        "Data:                              2's complement, little endian",
+        "Type:                              DYN (Shared object file)",
+        "Machine:                           ARM",
+        "Flags:                             0x5000402, Version5 EABI, hard-float ABI, <unknown>"
+      ],
+      "arm_attributes": [
+        "Tag_CPU_name: \"7-A\"",
+        "Tag_CPU_arch: v7",
+        "Tag_CPU_arch_profile: Application",
+        "Tag_ARM_ISA_use: Yes",
+        "Tag_THUMB_ISA_use: Thumb-2",
+        "Tag_FP_arch: VFPv3-D16",
+        "Tag_ABI_PCS_wchar_t: 4",
+        "Tag_ABI_FP_rounding: Needed",
+        "Tag_ABI_FP_denormal: Needed",
+        "Tag_ABI_FP_exceptions: Needed",
+        "Tag_ABI_FP_number_model: IEEE 754",
+        "Tag_ABI_align_needed: 8-byte",
+        "Tag_ABI_align_preserved: 8-byte, except leaf SP",
+        "Tag_ABI_enum_size: int",
+        "Tag_ABI_HardFP_use: Deprecated",
+        "Tag_ABI_VFP_args: VFP registers",
+        "Tag_CPU_unaligned_access: v6"
+      ],
+      "module_info": [],
+      "version_banners": [],
+      "upstream_reference": {
+        "repository": "https://github.com/rg35xx-cfw/cubieboard6_ubuntu_gpu_drivers",
+        "commit": "989041df5c242b4d114ab796d1a8f9504822a7af",
+        "path": "v2/sgx_init_test",
+        "git_blob": "b76f2405c3f02db70a122b950bb4e0a07f99c0eb",
+        "sha256": "d5be5535e67ca80e6fb88aea00cc5519df7fc5db06158738243ee909defb854c",
+        "compiler_comment": [
+          "GCC: (Linaro GCC 4.9-2015.01-3) 4.9.3 20150113 (prerelease)"
+        ],
+        "all_SHF_ALLOC_sections_identical": false,
+        "text_identical": true,
+        "differing_allocated_sections": [
+          ".dynamic",
+          ".rel.plt"
+        ]
+      }
+    }
+  ]
+}
