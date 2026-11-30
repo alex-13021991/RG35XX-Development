@@ -1,0 +1,9 @@
+/home/alex/RG35XX/Work/powervr/backup/kernel.dts: Warning (unit_address_vs_reg): /memory: node has a reg or ranges property, but no unit name
+/home/alex/RG35XX/Work/powervr/backup/kernel.dts: Warning (unit_address_vs_reg): /pinctrl@b01b0040: node has a unit name, but no reg or ranges property
+/home/alex/RG35XX/Work/powervr/backup/kernel.dts: Warning (unit_address_vs_reg): /lcd0@b02a0000/mode@640x480p60: node has a unit name, but no reg or ranges property
+/home/alex/RG35XX/Work/powervr/backup/kernel.dts: Warning (unit_address_vs_reg): /thermal: node has a reg or ranges property, but no unit name
+/home/alex/RG35XX/Work/powervr/backup/kernel.dts: Warning (unit_address_vs_reg): /spinand@b0208000: node has a unit name, but no reg or ranges property
+/home/alex/RG35XX/Work/powervr/backup/kernel.dts: Warning (unit_address_vs_reg): /gl5203-audio-i2s: node has a reg or ranges property, but no unit name
+/home/alex/RG35XX/Work/powervr/backup/kernel.dts: Warning (unit_address_vs_reg): /usb@b02b8000: node has a unit name, but no reg or ranges property
+/home/alex/RG35XX/Work/powervr/backup/kernel.dts: Warning (unit_address_vs_reg): /matrix_keypad@0: node has a unit name, but no reg or ranges property
+/home/alex/RG35XX/Work/powervr/backup/kernel.dts: Warning (unique_unit_address): /spi@b0208000: duplicate unit-address (also used in node /spinand@b0208000)

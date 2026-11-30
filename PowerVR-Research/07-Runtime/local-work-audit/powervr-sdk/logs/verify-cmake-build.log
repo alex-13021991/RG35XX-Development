@@ -1,0 +1,8 @@
+[1/8] Building C object CMakeFiles/lcd-check.dir/lcd-check.c.o
+[2/8] Building C object CMakeFiles/gl4es-check.dir/gl4es-check.c.o
+[3/8] Linking C executable lcd-check
+[4/8] Building C object CMakeFiles/sdl-check.dir/sdl-check.c.o
+[5/8] Linking C executable gl4es-check
+[6/8] Linking C executable sdl-check
+[7/8] Building CXX object CMakeFiles/cxx-check.dir/cxx-check.cpp.o
+[8/8] Linking CXX executable cxx-check

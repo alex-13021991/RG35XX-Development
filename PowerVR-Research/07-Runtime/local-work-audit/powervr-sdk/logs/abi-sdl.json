@@ -1,0 +1,417 @@
+{
+  "ok": true,
+  "components": [
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/bin/sdl-check",
+      "needed": [
+        "libSDL2-2.0.so.0",
+        "librg-device.so.1",
+        "libGLESv2.so",
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-armhf.so.3"
+      ],
+      "requirements": [
+        {
+          "provider": "libm.so.6",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "ld-linux-armhf.so.3",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.34"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/ld-linux-armhf.so.3",
+      "needed": [],
+      "requirements": []
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libc.so.6",
+      "needed": [
+        "ld-linux-armhf.so.3"
+      ],
+      "requirements": [
+        {
+          "provider": "ld-linux-armhf.so.3",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "ld-linux-armhf.so.3",
+          "version": "GLIBC_PRIVATE"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libm.so.6",
+      "needed": [
+        "libc.so.6"
+      ],
+      "requirements": [
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_PRIVATE"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libGLESv2.so",
+      "needed": [
+        "libsrv_um.so",
+        "libIMGegl.so",
+        "libm.so.6",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "requirements": [
+        {
+          "provider": "libm.so.6",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libpthread.so.0",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libpthread.so.0",
+      "needed": [
+        "libc.so.6"
+      ],
+      "requirements": [
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libIMGegl.so",
+      "needed": [
+        "libsrv_um.so",
+        "libpthread.so.0",
+        "libc.so.6"
+      ],
+      "requirements": [
+        {
+          "provider": "libpthread.so.0",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libsrv_um.so",
+      "needed": [
+        "libdl.so.2",
+        "libpthread.so.0",
+        "librt.so.1",
+        "libdrm.so.2",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "requirements": [
+        {
+          "provider": "librt.so.1",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libdl.so.2",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libgcc_s.so.1",
+          "version": "GCC_3.5"
+        },
+        {
+          "provider": "libpthread.so.0",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/lib/libgcc_s.so.1",
+      "needed": [
+        "libc.so.6"
+      ],
+      "requirements": [
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.34"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libdrm.so.2",
+      "needed": [
+        "librt.so.1",
+        "libc.so.6"
+      ],
+      "requirements": [
+        {
+          "provider": "librt.so.1",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.7"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/librt.so.1",
+      "needed": [
+        "libc.so.6",
+        "ld-linux-armhf.so.3"
+      ],
+      "requirements": [
+        {
+          "provider": "ld-linux-armhf.so.3",
+          "version": "GLIBC_PRIVATE"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_PRIVATE"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libdl.so.2",
+      "needed": [
+        "libc.so.6"
+      ],
+      "requirements": [
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/lib/librg-device.so.1",
+      "needed": [
+        "libasound.so.2",
+        "libc.so.6",
+        "ld-linux-armhf.so.3"
+      ],
+      "requirements": [
+        {
+          "provider": "ld-linux-armhf.so.3",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.7"
+        },
+        {
+          "provider": "libasound.so.2",
+          "version": "ALSA_0.9"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/lib/libasound.so.2",
+      "needed": [
+        "libm.so.6",
+        "libc.so.6",
+        "ld-linux-armhf.so.3"
+      ],
+      "requirements": [
+        {
+          "provider": "ld-linux-armhf.so.3",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libm.so.6",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libm.so.6",
+          "version": "GLIBC_2.29"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.28"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.33"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.16"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.7"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.17"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.34"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/lib/libSDL2-2.0.so.0",
+      "needed": [
+        "libm.so.6",
+        "librg-lcd.so.1",
+        "librg-device.so.1",
+        "libEGL.so",
+        "libasound.so.2",
+        "libc.so.6",
+        "ld-linux-armhf.so.3"
+      ],
+      "requirements": [
+        {
+          "provider": "ld-linux-armhf.so.3",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.7"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.9"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.28"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.33"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.17"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.32"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.16"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.34"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libm.so.6",
+          "version": "GLIBC_2.29"
+        },
+        {
+          "provider": "libm.so.6",
+          "version": "GLIBC_2.27"
+        },
+        {
+          "provider": "libm.so.6",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libasound.so.2",
+          "version": "ALSA_0.9.0rc4"
+        },
+        {
+          "provider": "libasound.so.2",
+          "version": "ALSA_0.9"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libEGL.so",
+      "needed": [
+        "libIMGegl.so",
+        "libc.so.6"
+      ],
+      "requirements": [
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    },
+    {
+      "file": "/home/alex/RG35XX/Work/powervr-sdk/sdk/lib/librg-lcd.so.1",
+      "needed": [
+        "libEGL.so",
+        "libc.so.6",
+        "ld-linux-armhf.so.3"
+      ],
+      "requirements": [
+        {
+          "provider": "ld-linux-armhf.so.3",
+          "version": "GLIBC_2.4"
+        },
+        {
+          "provider": "libc.so.6",
+          "version": "GLIBC_2.4"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libGLESv2.so: unchanged vendor RPATH/RUNPATH recorded",
+    "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libIMGegl.so: unchanged vendor RPATH/RUNPATH recorded",
+    "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libsrv_um.so: unchanged vendor RPATH/RUNPATH recorded",
+    "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libdrm.so.2: unchanged vendor RPATH/RUNPATH recorded",
+    "/home/alex/RG35XX/Work/powervr-sdk/sdk/runtime/libEGL.so: unchanged vendor RPATH/RUNPATH recorded"
+  ]
+}

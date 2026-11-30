@@ -22,3 +22,6 @@ PowerVR-SDK/licenses/** -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space
 PowerVR-Research/**/*.csv -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
 PowerVR-Research/**/*.txt -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
 PowerVR-SDK/patches/*.patch -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+
+PowerVR-Research/07-Runtime/local-work-audit/** -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+PowerVR-Research/03-LCD-Backend/reference-batocera/** -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab

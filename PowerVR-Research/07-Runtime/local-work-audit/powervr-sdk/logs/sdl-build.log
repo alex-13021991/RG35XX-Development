@@ -1,0 +1,28 @@
+[1/4] Building C object CMakeFiles/SDL2.dir/src/video/rg35xx/SDL_rg35xxvideo.c.o
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/video/rg35xx/SDL_rg35xxvideo.c: In function ‘video_init’:
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/video/rg35xx/SDL_rg35xxvideo.c:26:2: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+   26 |  RGData*d=_this->driverdata;d->evdev=SDL_EVDEV_Init()==0;
+      |  ^~~~~~
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/video/rg35xx/SDL_rg35xxvideo.c: In function ‘get_proc’:
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/video/rg35xx/SDL_rg35xxvideo.c:33:119: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+   33 | static void *get_proc(_THIS,const char*name){RGData*d=_this->driverdata;if(d->compat_proc)return d->compat_proc(name);void*p=d->gl?SDL_LoadFunction(d->gl,name):NULL;if(!p)p=(void*)eglGetProcAddress(name);return p;}
+      |                                                                                                                       ^~~~
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/video/rg35xx/SDL_rg35xxvideo.c: In function ‘window_create’:
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/video/rg35xx/SDL_rg35xxvideo.c:35:2: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+   35 |  rg_lcd_options o={3,_this->gl_config.depth_size,_this->gl_config.stencil_size,1};
+      |  ^~~~~~~~~~~~~~
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/video/rg35xx/SDL_rg35xxvideo.c: In function ‘context_create’:
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/video/rg35xx/SDL_rg35xxvideo.c:39:197: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+   39 | static SDL_GLContext context_create(_THIS,SDL_Window*w){RGData*d=_this->driverdata;(void)w;if(d->compat_context){SDL_SetError("gl4es supports one live context in the RG35XX adapter");return NULL;}EGLContext share=_this->gl_config.share_with_current_context?eglGetCurrentContext():EGL_NO_CONTEXT;EGLContext c=rg_lcd_create_context(d->lcd,share);if(!c){fail();return NULL;}if(rg_lcd_make_current(d->lcd,c)){rg_lcd_destroy_context(d->lcd,c);fail();return NULL;}
+      |                                                                                                                                                                                                     ^~~~~~~~~~
+[2/4] Building C object CMakeFiles/SDL2.dir/src/joystick/linux/SDL_sysjoystick.c.o
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/joystick/linux/SDL_sysjoystick.c: In function ‘LINUX_JoystickRumble’:
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/joystick/linux/SDL_sysjoystick.c:1249:5: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+ 1249 |     struct input_event event;
+      |     ^~~~~~
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/joystick/linux/SDL_sysjoystick.c: In function ‘LINUX_JoystickGetCapabilities’:
+/home/alex/RG35XX/Work/powervr-sdk/sources/SDL2-2.26.5/src/joystick/linux/SDL_sysjoystick.c:1299:5: warning: ISO C90 forbids mixed declarations and code [-Wdeclaration-after-statement]
+ 1299 |     Uint32 result = 0;
+      |     ^~~~~~
+[3/4] Linking C shared library libSDL2-2.0.so.0.2600.5
+[4/4] Creating library symlink libSDL2-2.0.so.0 libSDL2-2.0.so

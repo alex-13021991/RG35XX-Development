@@ -1,0 +1,233 @@
+Making all in doc
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+Making all in pictures
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc/pictures»
+make[2]: Цель «all» не требует выполнения команд.
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc/pictures»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+make[2]: Цель «all-am» не требует выполнения команд.
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+Making all in include
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+make  all-recursive
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+Making all in sound
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+Making all in uapi
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound/uapi»
+make[4]: Цель «all» не требует выполнения команд.
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound/uapi»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+make[4]: Цель «all-am» не требует выполнения команд.
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+if ! test -r alsa/local.h; then \
+	ln -s /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include alsa; \
+fi
+Updating version.h
+for f in asoundlib.h version.h; do \
+	if ! test -r /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/$f; then \
+		ln -s /home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/$f /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/$f; \
+	fi; \
+done
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+Making all in src
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+Making all in control
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/control»
+  CC       cards.lo
+  CC       eld.lo
+  CC       tlv.lo
+  CC       namehint.lo
+  CC       hcontrol.lo
+  CC       control.lo
+  CC       control_hw.lo
+  CC       control_empty.lo
+  CC       setup.lo
+  CC       ctlparse.lo
+  CC       control_plugin.lo
+  CC       control_symbols.lo
+  CC       control_remap.lo
+  CC       control_shm.lo
+  CC       control_ext.lo
+  CCLD     libcontrol.la
+arm-linux-gnueabihf-ar: `u' modifier ignored since `D' is the default (see `U')
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/control»
+Making all in mixer
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/mixer»
+  CC       bag.lo
+  CC       simple.lo
+  CC       mixer.lo
+  CC       simple_none.lo
+  CC       simple_abst.lo
+  CCLD     libmixer.la
+arm-linux-gnueabihf-ar: `u' modifier ignored since `D' is the default (see `U')
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/mixer»
+Making all in pcm
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+  CC       mask.lo
+  CC       pcm.lo
+  CC       interval.lo
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+make[3]: Цель «all-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+  CC       pcm_params.lo
+  CC       pcm_simple.lo
+  CC       pcm_hw.lo
+  CC       pcm_misc.lo
+  CC       pcm_mmap.lo
+  CC       pcm_symbols.lo
+  CC       pcm_generic.lo
+  CC       pcm_plugin.lo
+  CC       pcm_copy.lo
+  CC       pcm_linear.lo
+  CC       pcm_route.lo
+  CC       pcm_mulaw.lo
+  CC       pcm_alaw.lo
+  CC       pcm_adpcm.lo
+  CC       pcm_rate.lo
+  CC       pcm_rate_linear.lo
+  CC       pcm_plug.lo
+  CC       pcm_multi.lo
+  CC       pcm_shm.lo
+  CC       pcm_file.lo
+  CC       pcm_null.lo
+  CC       pcm_empty.lo
+  CC       pcm_share.lo
+  CC       pcm_meter.lo
+  CC       pcm_hooks.lo
+/home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/pcm/pcm_share.c: In function ‘snd_pcm_share_thread’:
+/home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/pcm/pcm_share.c:417:33: warning: ignoring return value of ‘read’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  417 |                                 read(pfd[0].fd, buf, 1);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~
+  CC       pcm_lfloat.lo
+  CC       pcm_ladspa.lo
+  CC       pcm_dmix.lo
+  CC       pcm_dshare.lo
+  CC       pcm_dsnoop.lo
+  CC       pcm_direct.lo
+  CC       pcm_asym.lo
+  CC       pcm_iec958.lo
+  CC       pcm_softvol.lo
+  CC       pcm_extplug.lo
+  CC       pcm_ioplug.lo
+  CC       pcm_mmap_emul.lo
+  CCLD     libpcm.la
+arm-linux-gnueabihf-ar: `u' modifier ignored since `D' is the default (see `U')
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+Making all in timer
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/timer»
+  CC       timer.lo
+  CC       timer_hw.lo
+  CC       timer_query.lo
+  CC       timer_query_hw.lo
+  CC       timer_symbols.lo
+  CCLD     libtimer.la
+arm-linux-gnueabihf-ar: `u' modifier ignored since `D' is the default (see `U')
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/timer»
+Making all in rawmidi
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/rawmidi»
+  CC       rawmidi.lo
+  CC       rawmidi_hw.lo
+  CC       rawmidi_virt.lo
+  CC       rawmidi_symbols.lo
+  CCLD     librawmidi.la
+arm-linux-gnueabihf-ar: `u' modifier ignored since `D' is the default (see `U')
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/rawmidi»
+Making all in hwdep
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/hwdep»
+  CC       hwdep.lo
+  CC       hwdep_hw.lo
+  CC       hwdep_symbols.lo
+  CCLD     libhwdep.la
+arm-linux-gnueabihf-ar: `u' modifier ignored since `D' is the default (see `U')
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/hwdep»
+Making all in seq
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/seq»
+  CC       seq_hw.lo
+  CC       seq.lo
+  CC       seq_event.lo
+  CC       seqmid.lo
+  CC       seq_midi_event.lo
+  CC       seq_symbols.lo
+  CC       seq_old.lo
+  CCLD     libseq.la
+arm-linux-gnueabihf-ar: `u' modifier ignored since `D' is the default (see `U')
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/seq»
+Making all in conf
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+Making all in cards
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/cards»
+make[3]: Цель «all» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/cards»
+Making all in ctl
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/ctl»
+make[3]: Цель «all» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/ctl»
+Making all in pcm
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/pcm»
+make[3]: Цель «all» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/pcm»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+make[3]: Цель «all-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+  CC       conf.lo
+  CC       confeval.lo
+  CC       confmisc.lo
+  CC       input.lo
+  CC       output.lo
+  CC       async.lo
+  CC       error.lo
+  CC       dlmisc.lo
+  CC       socket.lo
+  CC       shmarea.lo
+  CC       userfile.lo
+  CC       names.lo
+  CCLD     libasound.la
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+Making all in modules
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+Making all in mixer
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+Making all in simple
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer/simple»
+make[3]: Цель «all» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer/simple»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+make[3]: Цель «all-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+make[2]: Цель «all-am» не требует выполнения команд.
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+Making all in aserver
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/aserver»
+  CC       aserver.o
+  CCLD     aserver
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/aserver»
+Making all in test
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+Making all in .
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+make[2]: Цель «all-am» не требует выполнения команд.
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+Making all in lsb
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test/lsb»
+make[2]: Цель «all» не требует выполнения команд.
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test/lsb»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+Making all in utils
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/utils»
+make[1]: Цель «all» не требует выполнения команд.
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/utils»
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237»
+make[1]: Цель «all-am» не требует выполнения команд.
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237»

@@ -1,0 +1,56 @@
+MemTotal:         237624 kB
+MemFree:          112000 kB
+CmaFree:           18624 kB
+Buffers:           29124 kB
+Cached:            39100 kB
+SwapCached:            0 kB
+Active:            29828 kB
+Inactive:          49752 kB
+Active(anon):      11364 kB
+Inactive(anon):      112 kB
+Active(file):      18464 kB
+Inactive(file):    49640 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+HighTotal:             0 kB
+HighFree:              0 kB
+LowTotal:         237624 kB
+LowFree:          112000 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:         11344 kB
+Mapped:             3208 kB
+Shmem:               128 kB
+Slab:              13792 kB
+SReclaimable:       8176 kB
+SUnreclaim:         5616 kB
+KernelStack:         808 kB
+PageTables:          200 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:      118812 kB
+Committed_AS:      24752 kB
+VmallocTotal:     761856 kB
+VmallocUsed:        8708 kB
+VmallocChunk:     641304 kB
+240000
+rootfs / rootfs rw 0 0
+tmpfs /dev tmpfs rw,nosuid,relatime,mode=755 0 0
+devpts /dev/pts devpts rw,relatime,mode=600,ptmxmode=000 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+/dev/block/actb /misc vfat ro,noatime,nodiratime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=continue 0 0
+/dev/block/actc /system ext4 ro,nodev,noatime,nodiratime,noauto_da_alloc 0 0
+none /sys/kernel/debug debugfs rw,relatime 0 0
+/dev/block/actk /mnt/data ext4 rw,nosuid,nodev,noatime,nodiratime,discard,nodelalloc 0 0
+/dev/block/mmcblk0p4 /mnt/mmc vfat rw,noatime,nodiratime,fmask=0077,dmask=0077,codepage=437,iocharset=iso8859-1,shortname=mixed,utf8,errors=continue 0 0
+/dev/block/loop0 /cfw ext4 rw,relatime 0 0
+tmpfs /cfw/dev tmpfs rw,nosuid,relatime,mode=755 0 0
+devpts /cfw/dev/pts devpts rw,relatime,mode=600,ptmxmode=000 0 0
+proc /cfw/proc proc rw,relatime 0 0
+sysfs /cfw/sys sysfs rw,relatime 0 0
+/dev/block/actb /cfw/misc vfat ro,noatime,nodiratime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=continue 0 0
+/dev/block/mmcblk0p4 /cfw/mnt/mmc vfat rw,noatime,nodiratime,fmask=0077,dmask=0077,codepage=437,iocharset=iso8859-1,shortname=mixed,utf8,errors=continue 0 0

@@ -1,0 +1,355 @@
+Version SGX_DDK_Android_RSCompute sgxddk 1.12@3052601 (release) owl_android
+System Version String: None
+pvrsrvkm 263782 0 - Live 0xbf010000
+atc260x_cap_gauge 26067 0 - Live 0xbf005000
+gpio_keys_polled 6924 0 - Live 0xbf000000
+--w-------    1 0        0            4096 Nov 28 23:05 [0;0mbind[0m
+--w-------    1 0        0            4096 Nov 28 23:05 [0;0muevent[0m
+--w-------    1 0        0            4096 Nov 28 23:05 [0;0munbind[0m
+[    1.276859] android_usb gadget: Number of LUNs=2
+[    1.276873]  lun0: LUN: removable file: (no medium)
+[    1.276883]  lun1: LUN: removable file: (no medium)
+[    1.277528] android_usb gadget: android_usb ready
+[    1.278387] atc260x-rtc atc2603c-rtc.0: setting system clock to 2026-11-28 23:01:49 UTC (1795906909)
+[    1.280422] ATC260X_POWER: create sysfs for atc260x power
+[    1.280490] ATC260X_POWER: temp_ctl_enable: 0 
+[    1.280500] ATC260X_POWER: temp_ctl_enable is not  enable
+[    1.280526] no_screen: 1 
+[    1.288274] charger=caf4b118 3526
+[    1.288289] set_vbus_path=c04653b8 set_apds_vbus_pd=c0465460
+[    1.288738] cpufreq: bond_opt=11
+[    1.289171] clk: Not disabling unused clocks
+[    1.289713] ====otgvbus_gpio: num-25, active-low---detect_type=3,idpin_type=0,vbus_type=2---
+[    1.301969] ALSA device list:
+[    1.301986]   No soundcards found.
+[    1.302299] open ttyS3    
+[    1.302834] Freeing unused kernel memory: 420K (c0a0e000 - c0a77000)
+[    1.307783] init (1): /proc/1/oom_adj is deprecated, please use /proc/1/oom_score_adj instead.
+>[    1.308284] init: starting 'ueventd'
+[    1.543999] ++++++++cpufreq ready++++++++
+[    1.544042] ++++++++pdata->freq_tab[0].freq_clip_max:504000++++++++
+[    1.544066] ++++++++pdata->freq_tab[1].freq_clip_max:504000++++++++
+[    1.550522] temp:43
+[    1.550601] OWL: Kernel Thermal management registered
+[    1.588238] atc2603c-audio atc260x-audio: ASoC: no dapm match for AOUT FL FR Mixer --> AOUT MIXER --> ADC0 Mux
+[    1.588290] atc2603c-audio atc260x-audio: ASoC: Failed to add route AOUT FL FR Mixer -> AOUT MIXER -> ADC0 Mux
+[    1.589319] [SNDRV]:[codec_hdmi_probe] codec_hdmi_probe!
+[    1.589319] 
+[    1.589547] codec_bluetooth_pcm_probe!!
+[    1.592244] [SNDRV]:[atm7059_link_snd_init] atm7059_link_init() called
+[    1.592244] 
+[    1.603109] soc-audio soc-audio:  atc2603c-dai <-> owl-audio-i2s mapping ok
+[    1.603534] [SNDRV]:[atm7059_link_snd_init] atm7059_link_init() called
+[    1.603534] 
+[    1.607254] soc-audio soc-audio:  atm7059-hdmi-dai <-> owl-audio-i2s mapping ok
+[    1.607643] [SNDRV]:[atm7059_link_snd_init] atm7059_link_init() called
+[    1.607643] 
+[    1.612501] soc-audio soc-audio:  bluetooth-pcm-dai <-> owl-audio-i2s mapping ok
+[    1.624039] acts_mmc_get_ro: Card read-only status 0
+[    1.625245] sd card init ok
+[    1.625282] mmc_add_card: bootdev 0x22
+[    1.625303] force sd2(emmc) host emmc_boot_card
+[    1.625343] mmc0: new high speed SDXC card at address 0001
+[    1.625927] ## md->name_idx: 0
+[    1.626457] mmcblk0: emmc_boot_card USD 58.2 GiB 
+[    1.635735]  mmcblk0: p1 p2 p3 p4
+[    1.654765] atc2603c_check_bat_online bat_v:4042
+[    1.654796] 
+[    1.654796] [power] Battery detected
+[    1.715954] [atc260x_wall_get_prop] first_power_on = false!
+[    1.742893] owl pinctrl: 1gpio_request_check_pinmux
+[    1.742943] owl pinctrl: 1CHECK PMX:P_UART2_RTSB has already been requested by b0120000.serial
+[    1.743017] owl pinctrl: 1gpio_request_check_pinmux
+[    1.743063] owl pinctrl: 1CHECK PMX:P_UART2_CTSB has already been requested by b0120000.serial
+[    1.743326] input: RG35XX Gamepad as /devices/platform/gpio-keys-polled.0/input/input1
+[    1.752449] EXT4-fs (mmcblk0p2): mounted filesystem without journal. Opts: noauto_da_alloc
+[    1.810987] EXT4-fs (mmcblk0p3): warning: mounting unchecked fs, running e2fsck is recommended
+[    1.813056] EXT4-fs (mmcblk0p3): mounted filesystem without journal. Opts: nodelalloc,discard
+>[    1.814816] init: processing action 0x3b728 (wait_for_coldboot_done)
+>[    1.814868] init: wait for /dev/.coldboot_done
+>[    1.814957] init: processing action 0x3b770 (mix_hwrng_into_linux_rng)
+>[    1.815059] init: /dev/hw_random not found
+>[    1.815148] init: processing action 0x3b7b8 (keychord_init)
+>[    1.815190] init: processing action 0x3b800 (console_init)
+[    1.815585] open ttyS3    
+>[    1.816301] init: cannot open '/initlogo.rle'
+>[    1.817366] init: processing action 0x3b848 (mix_hwrng_into_linux_rng)
+>[    1.817471] init: /dev/hw_random not found
+>[    1.817561] init: processing action 0x3b890 (property_service_init)
+>[    1.829915] init: Created socket '/dev/socket/property_service' with mode '666', user '0', group '0'
+>[    1.830004] init: processing action 0x3b8d8 (property_shutdown_check)
+>[    1.830115] init: persist.sys.shutok is init
+>[    1.830209] init: processing action 0x3b920 (signal_init)
+>[    1.830253] init: signal_init, recoverywhencrash: 4.
+>[    1.830337] init: signal_init, poweroffwhencrash not defined.
+>[    1.830563] init: processing action 0x3b968 (check_startup)
+>[    1.830699] init: processing action 0x3ae08 (early-boot)
+>[    1.835536] init: starting 'hwclock_update'
+>[    1.837109] init: starting 'loadapp'
+>[    1.838186] init: processing action 0x3ae80 (boot)
+[    1.839093] 
+[    1.839093] ----udc_set_plugstate--PLUGSTATE_OUT--
+[    1.839256] android_work: did not send uevent (0 0   (null))
+[    1.839534] [PowerGate] name: 'usb3', on: 0, before SPS_PG_CTL: 0x707760
+[    1.839573] [PowerGate] name: 'usb3', on: 0, after SPS_PG_CTL: 0x707360
+[    1.839597] 
+[    1.839597] ------------dwc3_clk_exit----------
+[    1.839889] 
+[    1.839889]  debug idpin set =1 !!
+[    1.847841] ATC260X_GAUGE: ========This is a new reconstructed gauge by actions==========
+[    1.847884] ATC260X_GAUGE: [atc260x_gauge_init] drv name:atc260x_cap_gauge, drv version:Actions-v1-20150720151405
+[    1.848806] ATC260X_GAUGE: [gauge_create_sysfs] create sysfs for gauge
+[    1.848944] ATC260X_GAUGE: cfg_items.support_battery_temperature not config
+[    1.849034] ATC260X_GAUGE: [get_pmu_ic_type]pmu type is 1
+[    1.849062] ATC260X_GAUGE: [init_gauge] PMU current ratio:3
+[    1.849329] ATC260X_GAUGE: [init_gauge] first_product:0
+[    1.849366] ATC260X_GAUGE: [resistor_init] inited ch_resistor : 150, inited disch_resistor:250
+[    1.849583] ATC260X_GAUGE: icm does not work normally!
+[    1.962849] 
+[    1.962849]  debug idpin set =0 !!
+[    1.963221] 
+[    1.963221] ----udc_set_plugstate--PLUGSTATE_IN-2--
+[    1.963258] 
+[    1.963258] ------------dwc3_clk_init-----ic=1-----
+[    1.965442] [PowerGate] name: 'usb3', on: 1, before SPS_PG_CTL: 0x703360
+[    1.965535] [PowerGate] name: 'usb3', on: 1, after SPS_PG_CTL: 0x707760
+[    2.133688] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.133722]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.134415] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.134439]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.135223] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[    2.136065] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 1
+[    2.136791] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.136816]  GS705A phy init for xhci 11:14:49
+[    2.141429] xhci-hcd xhci-hcd.0.auto: irq 55, io mem 0xb0400000
+[    2.141730] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+[    2.141784] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    2.141823] usb usb1: Product: xHCI Host Controller
+[    2.141853] usb usb1: Manufacturer: Linux 3.10.37 xhci-hcd
+[    2.141879] usb usb1: SerialNumber: xhci-hcd.0.auto
+[    2.145169] hub 1-0:1.0: USB hub found
+[    2.145264] hub 1-0:1.0: 1 port detected
+[    2.146202] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[    2.146999] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 2
+[    2.147064] 
+[    2.147064] #xhci_start#
+[    2.147106] --allen--atc260x_enable_vbusotg: on=0 
+[    2.159755]  ss_try_next_mode:lfps_src_mode=1
+[    2.267423] FAT-fs (mmcblk0p4): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    2.312654] plug_mask :0x0000000f
+[    2.330436] --allen--atc260x_enable_vbusotg: on=1 
+[    2.334725] usb usb2: New USB device found, idVendor=1d6b, idProduct=0003
+[    2.334735] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    2.334742] usb usb2: Product: xHCI Host Controller
+[    2.334748] usb usb2: Manufacturer: Linux 3.10.37 xhci-hcd
+[    2.334754] usb usb2: SerialNumber: xhci-hcd.0.auto
+[    2.336132] hub 2-0:1.0: USB hub found
+[    2.336154] hub 2-0:1.0: 1 port detected
+[    2.336379] 
+[    2.336379]  write usb_con_msg USB_A_IN
+>[    2.336581] init: waitpid returned pid 96, status = 00000000
+>[    2.336596] init: process 'hwclock_update', pid 96 exited
+>[    2.336660] init: processing action 0x3b9b0 (queue_property_triggers)
+>[    2.336683] init: processing action 0x3b120 (property:sys.powerctl=*)
+>[    2.336694] init: property 'sys.powerctl' doesn't exist while expanding '${sys.powerctl}'
+>[    2.336766] init: powerctl: cannot expand '${sys.powerctl}'
+>[    2.336818] init: processing action 0x3b170 (property:ro.debuggable=1)
+>[    2.336974] init: starting 'console'
+[    2.337621] open ttyS3    
+[    2.425872] 
+[    2.425872]  debug idpin set =1 !!
+[    2.425966] 
+[    2.425966] ----udc_set_plugstate--PLUGSTATE_OUT--
+[    2.426055] xhci-hcd xhci-hcd.0.auto: remove, state 1
+[    2.426079] usb usb2: USB disconnect, device number 1
+[    2.426680] xhci-hcd xhci-hcd.0.auto: USB bus 2 deregistered
+[    2.426861] xhci-hcd xhci-hcd.0.auto: remove, state 1
+[    2.426880] usb usb1: USB disconnect, device number 1
+[    2.427577] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.427586]  GS705A phy init for xhci 11:14:49
+[    2.427706] xhci-hcd xhci-hcd.0.auto: USB bus 1 deregistered
+[    2.427926] [PowerGate] name: 'usb3', on: 0, before SPS_PG_CTL: 0x707760
+[    2.427935] [PowerGate] name: 'usb3', on: 0, after SPS_PG_CTL: 0x707360
+[    2.427942] 
+[    2.427942] ------------dwc3_clk_exit----------
+[    2.427949] 
+[    2.427949]  write usb_con_msg USB_A_OUT
+[    2.427949] 
+[    2.428121] 
+[    2.428121] ----udc_set_plugstate--PLUGSTATE_IN-3--
+[    2.428131] 
+[    2.428131] ------------dwc3_clk_init-----ic=1-----
+[    2.430057] [PowerGate] name: 'usb3', on: 1, before SPS_PG_CTL: 0x703360
+[    2.430120] [PowerGate] name: 'usb3', on: 1, after SPS_PG_CTL: 0x707760
+[    2.596940] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.596950]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.597075] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.597081]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.597275] 
+[    2.597275]  write usb_con_msg USB_B_IN
+[    2.597275] 
+[    2.597499] android_usb: already disabled
+>[    2.606148] init: starting 'adbd'
+[    2.612880] adb_open
+[    2.612920] mtp_bind_config
+[    2.612989] adb_bind_config
+[    2.629423] EXT4-fs (loop0): warning: mounting unchecked fs, running e2fsck is recommended
+[    2.630088] EXT4-fs (loop0): mounted filesystem without journal. Opts: (null)
+[    3.292716] store_moto: set moto pwm (0) 
+[    3.506406] mtp_open
+[    3.549239] temp:43
+[    4.216345] set_par(0)
+[    5.549220] temp:43
+[    7.549206] temp:42
+[    9.549265] temp:43
+[   11.549375] temp:42
+[   13.549214] temp:42
+[   15.549342] temp:42
+[   17.549198] temp:42
+[   17.613961] dwc3_charging_monitor 83 set adaptor mode!
+[   17.614000] [atc260x_set_usb_plugin_type]usb_pluged_type = 2
+[   17.633244] Connected to usb adapter actually
+[   17.694234] ATC260X_GAUGE: charge status changed!
+[    2.224694] ATC260X_GAUGE: [update_discharge_resistor]err:resp_ocv=4019,batv=4039!!
+[   17.714955] ATC260X_POWER: update_charge_state:power  status change, cur=0x1, pre=0x0
+[   17.716028] ATC260X_POWER: atc260x_charger_adjust_current:set constant current:1000mA(binary:8)
+[   17.889401] dwc3_gadget_reset_interrupt!!!!!!!
+[   17.944216] [atc260x_set_usb_plugin_type]usb_pluged_type = 1
+[   17.978436] android_work: sent uevent USB_STATE=CONNECTED
+[   18.004416] usb serialnumber config is 1
+[   18.213974] --allen--<set_my_work_led> 11111 my_led_status=0 
+[   18.226155] android_usb gadget: high-speed config #1: android
+[   18.226350] android_work: sent uevent USB_STATE=CONFIGURED
+[   18.361898] usb serialnumber config is 1
+[   19.549198] temp:42
+[   19.715732] ATC260X_POWER: atc260x_charger_adjust_current:set constant current:1000mA(binary:8)
+[   21.549337] temp:42
+[   21.716090] ATC260X_POWER: turn_on_charger_if_needed:charger turn on
+[   23.549217] temp:42
+[   25.549298] temp:43
+[   27.549256] temp:43
+[   27.814279] ATC260X_GAUGE: charge status changed!
+[   27.959853] [atc260x_set_charger_current]the current set to be:4(500)(old=1000)
+[   29.549407] temp:43
+[   30.014826] [atc260x_set_charger_current]the current set to be:1(100)(old=500)
+[   31.549375] temp:42
+[   31.574581] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[   33.549600] temp:42
+[   35.549178] temp:43
+[   37.549352] temp:43
+[   39.549222] temp:43
+[   41.549286] temp:42
+[   43.549229] temp:43
+[   45.549279] temp:42
+[   47.549190] temp:43
+[   49.549357] temp:43
+[   51.549220] temp:44
+[   53.549737] temp:42
+[   55.549219] temp:42
+[   57.549302] temp:43
+[   59.549229] temp:43
+[   61.549441] temp:43
+[   63.549216] temp:43
+[   65.549202] temp:43
+[   67.549258] temp:42
+[   69.549307] temp:43
+[   71.549311] temp:43
+[   73.549214] temp:43
+[   75.549357] temp:43
+[   77.549188] temp:43
+[   79.549608] temp:43
+[   81.549591] temp:43
+[   83.549189] temp:41
+[   85.549202] temp:42
+[   87.549200] temp:43
+[   89.549229] temp:43
+[   91.549199] temp:43
+[   93.549372] temp:43
+[   95.549209] temp:42
+[   97.549309] temp:43
+[   99.549233] temp:43
+[  101.549309] temp:43
+[  103.549223] temp:43
+[  105.549255] temp:43
+[  107.549386] temp:43
+[  109.549429] temp:43
+[  111.549648] temp:43
+[  113.549201] temp:43
+[  115.549281] temp:42
+[  117.549195] temp:43
+[  119.549296] temp:44
+[  121.549245] temp:44
+[  123.549301] temp:44
+[  125.549285] temp:43
+[  127.549245] temp:43
+[  129.549261] temp:43
+[  131.549189] temp:43
+[  133.549339] temp:42
+[  135.549203] temp:43
+[  137.549331] temp:43
+[  139.549470] temp:43
+[  141.549292] temp:43
+[  143.549205] temp:43
+[  145.549271] temp:42
+[  147.549255] temp:43
+[  149.549165] temp:42
+[  151.549294] temp:43
+[  153.549272] temp:43
+[  155.549360] temp:43
+[  157.549205] temp:43
+[  159.549661] temp:42
+[  161.549228] temp:43
+[  163.549302] temp:42
+[  165.549219] temp:43
+[  167.549342] temp:40
+[  169.549257] temp:42
+[  171.549227] temp:42
+[  173.549240] temp:43
+[  175.549204] temp:43
+[  177.549373] temp:43
+[  179.549293] temp:43
+[  181.549325] temp:43
+[  183.549191] temp:43
+[  185.549348] temp:42
+[  187.549491] temp:43
+[  189.549219] temp:41
+[  191.549217] temp:43
+[  193.549211] temp:44
+[  195.549219] temp:43
+[  197.549246] temp:43
+[  199.549232] temp:44
+[  201.549197] temp:44
+[  203.549317] temp:41
+[  205.549188] temp:43
+[  207.549333] temp:43
+[  209.549215] temp:44
+[  211.549386] temp:44
+[  213.549233] temp:43
+[  213.705303] PVR_K:(Error): PVRSyncInitServices: PVRSRVProcessConnect failed
+[  213.705324] PVR_K:(Error): PVRSyncDeviceInit: Failed to initialise services
+[  215.549357] temp:43
+[  217.549528] temp:44
+[  219.549297] temp:43
+[  221.549207] temp:43
+[  223.549198] temp:43
+[  225.549237] temp:45
+[  227.549209] temp:44
+[  229.549201] temp:42
+[  231.549211] temp:44
+[  233.549286] temp:43
+[  235.549313] temp:42
+[  237.549184] temp:43
+[  239.549269] temp:44
+[  241.549187] temp:43
+[  243.549268] temp:43
+[  245.549382] temp:43
+[  247.549172] temp:43
+[  249.549276] temp:44
+[  251.549190] temp:44
+[  253.549264] temp:44
+[  255.549227] temp:44
+[  257.549284] temp:44
+[  259.549203] temp:44
+[  261.549265] temp:43
+[  263.549212] temp:44
+[  265.549551] temp:43

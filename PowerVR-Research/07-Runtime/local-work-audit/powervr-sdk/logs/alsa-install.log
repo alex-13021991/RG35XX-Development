@@ -1,0 +1,234 @@
+Making install in doc
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+Making install in pictures
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc/pictures»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc/pictures»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc/pictures»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc/pictures»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/doc»
+Making install in include
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+Making install in sound
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+Making install in uapi
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound/uapi»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound/uapi»
+make[4]: Цель «install-exec-am» не требует выполнения команд.
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/alsa/sound/uapi'
+ /usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/uapi/asound_fm.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/uapi/hdsp.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/uapi/hdspm.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/uapi/sb16_csp.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/uapi/sscape_ioctl.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/uapi/emu10k1.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/uapi/asoc.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/uapi/tlv.h '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/alsa/sound/uapi'
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound/uapi»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound/uapi»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+make[4]: Цель «install-exec-am» не требует выполнения команд.
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/alsa/sound'
+ /usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/asound_fm.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/hdsp.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/hdspm.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/sb16_csp.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/sscape_ioctl.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/emu10k1.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/asoc.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/tlv.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sound/type_compat.h '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/alsa/sound'
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/sound»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+if ! test -r alsa/local.h; then \
+	ln -s /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include alsa; \
+fi
+for f in asoundlib.h version.h; do \
+	if ! test -r /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/$f; then \
+		ln -s /home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/$f /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/$f; \
+	fi; \
+done
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+if ! test -r alsa/local.h; then \
+	ln -s /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include alsa; \
+fi
+for f in asoundlib.h version.h; do \
+	if ! test -r /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/$f; then \
+		ln -s /home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include/$f /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/$f; \
+	fi; \
+done
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/alsa'
+ /usr/bin/install -c -m 644 asoundlib.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/asoundef.h version.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/global.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/input.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/output.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/error.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/conf.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/control.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/control_plugin.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/control_external.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/pcm.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/pcm_old.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/timer.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/pcm_plugin.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/pcm_rate.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/pcm_external.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/pcm_extplug.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/pcm_ioplug.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/rawmidi.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/hwdep.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/mixer.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/mixer_abst.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/seq_event.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/seq.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/seqmid.h /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/seq_midi_event.h '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/alsa'
+make  install-data-hook
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+test -d /home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/sys || mkdir -p /home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/sys
+/usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sys.h /home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/sys/asoundlib.h
+/usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/include/sys.h /home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/include/asoundlib.h
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/include»
+Making install in src
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+Making install in control
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/control»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/control»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/control»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/control»
+Making install in mixer
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/mixer»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/mixer»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/mixer»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/mixer»
+Making install in pcm
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+make[4]: Цель «install-exec-am» не требует выполнения команд.
+make[4]: Цель «install-data-am» не требует выполнения команд.
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/pcm»
+Making install in timer
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/timer»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/timer»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/timer»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/timer»
+Making install in rawmidi
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/rawmidi»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/rawmidi»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/rawmidi»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/rawmidi»
+Making install in hwdep
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/hwdep»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/hwdep»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/hwdep»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/hwdep»
+Making install in seq
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/seq»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/seq»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/seq»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/seq»
+Making install in conf
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+Making install in cards
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/cards»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/cards»
+make[4]: Цель «install-exec-am» не требует выполнения команд.
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/alsa/cards'
+ /usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/aliases.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/AACI.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ATIIXP.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ATIIXP-SPDMA.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ATIIXP-MODEM.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/AU8810.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/AU8820.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/AU8830.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/Audigy.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/Audigy2.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/Aureon51.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/Aureon71.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/CA0106.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/CMI8338.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/CMI8338-SWIEC.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/CMI8738-MC6.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/CMI8738-MC8.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/CMI8788.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/CS46xx.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/Echo_Echo3G.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/EMU10K1.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/EMU10K1X.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ENS1370.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ENS1371.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ES1968.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/FM801.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/FWSpeakers.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/FireWave.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/GUS.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/HDA-Intel.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/HdmiLpeAudio.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ICE1712.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ICE1724.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ICH.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ICH4.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/ICH-MODEM.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/Loopback.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/Maestro3.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/NFORCE.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/PC-Speaker.conf '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/alsa/cards'
+ /usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/pistachio-card.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/PMac.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/PMacToonie.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/PS3.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/RME9636.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/RME9652.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/SI7018.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/SB-XFi.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/TRID4DWAVENX.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/USB-Audio.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/YMF744.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/vc4-hdmi.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/VIA686A.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/VIA8233.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/VIA8233A.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/VIA8237.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/VX222.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/VXPocket.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/cards/VXPocket440.conf '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/alsa/cards'
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/cards»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/cards»
+Making install in ctl
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/ctl»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/ctl»
+make[4]: Цель «install-exec-am» не требует выполнения команд.
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/alsa/ctl'
+ /usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/ctl/default.conf '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/alsa/ctl'
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/ctl»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/ctl»
+Making install in pcm
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/pcm»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/pcm»
+make[4]: Цель «install-exec-am» не требует выполнения команд.
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/alsa/pcm'
+ /usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/default.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/front.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/rear.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/center_lfe.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/side.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/surround21.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/surround40.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/surround41.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/surround50.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/surround51.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/surround71.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/iec958.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/hdmi.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/modem.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/dmix.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/dsnoop.conf /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/pcm/dpl.conf '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/alsa/pcm'
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/pcm»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf/pcm»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+make[4]: Цель «install-exec-am» не требует выполнения команд.
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/alsa'
+ /usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf/alsa.conf '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/alsa'
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src/conf»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/lib/arm-linux-gnueabihf'
+ /bin/bash ../libtool   --mode=install /usr/bin/install -c   libasound.la '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/lib/arm-linux-gnueabihf'
+libtool: install: /usr/bin/install -c .libs/libasound.so.2.0.0 /home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/lib/arm-linux-gnueabihf/libasound.so.2.0.0
+libtool: install: (cd /home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/lib/arm-linux-gnueabihf && { ln -s -f libasound.so.2.0.0 libasound.so.2 || { rm -f libasound.so.2 && ln -s libasound.so.2.0.0 libasound.so.2; }; })
+libtool: install: (cd /home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/lib/arm-linux-gnueabihf && { ln -s -f libasound.so.2.0.0 libasound.so || { rm -f libasound.so && ln -s libasound.so.2.0.0 libasound.so; }; })
+libtool: install: /usr/bin/install -c .libs/libasound.lai /home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/lib/arm-linux-gnueabihf/libasound.la
+libtool: warning: remember to run 'libtool --finish /usr/lib/arm-linux-gnueabihf'
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/src»
+Making install in modules
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+Making install in mixer
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+Making install in simple
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer/simple»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer/simple»
+make[4]: Цель «install-data-am» не требует выполнения команд.
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer/simple»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer/simple»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+make[4]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+make[4]: Цель «install-exec-am» не требует выполнения команд.
+make[4]: Цель «install-data-am» не требует выполнения команд.
+make[4]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules/mixer»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/modules»
+Making install in aserver
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/aserver»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/aserver»
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/bin'
+  /bin/bash ../libtool   --mode=install /usr/bin/install -c aserver '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/bin'
+libtool: warning: '../src/libasound.la' has not been installed in '/usr/lib/arm-linux-gnueabihf'
+libtool: install: /usr/bin/install -c .libs/aserver /home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/bin/aserver
+make[2]: Цель «install-data-am» не требует выполнения команд.
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/aserver»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/aserver»
+Making install in test
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+Making install in .
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+Making install in lsb
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test/lsb»
+make[3]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test/lsb»
+make[3]: Цель «install-exec-am» не требует выполнения команд.
+make[3]: Цель «install-data-am» не требует выполнения команд.
+make[3]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test/lsb»
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test/lsb»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/test»
+Making install in utils
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/utils»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/utils»
+make[2]: Цель «install-exec-am» не требует выполнения команд.
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/aclocal'
+ /usr/bin/install -c -m 644 /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/utils/alsa.m4 '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/share/aclocal'
+ /usr/bin/mkdir -p '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/lib/arm-linux-gnueabihf/pkgconfig'
+ /usr/bin/install -c -m 644 alsa.pc alsa-topology.pc '/home/alex/RG35XX/Work/powervr-sdk/sdk/sysroot/usr/lib/arm-linux-gnueabihf/pkgconfig'
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/utils»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237/utils»
+make[1]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237»
+make[2]: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237»
+make[2]: Цель «install-exec-am» не требует выполнения команд.
+make[2]: Цель «install-data-am» не требует выполнения команд.
+make[2]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237»
+make[1]: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/build/alsa-glibc237»

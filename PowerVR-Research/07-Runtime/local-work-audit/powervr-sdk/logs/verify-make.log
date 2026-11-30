@@ -1,0 +1,6 @@
+make: вход в каталог «/home/alex/RG35XX/Work/powervr-sdk/release/PowerVR-SDK/examples»
+"/home/alex/RG35XX/Work/powervr-sdk/release/PowerVR-SDK/bin/rg35xx-cc" -I"/home/alex/RG35XX/Work/powervr-sdk/release/PowerVR-SDK/include/SDL2" sdl-check.c -lSDL2 -lrg-device -lGLESv2 -lm -o sdl-check
+"/home/alex/RG35XX/Work/powervr-sdk/release/PowerVR-SDK/bin/rg35xx-cc" -I"/home/alex/RG35XX/Work/powervr-sdk/release/PowerVR-SDK/include/SDL2" gl4es-check.c -lSDL2 -lGL -ldl -o gl4es-check
+"/home/alex/RG35XX/Work/powervr-sdk/release/PowerVR-SDK/bin/rg35xx-cc" lcd-check.c -lrg-lcd -lGLESv2 -o lcd-check
+"/home/alex/RG35XX/Work/powervr-sdk/release/PowerVR-SDK/bin/rg35xx-cxx" -std=c++17 cxx-check.cpp -o cxx-check
+make: выход из каталога «/home/alex/RG35XX/Work/powervr-sdk/release/PowerVR-SDK/examples»
