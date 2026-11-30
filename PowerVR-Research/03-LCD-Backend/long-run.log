@@ -1,0 +1,9 @@
+CPU core=0 busy_pct=7.22
+CPU core=1 busy_pct=0.42
+CPU core=2 busy_pct=0.12
+CPU core=3 busy_pct=0.18
+RESULT mode=window interval=2 sprites=1000 frames=3629 seconds=60.011867 render_fps=60.471 submit_fps=60.471 draw_ms=0.1473 finish_ms=0.0027 read_ms=0.0025 present_ms=16.3700 maxrss_kib=9396 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=3629 wait_events_hz=60.471 wait_ms=15.9581 swap_ms=0.3980 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b70000-b6b71000 r-xp 00000000 b3:14 30043      /mnt/mmc/.pvr-lcd-benchmark/lib/libpvrPVR2D_FLIPWSEGL.so
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480

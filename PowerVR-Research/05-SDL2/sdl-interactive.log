@@ -1,0 +1,200 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+
+SDL version=2.26.5 video=rg35xx audio=alsa
+
+JOYSTICKS 1
+
+JOYSTICK name=RG35XX Gamepad buttons=12 axes=6
+
+RENDERER name=opengles2 flags=0xe
+
+GL renderer=PowerVR SGX 544MP version=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+
+TEXTURE SDL_PIXELFORMAT_RGB565 OK
+
+TEXTURE SDL_PIXELFORMAT_RGB24 OK
+
+TEXTURE SDL_PIXELFORMAT_RGBA8888 OK
+
+TARGET_PIXEL 0xff0000ff OK
+
+AUDIO opened 44100 Hz channels=2 samples=1024
+
+VOLUME initial=40
+
+RUMBLE has=1 result=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeDown
+
+INPUT type=1539 button_or_axis=11 value=0
+
+KEY VolumeDown
+
+INPUT type=1539 button_or_axis=11 value=0
+
+KEY VolumeDown
+
+INPUT type=1539 button_or_axis=11 value=0
+
+KEY VolumeDown
+
+INPUT type=1539 button_or_axis=11 value=0
+
+KEY VolumeDown
+
+INPUT type=1539 button_or_axis=11 value=0
+
+INPUT type=1539 button_or_axis=0 value=0
+
+INPUT type=1539 button_or_axis=1 value=0
+
+INPUT type=1539 button_or_axis=3 value=0
+
+INPUT type=1539 button_or_axis=2 value=0
+
+INPUT type=1539 button_or_axis=0 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+INPUT type=1539 button_or_axis=0 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=1 value=0
+
+INPUT type=1539 button_or_axis=10 value=0
+
+INPUT type=1539 button_or_axis=2 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeDown
+
+INPUT type=1539 button_or_axis=11 value=0
+
+KEY VolumeDown
+
+INPUT type=1539 button_or_axis=11 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+KEY VolumeUp
+
+INPUT type=1539 button_or_axis=10 value=0
+
+SDL_RENDER frames=2720 fps=60.432 events=84 logical=320x240 geometry=OK rotation=OK blending=OK target=OK
+
+SDL_TEST_PASS
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+

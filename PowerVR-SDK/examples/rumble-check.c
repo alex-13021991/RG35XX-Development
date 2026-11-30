@@ -1,0 +1,3 @@
+#include <SDL.h>
+#include <stdio.h>
+int main(void){setvbuf(stdout,0,_IOLBF,0);if(SDL_Init(SDL_INIT_JOYSTICK|SDL_INIT_EVENTS))return 1;SDL_Joystick*j=SDL_NumJoysticks()?SDL_JoystickOpen(0):0;if(!j)return 2;printf("RUMBLE device=%s supported=%d\n",SDL_JoystickName(j),SDL_JoystickHasRumble(j));int result=0;for(int i=0;i<3;i++){int r=SDL_JoystickRumble(j,45000,45000,250);printf("RUMBLE pulse=%d result=%d\n",i+1,r);if(r)result=3;Uint32 start=SDL_GetTicks();while(SDL_GetTicks()-start<2500){SDL_Event e;while(SDL_PollEvent(&e)){}SDL_Delay(10);}}SDL_JoystickRumble(j,0,0,0);SDL_JoystickClose(j);SDL_Quit();return result;}

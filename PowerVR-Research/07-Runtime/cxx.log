@@ -1,0 +1,6 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+
+C++17 PowerVR SDK exceptions OK cwd="/mnt/mmc/.powervr-sdk-test" time_t=4 off_t=8
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+

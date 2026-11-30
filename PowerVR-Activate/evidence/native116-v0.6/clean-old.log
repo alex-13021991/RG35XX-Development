@@ -1,0 +1,4 @@
+kernel.dtb: OK
+
+Old PowerVR installation removed. Original DTB backup retained. Native uImage unchanged.
+

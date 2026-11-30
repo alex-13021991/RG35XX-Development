@@ -1,0 +1,18 @@
+Linux localhost 3.10.37 #116 SMP PREEMPT Thu Apr 6 20:31:58 CEST 2023 armv7l GNU/Linux
+PowerVR-GarlicOS-1.4.9 native116 v0.5
+1942cdac2445802d39415f7abbe50a70952fc0f350c99cc2f6878464183e8e8f  /misc/uImage
+Linux localhost 3.10.37 #116 SMP PREEMPT Thu Apr 6 20:31:58 CEST 2023 armv7l GNU/Linux
+Gamepad REGISTERED
+Audio REGISTERED
+Version SGX_DDK_Linux_XOrg sgxddk MAIN@3625561 (release) omap_linux
+System Version String: SGX revision = 115
+crw-rw-rw-    1 0        1003     226,   0 Nov 29 12:54 /dev/dri/card0
+PowerVR READY
+test_rc=0
+GL_VENDOR=Imagination Technologies
+GL_RENDERER=PowerVR SGX 544MP
+GL_VERSION=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+640x480 shader triangle: 300 frames, 57389 us total, 191 us/frame (offscreen, no vsync)
+center pixel=66,69,123,255 GL_error=0x0
+GLES TEST PASS
+e7b1531aaeb7e92b8f37d35347785c571b83b5c3104671a3e494a7c6c39a3bfb  kernel.dtb

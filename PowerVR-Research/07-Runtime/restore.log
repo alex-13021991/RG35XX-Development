@@ -1,0 +1,8 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+
+RESTORE_CASE normal bpp=32 offset=0,960 OK
+
+RESTORE_CASE EGL_failure bpp=32 offset=0,960 OK
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+

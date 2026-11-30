@@ -1,0 +1,30 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+
+SDL version=2.26.5 video=rg35xx audio=alsa
+
+JOYSTICKS 1
+
+JOYSTICK name=RG35XX Gamepad buttons=12 axes=6
+
+RENDERER name=software flags=0xd
+
+TEXTURE SDL_PIXELFORMAT_RGB565 OK
+
+TEXTURE SDL_PIXELFORMAT_RGB24 OK
+
+TEXTURE SDL_PIXELFORMAT_RGBA8888 OK
+
+TARGET_PIXEL 0xff0000ff OK
+
+AUDIO opened 44100 Hz channels=2 samples=1024
+
+VOLUME initial=37
+
+RUMBLE has=1 result=0
+
+SDL_RENDER frames=36 fps=11.784 events=0 logical=320x240 geometry=OK rotation=OK blending=OK target=OK
+
+SDL_TEST_PASS
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+

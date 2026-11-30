@@ -1,0 +1,29 @@
+start_rc=0
+gles_rc=0
+eglInitialize=1 EGL=1.4 error=0x3000
+EGL vendor=Imagination Technologies
+EGL version=1.4 build 1.14@3625561 (MAIN)
+EGL extensions=EGL_IMG_client_api_ogl EGL_KHR_image EGL_KHR_image_base EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_renderbuffer_image EGL_KHR_vg_parent_image EGL_IMG_cl_image EGL_KHR_fence_sync EGL_IMG_context_priority EGL_IMG_hibernate_process EGL_IMG_image_plane_attribs EGL_KHR_surfaceless_context EGL_KHR_wait_sync EGL_KHR_create_context 
+choose=1 configs=1 error=0x3000
+surface=0xb6fcede0 context=0xb6fcf9f8 current=1 error=0x3000
+GL_VENDOR=Imagination Technologies
+GL_RENDERER=PowerVR SGX 544MP
+GL_VERSION=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+640x480 shader triangle: 300 frames, 53217 us total, 177 us/frame (offscreen, no vsync)
+center pixel=66,69,123,255 GL_error=0x0
+GLES TEST PASS
+ 0 [atm7059link    ]: atm7059_link - atm7059_link
+                      atm7059_link
+4096
+[   15.816245] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[   17.548047] temp:44
+[   19.547881] temp:44
+[   21.547913] temp:41
+[   23.547833] temp:44
+[   25.547954] temp:44
+[   27.547788] temp:42
+[   29.548001] temp:43
+[   29.697668] PVR_K: UM DDK-(3625561) and KM DDK-(3625561) match. [ OK ]
+[   29.899974] InitFBinfo uiFBDevID: 0.
+[   29.900067] omaplfb: OMAPLFBInitFBDev: Device 1: Unknown FB format
+[   29.900076] InitFBinfo uiFBDevID: 1.

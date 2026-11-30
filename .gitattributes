@@ -7,3 +7,18 @@ HardwareDump/Published/20261126-research/**/*.csv -text !eol
 HardwareDump/Published/20261126-research/private/profile.zip binary !eol
 Firmware/GarlicOS-1.4.9-Repaired/*.zip binary
 Firmware/GarlicOS-1.4.9-Repaired/verification*.txt text eol=lf
+
+PowerVR-*/**/*.zip binary
+PowerVR-*/**/*.part* binary
+PowerVR-*/**/*.xz binary
+PowerVR-*/**/*.ko binary
+PowerVR-*/**/*.so* binary
+PowerVR-Activate/evidence/** -text !eol whitespace=-blank-at-eol
+PowerVR-Research/**/*.log -text !eol whitespace=-blank-at-eol
+PowerVR-Research/**/*.csv -text !eol
+PowerVR-Activate/evidence/** whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+PowerVR-Research/**/*.log whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+PowerVR-SDK/licenses/** -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+PowerVR-Research/**/*.csv -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+PowerVR-Research/**/*.txt -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+PowerVR-SDK/patches/*.patch -text !eol whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab

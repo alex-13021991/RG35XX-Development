@@ -1,0 +1,30 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+
+Linux localhost 3.10.37 #116 SMP PREEMPT Thu Apr 6 20:31:58 CEST 2023 armv7l GNU/Linux
+
+1008000
+
+EGL_CONFIG id=9 rgba=5/6/5/0
+
+EGL 1.4 surface=window 640x480 interval=2
+
+GL PowerVR SGX 544MP
+
+CPU core=0 busy_pct=6.88
+
+CPU core=1 busy_pct=0.20
+
+CPU core=2 busy_pct=0.20
+
+CPU core=3 busy_pct=0.20
+
+RESULT mode=window interval=2 sprites=1000 frames=303 seconds=5.002592 render_fps=60.569 submit_fps=60.569 draw_ms=0.1551 finish_ms=0.0026 read_ms=0.0024 present_ms=16.3353 maxrss_kib=9396 scanout_fps=UNMEASURED
+
+DISPLAY vsync_waits=303 wait_events_hz=60.569 wait_ms=15.9214 swap_ms=0.4000 actual_unique_lcd_frames=UNMEASURED
+
+GL_ERROR 0x0
+
+WSEGL_MAP b6b30000-b6b31000 r-xp 00000000 b3:14 30043      /mnt/mmc/.pvr-lcd-benchmark/lib/libpvrPVR2D_FLIPWSEGL.so
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+

@@ -1,0 +1,265 @@
+Linux localhost 3.10.37 #116 SMP PREEMPT Thu Apr 6 20:31:58 CEST 2023 armv7l GNU/Linux
+1942cdac2445802d39415f7abbe50a70952fc0f350c99cc2f6878464183e8e8f  /misc/uImage
+1008000
+5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942  lib/libpvrPVR2D_FLIPWSEGL.so
+5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942  backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+CASE backend=FLIP mode=window interval=2 sprites=0
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=4.81
+CPU core=1 busy_pct=41.53
+CPU core=2 busy_pct=1.00
+CPU core=3 busy_pct=0.66
+RESULT mode=window interval=2 sprites=0 frames=183 seconds=3.014455 render_fps=60.708 submit_fps=60.708 draw_ms=0.0792 finish_ms=0.0009 read_ms=0.0008 present_ms=16.3860 maxrss_kib=9088 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=183 wait_events_hz=60.708 wait_ms=16.1742 swap_ms=0.2053 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b40000-b6b41000 r-xp 00000000 b3:14 103907     /mnt/mmc/.pvr-lcd-benchmark/backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+REPEAT=1
+CASE backend=FLIP mode=window interval=0 sprites=100
+EGL 1.4 surface=window 640x480 interval=0
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=15.24
+CPU core=1 busy_pct=79.44
+CPU core=2 busy_pct=11.55
+CPU core=3 busy_pct=20.98
+RESULT mode=window interval=0 sprites=100 frames=4209 seconds=4.000601 render_fps=1052.092 submit_fps=1052.092 draw_ms=0.0800 finish_ms=0.0010 read_ms=0.0009 present_ms=0.8623 maxrss_kib=9228 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=0 wait_events_hz=0.000 wait_ms=0.0010 swap_ms=0.8561 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b80000-b6b81000 r-xp 00000000 b3:14 103907     /mnt/mmc/.pvr-lcd-benchmark/backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=FLIP mode=window interval=2 sprites=100
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=7.43
+CPU core=1 busy_pct=1.26
+CPU core=2 busy_pct=1.01
+CPU core=3 busy_pct=1.50
+RESULT mode=window interval=2 sprites=100 frames=243 seconds=4.009171 render_fps=60.611 submit_fps=60.611 draw_ms=0.1716 finish_ms=0.0024 read_ms=0.0023 present_ms=16.3081 maxrss_kib=9224 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=243 wait_events_hz=60.611 wait_ms=15.9169 swap_ms=0.3770 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6bc0000-b6bc1000 r-xp 00000000 b3:14 103907     /mnt/mmc/.pvr-lcd-benchmark/backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=FLIP mode=window interval=0 sprites=1000
+EGL 1.4 surface=window 640x480 interval=0
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=6.34
+CPU core=1 busy_pct=10.67
+CPU core=2 busy_pct=1.52
+CPU core=3 busy_pct=14.47
+RESULT mode=window interval=0 sprites=1000 frames=1457 seconds=4.001877 render_fps=364.079 submit_fps=364.079 draw_ms=0.1438 finish_ms=0.0026 read_ms=0.0024 present_ms=2.5838 maxrss_kib=9396 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=0 wait_events_hz=0.000 wait_ms=0.0027 swap_ms=2.5717 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b90000-b6b91000 r-xp 00000000 b3:14 103907     /mnt/mmc/.pvr-lcd-benchmark/backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=FLIP mode=window interval=2 sprites=1000
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=6.13
+CPU core=1 busy_pct=1.25
+CPU core=2 busy_pct=0.25
+CPU core=3 busy_pct=0.25
+RESULT mode=window interval=2 sprites=1000 frames=243 seconds=4.009550 render_fps=60.605 submit_fps=60.605 draw_ms=0.1615 finish_ms=0.0026 read_ms=0.0024 present_ms=16.3194 maxrss_kib=9396 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=243 wait_events_hz=60.605 wait_ms=15.9231 swap_ms=0.3817 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b80000-b6b81000 r-xp 00000000 b3:14 103907     /mnt/mmc/.pvr-lcd-benchmark/backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+REPEAT=2
+CASE backend=FLIP mode=window interval=0 sprites=100
+EGL 1.4 surface=window 640x480 interval=0
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=16.35
+CPU core=1 busy_pct=11.08
+CPU core=2 busy_pct=2.53
+CPU core=3 busy_pct=22.65
+RESULT mode=window interval=0 sprites=100 frames=4431 seconds=4.000604 render_fps=1107.583 submit_fps=1107.583 draw_ms=0.0546 finish_ms=0.0013 read_ms=0.0013 present_ms=0.8382 maxrss_kib=9228 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=0 wait_events_hz=0.000 wait_ms=0.0014 swap_ms=0.8318 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6bd0000-b6bd1000 r-xp 00000000 b3:14 103907     /mnt/mmc/.pvr-lcd-benchmark/backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=FLIP mode=window interval=2 sprites=100
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=5.84
+CPU core=1 busy_pct=1.01
+CPU core=2 busy_pct=0.00
+CPU core=3 busy_pct=0.25
+RESULT mode=window interval=2 sprites=100 frames=243 seconds=4.007427 render_fps=60.637 submit_fps=60.637 draw_ms=0.1739 finish_ms=0.0025 read_ms=0.0024 present_ms=16.2985 maxrss_kib=9224 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=243 wait_events_hz=60.637 wait_ms=15.9093 swap_ms=0.3756 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6af0000-b6af1000 r-xp 00000000 b3:14 103907     /mnt/mmc/.pvr-lcd-benchmark/backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=FLIP mode=window interval=0 sprites=1000
+EGL 1.4 surface=window 640x480 interval=0
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=7.10
+CPU core=1 busy_pct=11.36
+CPU core=2 busy_pct=0.51
+CPU core=3 busy_pct=16.58
+RESULT mode=window interval=0 sprites=1000 frames=1457 seconds=4.000334 render_fps=364.220 submit_fps=364.220 draw_ms=0.1407 finish_ms=0.0025 read_ms=0.0024 present_ms=2.5860 maxrss_kib=9396 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=0 wait_events_hz=0.000 wait_ms=0.0026 swap_ms=2.5733 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6bb0000-b6bb1000 r-xp 00000000 b3:14 103907     /mnt/mmc/.pvr-lcd-benchmark/backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=FLIP mode=window interval=2 sprites=1000
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=6.18
+CPU core=1 busy_pct=1.26
+CPU core=2 busy_pct=0.00
+CPU core=3 busy_pct=0.00
+RESULT mode=window interval=2 sprites=1000 frames=243 seconds=4.007260 render_fps=60.640 submit_fps=60.640 draw_ms=0.1600 finish_ms=0.0025 read_ms=0.0024 present_ms=16.3117 maxrss_kib=9396 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=243 wait_events_hz=60.640 wait_ms=15.9141 swap_ms=0.3837 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6ae0000-b6ae1000 r-xp 00000000 b3:14 103907     /mnt/mmc/.pvr-lcd-benchmark/backends/FLIP/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5  lib/libpvrPVR2D_BLITWSEGL.so
+48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5  backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE backend=BLIT mode=window interval=2 sprites=0
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=6.94
+CPU core=1 busy_pct=1.00
+CPU core=2 busy_pct=1.00
+CPU core=3 busy_pct=0.33
+RESULT mode=window interval=2 sprites=0 frames=182 seconds=3.010104 render_fps=60.463 submit_fps=60.463 draw_ms=0.2397 finish_ms=0.0024 read_ms=0.0024 present_ms=16.2804 maxrss_kib=10136 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=182 wait_events_hz=60.463 wait_ms=15.8222 swap_ms=0.4444 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6bb0000-b6bb1000 r-xp 00000000 b3:14 103909     /mnt/mmc/.pvr-lcd-benchmark/backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+REPEAT=1
+CASE backend=BLIT mode=window interval=0 sprites=100
+EGL 1.4 surface=window 640x480 interval=0
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=6.76
+CPU core=1 busy_pct=3.54
+CPU core=2 busy_pct=2.53
+CPU core=3 busy_pct=21.43
+RESULT mode=window interval=0 sprites=100 frames=2509 seconds=4.000274 render_fps=627.207 submit_fps=627.207 draw_ms=0.1064 finish_ms=0.0025 read_ms=0.0024 present_ms=1.4693 maxrss_kib=10268 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=0 wait_events_hz=0.000 wait_ms=0.0026 swap_ms=1.4574 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6bc0000-b6bc1000 r-xp 00000000 b3:14 103909     /mnt/mmc/.pvr-lcd-benchmark/backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=BLIT mode=window interval=2 sprites=100
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=6.28
+CPU core=1 busy_pct=0.76
+CPU core=2 busy_pct=0.76
+CPU core=3 busy_pct=1.75
+RESULT mode=window interval=2 sprites=100 frames=243 seconds=4.015606 render_fps=60.514 submit_fps=60.514 draw_ms=0.1771 finish_ms=0.0028 read_ms=0.0024 present_ms=16.3291 maxrss_kib=10268 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=243 wait_events_hz=60.514 wait_ms=15.9017 swap_ms=0.4140 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b40000-b6b41000 r-xp 00000000 b3:14 103909     /mnt/mmc/.pvr-lcd-benchmark/backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=BLIT mode=window interval=0 sprites=1000
+EGL 1.4 surface=window 640x480 interval=0
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=3.75
+CPU core=1 busy_pct=3.58
+CPU core=2 busy_pct=0.76
+CPU core=3 busy_pct=8.25
+RESULT mode=window interval=0 sprites=1000 frames=1163 seconds=4.002050 render_fps=290.601 submit_fps=290.601 draw_ms=0.1348 finish_ms=0.0025 read_ms=0.0024 present_ms=3.2875 maxrss_kib=10436 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=0 wait_events_hz=0.000 wait_ms=0.0026 swap_ms=3.2753 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6bc0000-b6bc1000 r-xp 00000000 b3:14 103909     /mnt/mmc/.pvr-lcd-benchmark/backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=BLIT mode=window interval=2 sprites=1000
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=5.56
+CPU core=1 busy_pct=0.75
+CPU core=2 busy_pct=0.00
+CPU core=3 busy_pct=0.25
+RESULT mode=window interval=2 sprites=1000 frames=242 seconds=4.001499 render_fps=60.477 submit_fps=60.477 draw_ms=0.1537 finish_ms=0.0025 read_ms=0.0024 present_ms=16.3629 maxrss_kib=10436 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=242 wait_events_hz=60.477 wait_ms=15.9417 swap_ms=0.4078 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b50000-b6b51000 r-xp 00000000 b3:14 103909     /mnt/mmc/.pvr-lcd-benchmark/backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+REPEAT=2
+CASE backend=BLIT mode=window interval=0 sprites=100
+EGL 1.4 surface=window 640x480 interval=0
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=9.66
+CPU core=1 busy_pct=3.25
+CPU core=2 busy_pct=0.76
+CPU core=3 busy_pct=24.40
+RESULT mode=window interval=0 sprites=100 frames=2534 seconds=4.000185 render_fps=633.471 submit_fps=633.471 draw_ms=0.1065 finish_ms=0.0025 read_ms=0.0024 present_ms=1.4537 maxrss_kib=10268 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=0 wait_events_hz=0.000 wait_ms=0.0026 swap_ms=1.4414 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b70000-b6b71000 r-xp 00000000 b3:14 103909     /mnt/mmc/.pvr-lcd-benchmark/backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=BLIT mode=window interval=2 sprites=100
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=6.53
+CPU core=1 busy_pct=1.25
+CPU core=2 busy_pct=0.25
+CPU core=3 busy_pct=0.00
+RESULT mode=window interval=2 sprites=100 frames=243 seconds=4.005710 render_fps=60.663 submit_fps=60.663 draw_ms=0.1737 finish_ms=0.0025 read_ms=0.0024 present_ms=16.2916 maxrss_kib=10268 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=243 wait_events_hz=60.663 wait_ms=15.8694 swap_ms=0.4087 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b10000-b6b11000 r-xp 00000000 b3:14 103909     /mnt/mmc/.pvr-lcd-benchmark/backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=BLIT mode=window interval=0 sprites=1000
+EGL 1.4 surface=window 640x480 interval=0
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=5.32
+CPU core=1 busy_pct=1.51
+CPU core=2 busy_pct=0.51
+CPU core=3 busy_pct=11.32
+RESULT mode=window interval=0 sprites=1000 frames=1163 seconds=4.002048 render_fps=290.601 submit_fps=290.601 draw_ms=0.1363 finish_ms=0.0025 read_ms=0.0025 present_ms=3.2862 maxrss_kib=10436 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=0 wait_events_hz=0.000 wait_ms=0.0026 swap_ms=3.2742 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6ba0000-b6ba1000 r-xp 00000000 b3:14 103909     /mnt/mmc/.pvr-lcd-benchmark/backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+CASE backend=BLIT mode=window interval=2 sprites=1000
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=6.51
+CPU core=1 busy_pct=0.75
+CPU core=2 busy_pct=0.00
+CPU core=3 busy_pct=0.00
+RESULT mode=window interval=2 sprites=1000 frames=243 seconds=4.016001 render_fps=60.508 submit_fps=60.508 draw_ms=0.1523 finish_ms=0.0025 read_ms=0.0024 present_ms=16.3558 maxrss_kib=10436 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=243 wait_events_hz=60.508 wait_ms=15.9348 swap_ms=0.4077 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6af0000-b6af1000 r-xp 00000000 b3:14 103909     /mnt/mmc/.pvr-lcd-benchmark/backends/BLIT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538  lib/libpvrPVR2D_FRONTWSEGL.so
+d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538  backends/FRONT/libpvrPVR2D_FLIPWSEGL.so
+CASE backend=FRONT mode=window interval=2 sprites=0
+EGL 1.4 surface=window 640x480 interval=2
+GL PowerVR SGX 544MP
+CPU core=0 busy_pct=4.24
+CPU core=1 busy_pct=1.01
+CPU core=2 busy_pct=0.00
+CPU core=3 busy_pct=0.00
+RESULT mode=window interval=2 sprites=0 frames=182 seconds=3.001858 render_fps=60.629 submit_fps=60.629 draw_ms=0.2338 finish_ms=0.0024 read_ms=0.0024 present_ms=16.2417 maxrss_kib=7868 scanout_fps=UNMEASURED
+DISPLAY vsync_waits=182 wait_events_hz=60.629 wait_ms=15.9157 swap_ms=0.3125 actual_unique_lcd_frames=UNMEASURED
+GL_ERROR 0x0
+WSEGL_MAP b6b50000-b6b51000 r-xp 00000000 b3:14 103911     /mnt/mmc/.pvr-lcd-benchmark/backends/FRONT/libpvrPVR2D_FLIPWSEGL.so
+CASE_EXIT=0
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+REPEAT=1
+CASE backend=FRONT mode=window interval=0 sprites=100
+EGL 1.4 surface=window 640x480 interval=0
+GL PowerVR SGX 544MP

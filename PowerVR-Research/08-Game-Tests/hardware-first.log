@@ -1,0 +1,66 @@
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/Jazz2.config" with error 2 (No such file or directory)
+Jazz2::ContentResolver::DetectPrebakedContent() ‡ Content in "Content/" was prepared ahead of time
+Jazz2::ContentResolver::RemountPaks() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" mounted successfully
+Death::IO::FileStream::Open() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" opened
+Death::IO::FileStream::Dispose() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" closed
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/Jazz² Resurrection/Cache/Translations/ru-ru.mo" with error 2 (No such file or directory)
+Death::IO::FileStream::Open() ‡ Failed to open file "Content/Translations/ru-ru.mo" with error 2 (No such file or directory)
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/Jazz² Resurrection/Cache/Translations/ru.mo" with error 2 (No such file or directory)
+nCine::I18n::LoadFromFile() ‡ Translation "Content/Translations/ru.mo" loaded
+Death::IO::FileStream::Open() ‡ File "Content/Translations/ru.mo" opened
+Death::IO::FileStream::Dispose() ‡ File "Content/Translations/ru.mo" closed
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/RG35XX.options" with error 2 (No such file or directory)
+Jazz2::PreferencesCache::Initialize() ‡ RG35XX: internal 320x240, framebuffer 640x480, limit 45 FPS
+nCine::MainApplication::Init() ‡ Jazz² Resurrection v3.7.0 (SDL2) initializing...
+fb0: 16-bit RGB 640x480 stride=1280 offset=0,960 channels=11/5/0 alpha=0
+PowerVR EGL 1.4 renderer=PowerVR SGX 544MP version=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+nCine::JoyMapping::Init() ‡ Added 306 internal gamepad mappings for current platform
+nCine::ALAudioDevice::Init() ‡ --- OpenAL device info ---
+nCine::ALAudioDevice::Init() ‡ Device Name: OpenAL Soft
+nCine::ALAudioDevice::Init() ‡ OpenAL Version: 1.1 ALSOFT 1.18.1
+nCine::ALAudioDevice::Init() ‡ ALC_EXT_EFX Version: 0.0 (2 auxiliary sends)
+nCine::ALAudioDevice::Init() ‡ Resampler: Linear (1)
+nCine::ALAudioDevice::Init() ‡ Sources: 255 (M) / 1 (S)
+nCine::ALAudioDevice::Init() ‡ Output Frequency: 44100 Hz
+nCine::ALAudioDevice::Init() ‡ Refresh Rate: 43 Hz
+nCine::ALAudioDevice::Init() ‡ Asynchronous: true
+nCine::ALAudioDevice::Init() ‡ HRTF: disabled
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_MAX_VERTEX_UNIFORM_VECTORS: 128, GL_MAX_FRAGMENT_UNIFORM_VECTORS: 64, GL_MAX_VARYING_VECTORS: 8
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ --- Rendering device info ---
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Vendor: Imagination Technologies
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Renderer: PowerVR SGX 544MP
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ API version: OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Shading language version: OpenGL ES GLSL ES 1.00 build 1.14@3625561 (MAIN)
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Rendering tier: post-processing (shaders, render targets)
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ --- Rendering device capabilities ---
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Max texture size: 4096
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Max texture image units: 8
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Max color attachments: 1
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Max uniform block size: 16384
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Uniform buffer objects: not available, uniforms are set individually
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ ---
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ Program binary formats: 0
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_KHR_debug: true
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_ARB_texture_storage: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_ARB_buffer_storage: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_ARB_get_program_binary: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_EXT_texture_compression_s3tc: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_OES_compressed_ETC1_RGB8_texture: true
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_AMD_compressed_ATC_texture: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_IMG_texture_compression_pvrtc: true
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_KHR_texture_compression_astc_ldr: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ ---
+nCine::Application::InitCommon() ‡ Current thread stack size: 1760/8388608 bytes
+nCine::Application::InitCommon() ‡ Creating rendering resources...
+nCine::Application::PreInitCommon() ‡ IAppEventHandler::OnPreInitialize() invoked
+nCine::MainApplication::Init() ‡ Initializing graphics device and input manager...
+nCine::BinaryShaderCache::BinaryShaderCache() ‡ GL_ARB_get_program_binary extensions not supported, binary shader cache is disabled
+nCine::Application::InitCommon() ‡ Core components initialized
+OnHandleInterruptSignal() ‡ Received interrupt signal to shut down the application
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/Jazz² Resurrection/Cache/Translations/ru.mo" with error 2 (No such file or directory)
+nCine::I18n::LoadFromFile() ‡ Translation "Content/Translations/ru.mo" loaded
+nCine::Application::ShutdownCommon() ‡ IAppEventHandler::OnShutdown() invoked
+nCine::RenderResources::Dispose() ‡ Rendering resources disposed
+nCine::Application::ShutdownCommon() ‡ Application is shutting down
+nCine::ServiceLocator::UnregisterAll() ‡ Unregistering all services
+GAME_EXIT=0

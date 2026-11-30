@@ -5,3 +5,6 @@ ec42846aaff16d570ee01f3c68f6b2da8b83ea57b51fd593d6b21ca95d208ccb  HardwareDump/P
 f7bb33df04f812ec0ca9a7b89d08a84ab6595238920395443ddf2003aa5e0547  Firmware/GarlicOS-1.4.9-Repaired/SHA256SUMS
 5db0c7e548794d37e039433dd0d462990f5f65e60e22ef8b949ef0603223da86  Firmware/GarlicOS-1.4.9-Repaired/verification.txt
 9a3e656639ccd9bf33b6804bc19998db17e0e29956fb1fec71435955af11c4e6  Firmware/GarlicOS-1.4.9-Repaired/verification-mtp.txt
+023fb5d5ff25a375d777d3e99dde406b8987f0a507c7cddb46ded5ef29474aa1  PowerVR-Activate/variants/native116-v0.6/PowerVR-GarlicOS-1.4.9-RG35XX-native116-v0.6.zip
+5e903b5e88f6d9a199d3871e0544b379445011c97c3ddbc65c1fceca0e02d481  PowerVR-SDK/kits/PowerVR-SDK-0.2.0.zip.part01
+43ed5237caec8e3ecdead2c596fee9a7c539652c14afc3fdbad150148069091c  PowerVR-SDK/kits/PowerVR-SDK-0.2.0.zip.part02

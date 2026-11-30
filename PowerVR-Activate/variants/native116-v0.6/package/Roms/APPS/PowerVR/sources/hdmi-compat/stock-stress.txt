@@ -1,0 +1,301 @@
+STRESS_PASS_30
+GL_VERSION=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+640x480 shader triangle: 300 frames, 62507 us total, 208 us/frame (offscreen, no vsync)
+center pixel=66,69,123,255 GL_error=0x0
+[    0.599866] l2tp_core: L2TP core driver, V2.0
+[    0.599894] l2tp_ppp: PPPoL2TP kernel driver, V2.0
+[    0.599904] lib80211: common routines for IEEE802.11 drivers
+[    0.599914] lib80211_crypt: registered algorithm 'NULL'
+[    0.599922] lib80211_crypt: registered algorithm 'WEP'
+[    0.599931] lib80211_crypt: registered algorithm 'CCMP'
+[    0.599939] lib80211_crypt: registered algorithm 'TKIP'
+[    0.600407] VFP support v0.3: implementor 41 architecture 3 part 30 variant 9 rev 4
+[    0.600437] ThumbEE CPU extension supported.
+[    0.600558] owl_jtag_init 
+[    0.600599] [PM] owl_pm_init() 1052
+[    0.600609] train_Msize:256, train_ces:1
+[    0.623678] start:0xc0008000, end:0xc0a0d134, checksum:0xe80cb33
+[    0.630750] PM: Hibernation image not present or could not be loaded.
+[    0.631174] fbdev info: xres 640, yres 480, rotate 0, refresh 56, mode 1 def_display lcd
+[    0.631205] fb_infos allocated
+[    0.748785] acts_mmc_get_ro: Card read-only status -38
+[    0.748801] mmc1: host does not support reading read-only switch. assuming write-enable.
+[    0.749718] sd card init ok
+[    0.749733] mmc_add_card: bootdev 0x22
+[    0.749742] force sd0/sd1 host ext-card
+[    0.749758] mmc1: new high speed SDHC card at address 59b4
+[    0.750039] ## md->name_idx: 1
+[    0.750331] mmcblk1: sd_card USD   29.4 GiB 
+[    0.759308]  mmcblk1: p1
+[    1.261592] owldss_hdmi_read_edid ~~~ error hdmi not connected 
+[    1.262589] host2,platfrom request already
+[    1.262819] np c0e5580c 
+[    1.262834] boot_hdmi_rotate 0 
+[    1.262843] of_property_read_u32 is error
+[    1.262850] of_property_read bootrotate is error
+[    1.262858] boot_cvbs_enable 0 
+[    1.262866] boot_hdmi_rotate 0 boot_cvbs_rotate=0 
+[    1.263527] regulator-dummy: disabling
+[    1.264330] file system registered
+[    1.266016] android_usb gadget: Mass Storage Function, version: 2009/09/11
+[    1.266032] android_usb gadget: Number of LUNs=2
+[    1.266045]  lun0: LUN: removable file: (no medium)
+[    1.266055]  lun1: LUN: removable file: (no medium)
+[    1.266680] android_usb gadget: android_usb ready
+[    1.267553] atc260x-rtc atc2603c-rtc.0: setting system clock to 2026-11-29 12:39:41 UTC (1795955981)
+[    1.269527] ATC260X_POWER: create sysfs for atc260x power
+[    1.269595] ATC260X_POWER: temp_ctl_enable: 0 
+[    1.269605] ATC260X_POWER: temp_ctl_enable is not  enable
+[    1.269631] no_screen: 1 
+[    1.277388] charger=cb3fb918 3526
+[    1.277403] set_vbus_path=c04653b8 set_apds_vbus_pd=c0465460
+[    1.277830] cpufreq: bond_opt=11
+[    1.278236] clk: Not disabling unused clocks
+[    1.278778] ====otgvbus_gpio: num-25, active-low---detect_type=3,idpin_type=0,vbus_type=2---
+[    1.290779] ALSA device list:
+[    1.290798]   No soundcards found.
+[    1.291130] open ttyS3    
+[    1.291664] Freeing unused kernel memory: 420K (c0a0e000 - c0a77000)
+[    1.296853] init (1): /proc/1/oom_adj is deprecated, please use /proc/1/oom_score_adj instead.
+>[    1.297367] init: starting 'ueventd'
+[    1.542665] ++++++++cpufreq ready++++++++
+[    1.542707] ++++++++pdata->freq_tab[0].freq_clip_max:504000++++++++
+[    1.542732] ++++++++pdata->freq_tab[1].freq_clip_max:504000++++++++
+[    1.549167] temp:42
+[    1.549244] OWL: Kernel Thermal management registered
+[    1.569230] mmc1: Slot status change detected (0 -> 1)
+[    1.597282] atc2603c-audio atc260x-audio: ASoC: no dapm match for AOUT FL FR Mixer --> AOUT MIXER --> ADC0 Mux
+[    1.597332] atc2603c-audio atc260x-audio: ASoC: Failed to add route AOUT FL FR Mixer -> AOUT MIXER -> ADC0 Mux
+[    1.598423] [SNDRV]:[codec_hdmi_probe] codec_hdmi_probe!
+[    1.598423] 
+[    1.598588] codec_bluetooth_pcm_probe!!
+[    1.601773] [SNDRV]:[atm7059_link_snd_init] atm7059_link_init() called
+[    1.601773] 
+[    1.612279] soc-audio soc-audio:  atc2603c-dai <-> owl-audio-i2s mapping ok
+[    1.612845] [SNDRV]:[atm7059_link_snd_init] atm7059_link_init() called
+[    1.612845] 
+[    1.616276] soc-audio soc-audio:  atm7059-hdmi-dai <-> owl-audio-i2s mapping ok
+[    1.616703] [SNDRV]:[atm7059_link_snd_init] atm7059_link_init() called
+[    1.616703] 
+[    1.621618] soc-audio soc-audio:  bluetooth-pcm-dai <-> owl-audio-i2s mapping ok
+[    1.622693] acts_mmc_get_ro: Card read-only status 0
+[    1.623953] sd card init ok
+[    1.623991] mmc_add_card: bootdev 0x22
+[    1.624012] force sd2(emmc) host emmc_boot_card
+[    1.624051] mmc0: new high speed SDXC card at address 0001
+[    1.624864] ## md->name_idx: 0
+[    1.625442] mmcblk0: emmc_boot_card USD 58.2 GiB 
+[    1.635489]  mmcblk0: p1 p2 p3 p4
+[    1.643448] atc2603c_check_bat_online bat_v:4007
+[    1.643477] 
+[    1.643477] [power] Battery detected
+[    1.703648] ATC260X_POWER: update_charge_state:power  status change, cur=0x1, pre=0x0
+[    1.705041] ATC260X_POWER: atc260x_charger_adjust_current:set constant current:1000mA(binary:8)
+[    1.705474] [atc260x_wall_get_prop] first_power_on = false!
+[    1.706012] --allen--<set_my_work_led> 11111 my_led_status=0 
+[    1.732100] owl pinctrl: 1gpio_request_check_pinmux
+[    1.732151] owl pinctrl: 1CHECK PMX:P_UART2_RTSB has already been requested by b0120000.serial
+[    1.732225] owl pinctrl: 1gpio_request_check_pinmux
+[    1.732271] owl pinctrl: 1CHECK PMX:P_UART2_CTSB has already been requested by b0120000.serial
+[    1.732613] input: RG35XX Gamepad as /devices/platform/gpio-keys-polled.0/input/input1
+[    1.741892] EXT4-fs (mmcblk0p2): mounted filesystem without journal. Opts: noauto_da_alloc
+[    1.791237] EXT4-fs (mmcblk0p3): warning: mounting unchecked fs, running e2fsck is recommended
+[    1.793391] EXT4-fs (mmcblk0p3): mounted filesystem without journal. Opts: nodelalloc,discard
+>[    1.794863] init: processing action 0x3b728 (wait_for_coldboot_done)
+>[    1.794914] init: wait for /dev/.coldboot_done
+>[    1.795002] init: processing action 0x3b770 (mix_hwrng_into_linux_rng)
+>[    1.795101] init: /dev/hw_random not found
+>[    1.795188] init: processing action 0x3b7b8 (keychord_init)
+>[    1.795231] init: processing action 0x3b800 (console_init)
+[    1.795631] open ttyS3    
+>[    1.796340] init: cannot open '/initlogo.rle'
+>[    1.797408] init: processing action 0x3b848 (mix_hwrng_into_linux_rng)
+>[    1.797510] init: /dev/hw_random not found
+>[    1.797601] init: processing action 0x3b890 (property_service_init)
+>[    1.809960] init: Created socket '/dev/socket/property_service' with mode '666', user '0', group '0'
+>[    1.810048] init: processing action 0x3b8d8 (property_shutdown_check)
+>[    1.810158] init: persist.sys.shutok is init
+>[    1.810252] init: processing action 0x3b920 (signal_init)
+>[    1.810295] init: signal_init, recoverywhencrash: 4.
+>[    1.810380] init: signal_init, poweroffwhencrash not defined.
+>[    1.810601] init: processing action 0x3b968 (check_startup)
+>[    1.810740] init: processing action 0x3ae08 (early-boot)
+>[    1.815234] init: starting 'hwclock_update'
+>[    1.816686] init: starting 'loadapp'
+>[    1.817728] init: processing action 0x3ae80 (boot)
+[    1.818638] 
+[    1.818638] ----udc_set_plugstate--PLUGSTATE_OUT--
+[    1.818804] android_work: did not send uevent (0 0   (null))
+[    1.819083] [PowerGate] name: 'usb3', on: 0, before SPS_PG_CTL: 0x707760
+[    1.819119] [PowerGate] name: 'usb3', on: 0, after SPS_PG_CTL: 0x707360
+[    1.819144] 
+[    1.819144] ------------dwc3_clk_exit----------
+[    1.819431] 
+[    1.819431]  debug idpin set =1 !!
+[    1.827305] ATC260X_GAUGE: ========This is a new reconstructed gauge by actions==========
+[    1.827349] ATC260X_GAUGE: [atc260x_gauge_init] drv name:atc260x_cap_gauge, drv version:Actions-v1-20150720151405
+[    1.828295] ATC260X_GAUGE: [gauge_create_sysfs] create sysfs for gauge
+[    1.828464] ATC260X_GAUGE: cfg_items.support_battery_temperature not config
+[    1.828554] ATC260X_GAUGE: [get_pmu_ic_type]pmu type is 1
+[    1.828577] ATC260X_GAUGE: [init_gauge] PMU current ratio:3
+[    1.828842] ATC260X_GAUGE: [init_gauge] first_product:0
+[    1.828886] ATC260X_GAUGE: [resistor_init] inited ch_resistor : 150, inited disch_resistor:250
+[    1.829116] ATC260X_GAUGE: icm does not work normally!
+[    1.941477] 
+[    1.941477]  debug idpin set =0 !!
+[    1.941855] 
+[    1.941855] ----udc_set_plugstate--PLUGSTATE_IN-2--
+[    1.941893] 
+[    1.941893] ------------dwc3_clk_init-----ic=1-----
+[    1.943992] [PowerGate] name: 'usb3', on: 1, before SPS_PG_CTL: 0x703360
+[    1.944085] [PowerGate] name: 'usb3', on: 1, after SPS_PG_CTL: 0x707760
+[    2.112701] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.112735]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.113366] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.113387]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.114205] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[    2.115262] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 1
+[    2.116222] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.116252]  GS705A phy init for xhci 11:14:49
+[    2.120746] xhci-hcd xhci-hcd.0.auto: irq 55, io mem 0xb0400000
+[    2.120986] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+[    2.121028] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    2.121060] usb usb1: Product: xHCI Host Controller
+[    2.121088] usb usb1: Manufacturer: Linux 3.10.37 xhci-hcd
+[    2.121115] usb usb1: SerialNumber: xhci-hcd.0.auto
+[    2.124244] hub 1-0:1.0: USB hub found
+[    2.124345] hub 1-0:1.0: 1 port detected
+[    2.125370] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[    2.126222] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 2
+[    2.126329] 
+[    2.126329] #xhci_start#
+[    2.126405] --allen--atc260x_enable_vbusotg: on=0 
+[    2.139099]  ss_try_next_mode:lfps_src_mode=1
+[    2.206679] FAT-fs (mmcblk0p4): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    2.250650] plug_mask :0x0000000f
+[    2.308968] --allen--atc260x_enable_vbusotg: on=1 
+[    2.313257] usb usb2: New USB device found, idVendor=1d6b, idProduct=0003
+[    2.313265] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    2.313271] usb usb2: Product: xHCI Host Controller
+[    2.313276] usb usb2: Manufacturer: Linux 3.10.37 xhci-hcd
+[    2.313280] usb usb2: SerialNumber: xhci-hcd.0.auto
+[    2.314646] hub 2-0:1.0: USB hub found
+[    2.314666] hub 2-0:1.0: 1 port detected
+[    2.314852] 
+[    2.314852]  write usb_con_msg USB_A_IN
+>[    2.315056] init: waitpid returned pid 98, status = 00000000
+>[    2.315069] init: process 'hwclock_update', pid 98 exited
+>[    2.315135] init: processing action 0x3b9b0 (queue_property_triggers)
+>[    2.315157] init: processing action 0x3b120 (property:sys.powerctl=*)
+>[    2.315167] init: property 'sys.powerctl' doesn't exist while expanding '${sys.powerctl}'
+>[    2.315238] init: powerctl: cannot expand '${sys.powerctl}'
+>[    2.315288] init: processing action 0x3b170 (property:ro.debuggable=1)
+>[    2.315439] init: starting 'console'
+[    2.316069] open ttyS3    
+[    2.459329] FAT-fs (mmcblk1p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    2.490879] 
+[    2.490879]  debug idpin set =1 !!
+[    2.490976] 
+[    2.490976] ----udc_set_plugstate--PLUGSTATE_OUT--
+[    2.491065] xhci-hcd xhci-hcd.0.auto: remove, state 1
+[    2.491089] usb usb2: USB disconnect, device number 1
+[    2.491756] xhci-hcd xhci-hcd.0.auto: USB bus 2 deregistered
+[    2.491931] xhci-hcd xhci-hcd.0.auto: remove, state 1
+[    2.491950] usb usb1: USB disconnect, device number 1
+[    2.492671] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.492679]  GS705A phy init for xhci 11:14:49
+[    2.492869] xhci-hcd xhci-hcd.0.auto: USB bus 1 deregistered
+[    2.493107] [PowerGate] name: 'usb3', on: 0, before SPS_PG_CTL: 0x707760
+[    2.493114] [PowerGate] name: 'usb3', on: 0, after SPS_PG_CTL: 0x707360
+[    2.493119] 
+[    2.493119] ------------dwc3_clk_exit----------
+[    2.493126] 
+[    2.493126]  write usb_con_msg USB_A_OUT
+[    2.493126] 
+[    2.493304] 
+[    2.493304] ----udc_set_plugstate--PLUGSTATE_IN-3--
+[    2.493312] 
+[    2.493312] ------------dwc3_clk_init-----ic=1-----
+[    2.495237] [PowerGate] name: 'usb3', on: 1, before SPS_PG_CTL: 0x703360
+[    2.495298] [PowerGate] name: 'usb3', on: 1, after SPS_PG_CTL: 0x707760
+[    2.662103] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.662111]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.662234] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.662238]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.662438] 
+[    2.662438]  write usb_con_msg USB_B_IN
+[    2.662438] 
+[    2.662693] android_usb: already disabled
+>[    2.671295] init: starting 'adbd'
+[    2.678075] adb_open
+[    2.678109] mtp_bind_config
+[    2.678164] adb_bind_config
+[    2.694798] EXT4-fs (loop0): warning: mounting unchecked fs, running e2fsck is recommended
+[    2.695453] EXT4-fs (loop0): mounted filesystem without journal. Opts: (null)
+[    2.768092] dwc3_gadget_reset_interrupt!!!!!!!
+[    2.822923] [atc260x_set_usb_plugin_type]usb_pluged_type = 1
+[    2.857438] android_work: sent uevent USB_STATE=CONNECTED
+[    2.878406] usb serialnumber config is 1
+[    3.109583] android_usb gadget: high-speed config #1: android
+[    3.109747] android_work: sent uevent USB_STATE=CONFIGURED
+[    3.300706] store_moto: set moto pwm (0) 
+[    3.519973] mtp_open
+[    3.547933] temp:44
+[    3.704704] ATC260X_POWER: atc260x_charger_adjust_current:set constant current:1000mA(binary:8)
+[    4.124496] set_par(0)
+[    5.548154] temp:46
+[    5.704201] ATC260X_POWER: turn_on_charger_if_needed:charger turn on
+[    7.547814] temp:44
+[    8.314881] usb serialnumber config is 1
+[    9.547885] temp:44
+[   11.547849] temp:45
+[   12.052717] ATC260X_GAUGE: charge status changed!
+[   12.197921] [atc260x_set_charger_current]the current set to be:4(500)(old=1000)
+[   13.547906] temp:44
+[   14.254814] [atc260x_set_charger_current]the current set to be:1(100)(old=500)
+[   15.325065] hdmi_compat: self-test PASS, AVI structure size=72
+[   15.389670] [drm] Initialized drm 1.1.0 20060810
+[   15.476030] can not get gpuvdd regulator,may be this board not need, or lost in dts!
+[   15.476948] mode: [0-->2] !
+[   15.477017] cputherm_register_notifier list 0
+[   15.477027] GPU Init success!
+[   15.477033] In normal mode 2
+[   15.477298] omaplfb: OMAPLFBInitFBDev: Device 1: Unknown FB format
+[   15.477330] [drm] Initialized pvrsrvkm 1.14.3625561 20110701 on minor 0
+[   15.547826] temp:44
+[   15.816245] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[   17.548047] temp:44
+[   19.547881] temp:44
+[   21.547913] temp:41
+[   23.547833] temp:44
+[   25.547954] temp:44
+[   27.547788] temp:42
+[   29.548001] temp:43
+[   29.697668] PVR_K: UM DDK-(3625561) and KM DDK-(3625561) match. [ OK ]
+[   29.899974] InitFBinfo uiFBDevID: 0.
+[   29.900067] omaplfb: OMAPLFBInitFBDev: Device 1: Unknown FB format
+[   29.900076] InitFBinfo uiFBDevID: 1.
+[   31.547900] temp:42
+[   33.548018] temp:43
+[   35.548226] temp:43
+[   37.547843] temp:43
+[   39.547994] temp:44
+[   41.547835] temp:44
+[   43.547999] temp:43
+[   45.547932] temp:43
+[   47.547879] temp:44
+[   49.547873] temp:41
+[   51.547831] temp:43
+[   53.548295] temp:44
+[   55.547849] temp:44
+[   57.548005] temp:43
+[   59.547851] temp:43
+[   61.547876] temp:43
+[   63.547881] temp:42
+[   65.547887] temp:44
+[   67.547877] temp:44
+[   69.547832] temp:44
+[   71.547882] temp:45
+[   73.547854] temp:45
+[   75.547827] temp:45
+[   77.547807] temp:45

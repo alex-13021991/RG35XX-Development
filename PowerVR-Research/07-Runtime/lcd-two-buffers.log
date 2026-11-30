@@ -1,0 +1,8 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+
+LCD_INFO 640x480 bpp=16 virtual_height=960 depth=24 stencil=8
+
+LCD_CHECK buffers=2 vsync=1 fps=60.467 gl_error=0x0 signal=0
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+

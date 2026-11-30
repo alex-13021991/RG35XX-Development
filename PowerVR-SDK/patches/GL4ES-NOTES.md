@@ -1,0 +1,1 @@
+gl4es commit 8b1a3da5d2331d0f88b70be25963182d46eed857 собран без изменения upstream исходников. NOX11/NOEGL/DEFAULT_ES=2/NO_INIT_CONSTRUCTOR/GL4ES_COMPILE_FOR_USE_IN_SHARED_LIB задаются скриптом. Интеграция, resolver core GLES и glFlush перед swap реализованы в общем SDL2-драйвере, не отдельными патчами игры.

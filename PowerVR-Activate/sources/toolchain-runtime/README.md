@@ -1,0 +1,1 @@
+Debian gcc-12 12.2.0-14+deb12u1: исходники GCC/libstdc++/libgcc и Debian patches, соответствующие выбранным пакетам runtime. Проверены Checksums-Sha256 из .dsc; состав source descriptor сохранён. Это исходники, не дополнительный готовый компилятор в SDK.

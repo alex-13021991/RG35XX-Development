@@ -1,0 +1,184 @@
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/Jazz2.config" with error 2 (No such file or directory)
+Jazz2::ContentResolver::DetectPrebakedContent() ‡ Content in "Content/" was prepared ahead of time
+Jazz2::ContentResolver::RemountPaks() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" mounted successfully
+Death::IO::FileStream::Open() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" opened
+Death::IO::FileStream::Dispose() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" closed
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/Jazz² Resurrection/Cache/Translations/ru-ru.mo" with error 2 (No such file or directory)
+Death::IO::FileStream::Open() ‡ Failed to open file "Content/Translations/ru-ru.mo" with error 2 (No such file or directory)
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/Jazz² Resurrection/Cache/Translations/ru.mo" with error 2 (No such file or directory)
+nCine::I18n::LoadFromFile() ‡ Translation "Content/Translations/ru.mo" loaded
+Death::IO::FileStream::Open() ‡ File "Content/Translations/ru.mo" opened
+Death::IO::FileStream::Dispose() ‡ File "Content/Translations/ru.mo" closed
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/RG35XX.options" with error 2 (No such file or directory)
+Jazz2::PreferencesCache::Initialize() ‡ RG35XX: internal 320x240, framebuffer 640x480, limit 45 FPS
+nCine::MainApplication::Init() ‡ Jazz² Resurrection v3.7.0 (SDL2) initializing...
+fb0: 16-bit RGB 640x480 stride=1280 offset=0,0 channels=11/5/0 alpha=0
+PowerVR EGL 1.4 renderer=PowerVR SGX 544MP version=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+nCine::JoyMapping::Init() ‡ Added 306 internal gamepad mappings for current platform
+nCine::ALAudioDevice::Init() ‡ --- OpenAL device info ---
+nCine::ALAudioDevice::Init() ‡ Device Name: OpenAL Soft
+nCine::ALAudioDevice::Init() ‡ OpenAL Version: 1.1 ALSOFT 1.18.1
+nCine::ALAudioDevice::Init() ‡ ALC_EXT_EFX Version: 0.0 (2 auxiliary sends)
+nCine::ALAudioDevice::Init() ‡ Resampler: Linear (1)
+nCine::ALAudioDevice::Init() ‡ Sources: 255 (M) / 1 (S)
+nCine::ALAudioDevice::Init() ‡ Output Frequency: 44100 Hz
+nCine::ALAudioDevice::Init() ‡ Refresh Rate: 43 Hz
+nCine::ALAudioDevice::Init() ‡ Asynchronous: true
+nCine::ALAudioDevice::Init() ‡ HRTF: disabled
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_MAX_VERTEX_UNIFORM_VECTORS: 128, GL_MAX_FRAGMENT_UNIFORM_VECTORS: 64, GL_MAX_VARYING_VECTORS: 8
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ --- Rendering device info ---
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Vendor: Imagination Technologies
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Renderer: PowerVR SGX 544MP
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ API version: OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Shading language version: OpenGL ES GLSL ES 1.00 build 1.14@3625561 (MAIN)
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Rendering tier: post-processing (shaders, render targets)
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ --- Rendering device capabilities ---
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Max texture size: 4096
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Max texture image units: 8
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Max color attachments: 1
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Max uniform block size: 16384
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ Uniform buffer objects: not available, uniforms are set individually
+nCine::RHI::RhiCapabilitiesBase::LogCapabilities() ‡ ---
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ Program binary formats: 0
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_KHR_debug: true
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_ARB_texture_storage: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_ARB_buffer_storage: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_ARB_get_program_binary: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_EXT_texture_compression_s3tc: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_OES_compressed_ETC1_RGB8_texture: true
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_AMD_compressed_ATC_texture: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_IMG_texture_compression_pvrtc: true
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ GL_KHR_texture_compression_astc_ldr: false
+nCine::RHI::GL::GLRhiCapabilities::GLRhiCapabilities() ‡ ---
+nCine::Application::InitCommon() ‡ Using fixed batch size: 10
+nCine::Application::InitCommon() ‡ Current thread stack size: 1840/8388608 bytes
+nCine::Application::InitCommon() ‡ Creating rendering resources...
+nCine::Application::PreInitCommon() ‡ IAppEventHandler::OnPreInitialize() invoked
+nCine::MainApplication::Init() ‡ Initializing graphics device and input manager...
+nCine::BinaryShaderCache::BinaryShaderCache() ‡ GL_ARB_get_program_binary extensions not supported, binary shader cache is disabled
+PVR_SHADER_BEGIN LightingMesh
+nCine::Application::InitCommon() ‡ Core components initialized
+PVR_SHADER_END LightingMesh 0.116 s
+PVR_SHADER_BEGIN Blur
+PVR_SHADER_END Blur 0.069 s
+PVR_SHADER_BEGIN Downsample
+PVR_SHADER_END Downsample 0.061 s
+PVR_SHADER_BEGIN Combine
+PVR_SHADER_END Combine 0.112 s
+PVR_SHADER_BEGIN CombineWithWater
+PVR_SHADER_END CombineWithWater 0.509 s
+PVR_SHADER_BEGIN CombineWithWaterLow
+PVR_SHADER_END CombineWithWaterLow 0.189 s
+PVR_SHADER_BEGIN TexturedBackground
+PVR_SHADER_END TexturedBackground 0.171 s
+PVR_SHADER_BEGIN TexturedBackgroundDither
+PVR_SHADER_END TexturedBackgroundDither 0.182 s
+PVR_SHADER_BEGIN TexturedBackgroundCircle
+PVR_SHADER_END TexturedBackgroundCircle 0.183 s
+PVR_SHADER_BEGIN TexturedBackgroundCircleDither
+PVR_SHADER_END TexturedBackgroundCircleDither 0.196 s
+PVR_SHADER_BEGIN Colorized
+PVR_SHADER_END Colorized 0.062 s
+PVR_SHADER_BEGIN BatchedColorized
+PVR_SHADER_END BatchedColorized 0.000 s
+PVR_SHADER_BEGIN Tinted
+PVR_SHADER_END Tinted 0.114 s
+PVR_SHADER_BEGIN BatchedTinted
+PVR_SHADER_END BatchedTinted 0.000 s
+PVR_SHADER_BEGIN TintedPalette
+PVR_SHADER_END TintedPalette 0.074 s
+PVR_SHADER_BEGIN BatchedTintedPalette
+PVR_SHADER_END BatchedTintedPalette 0.000 s
+PVR_SHADER_BEGIN Outline
+PVR_SHADER_END Outline 0.149 s
+PVR_SHADER_BEGIN BatchedOutline
+PVR_SHADER_END BatchedOutline 0.000 s
+PVR_SHADER_BEGIN WhiteMask
+PVR_SHADER_END WhiteMask 0.117 s
+PVR_SHADER_BEGIN BatchedWhiteMask
+PVR_SHADER_END BatchedWhiteMask 0.000 s
+PVR_SHADER_BEGIN PartialWhiteMask
+PVR_SHADER_END PartialWhiteMask 0.116 s
+PVR_SHADER_BEGIN BatchedPartialWhiteMask
+PVR_SHADER_END BatchedPartialWhiteMask 0.000 s
+PVR_SHADER_BEGIN FrozenMask
+PVR_SHADER_END FrozenMask 0.197 s
+PVR_SHADER_BEGIN BatchedFrozenMask
+PVR_SHADER_END BatchedFrozenMask 0.000 s
+PVR_SHADER_BEGIN PaletteRemap
+PVR_SHADER_END PaletteRemap 0.077 s
+PVR_SHADER_BEGIN BatchedPaletteRemap
+PVR_SHADER_END BatchedPaletteRemap 0.000 s
+PVR_SHADER_BEGIN OutlinePalette
+PVR_SHADER_END OutlinePalette 0.167 s
+PVR_SHADER_BEGIN BatchedOutlinePalette
+PVR_SHADER_END BatchedOutlinePalette 0.000 s
+PVR_SHADER_BEGIN WhiteMaskPalette
+PVR_SHADER_END WhiteMaskPalette 0.077 s
+PVR_SHADER_BEGIN BatchedWhiteMaskPalette
+PVR_SHADER_END BatchedWhiteMaskPalette 0.000 s
+PVR_SHADER_BEGIN PartialWhiteMaskPalette
+PVR_SHADER_END PartialWhiteMaskPalette 0.078 s
+PVR_SHADER_BEGIN BatchedPartialWhiteMaskPalette
+PVR_SHADER_END BatchedPartialWhiteMaskPalette 0.000 s
+PVR_SHADER_BEGIN FrozenMaskPalette
+PVR_SHADER_END FrozenMaskPalette 0.126 s
+PVR_SHADER_BEGIN BatchedFrozenMaskPalette
+PVR_SHADER_END BatchedFrozenMaskPalette 0.000 s
+PVR_SHADER_BEGIN ShieldFire
+PVR_SHADER_END ShieldFire 0.265 s
+PVR_SHADER_BEGIN BatchedShieldFire
+PVR_SHADER_END BatchedShieldFire 0.000 s
+PVR_SHADER_BEGIN ShieldLightning
+PVR_SHADER_END ShieldLightning 0.165 s
+PVR_SHADER_BEGIN BatchedShieldLightning
+PVR_SHADER_END BatchedShieldLightning 0.000 s
+PVR_SHADER_BEGIN TileMapMesh
+PVR_SHADER_END TileMapMesh 0.056 s
+PVR_SHADER_BEGIN TileMapMeshPalette
+PVR_SHADER_END TileMapMeshPalette 0.065 s
+PVR_SHADER_BEGIN Antialiasing
+PVR_SHADER_END Antialiasing 0.196 s
+PVR_SHADER_BEGIN Transition
+PVR_SHADER_END Transition 0.084 s
+PVR_SHADER_BEGIN TouchCircle
+PVR_SHADER_END TouchCircle 0.068 s
+Death::IO::FileStream::Open() ‡ Failed to open file "/mnt/mmc/.jazz2-powervr/app/Saves/Jazz² Resurrection/Cache/Translations/ru.mo" with error 2 (No such file or directory)
+nCine::I18n::LoadFromFile() ‡ Translation "Content/Translations/ru.mo" loaded
+RG35XX: presenting 320x240 -> 640x480
+Jazz2::LevelHandler::AttachComponents() ‡ Level "Dungeon Dilemma" (from "prince/01_castle1.j2l") loaded
+Jazz2::LevelHandler::OnInitializeViewport() ‡ Acquiring required shaders
+RG35XX: present_fps=23.66 maxrss_kib=47928
+PowerVR: present_fps=23.66 maxrss_kib=47928
+PowerVR: captured GPU frame to /mnt/mmc/.jazz2-powervr/app/Logs/frame-320x240.rgba
+RG35XX: present_fps=29.89 maxrss_kib=47928
+PowerVR: present_fps=29.89 maxrss_kib=47928
+RG35XX: rumble effects=1 target=0 applied=0 writes=3 errors=0
+RG35XX: present_fps=29.94 maxrss_kib=48000
+PowerVR: present_fps=29.94 maxrss_kib=48000
+RG35XX: present_fps=29.94 maxrss_kib=48000
+PowerVR: present_fps=29.94 maxrss_kib=48000
+RG35XX: rumble effects=1 target=0 applied=0 writes=3 errors=0
+RG35XX: present_fps=29.94 maxrss_kib=48068
+PowerVR: present_fps=29.94 maxrss_kib=48068
+RG35XX: present_fps=29.94 maxrss_kib=48068
+PowerVR: present_fps=29.94 maxrss_kib=48068
+RG35XX: rumble effects=1 target=0 applied=0 writes=3 errors=0
+RG35XX: present_fps=29.93 maxrss_kib=48068
+PowerVR: present_fps=29.94 maxrss_kib=48068
+RG35XX: present_fps=29.94 maxrss_kib=48068
+PowerVR: present_fps=29.94 maxrss_kib=48068
+Death::IO::FileStream::Dispose() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" closed
+Death::IO::FileStream::Dispose() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" closed
+Death::IO::FileStream::Open() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" opened
+Death::IO::FileStream::Dispose() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" closed
+Death::IO::FileStream::Open() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" opened
+Death::IO::FileStream::Dispose() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" closed
+Death::IO::FileStream::Open() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" opened
+Death::IO::FileStream::Dispose() ‡ File "/mnt/SDCARD/Roms/PORTS/Jazz Jackrabbit 2/Content/Prebaked.pak" closed
+OnHandleInterruptSignal() ‡ Received interrupt signal to shut down the application
+nCine::Application::ShutdownCommon() ‡ IAppEventHandler::OnShutdown() invoked
+nCine::RenderResources::Dispose() ‡ Rendering resources disposed
+nCine::Application::ShutdownCommon() ‡ Application is shutting down
+nCine::ServiceLocator::UnregisterAll() ‡ Unregistering all services
+GAME_EXIT=0

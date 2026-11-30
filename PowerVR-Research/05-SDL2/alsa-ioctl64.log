@@ -1,0 +1,36 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,960
+
+ALSA lib /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/control/control.c:1528:(snd_ctl_open_noupdate) Invalid CTL hw:0
+
+SDL version=2.26.5 video=rg35xx audio=alsa
+
+JOYSTICKS 1
+
+JOYSTICK name=RG35XX Gamepad buttons=12 axes=6
+
+RENDERER name=opengles2 flags=0xe
+
+GL renderer=PowerVR SGX 544MP version=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+
+TEXTURE SDL_PIXELFORMAT_RGB565 OK
+
+TEXTURE SDL_PIXELFORMAT_RGB24 OK
+
+TEXTURE SDL_PIXELFORMAT_RGBA8888 OK
+
+TARGET_PIXEL 0xff0000ff OK
+
+IOCTL /dev/snd/pcmC0D0p req=0x81204101 result=0 errno=0
+
+IOCTL /dev/snd/pcmC0D0p req=0x80044100 result=0 errno=0
+
+IOCTL /dev/snd/pcmC0D0p req=0x40044103 result=0 errno=0
+
+IOCTL /dev/snd/pcmC0D0p req=0xc0884123 result=-1 errno=25
+
+FAIL audio: ALSA: Couldn't open audio device: Inappropriate ioctl for device
+
+ALSA lib /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/control/control.c:1528:(snd_ctl_open_noupdate) Invalid CTL hw:0
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,960
+

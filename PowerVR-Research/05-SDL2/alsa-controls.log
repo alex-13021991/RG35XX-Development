@@ -1,0 +1,66 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+
+CONTROL 1 name=Dummy mic Gain type=INTEGER count=2 min=0 max=15 value=7
+
+CONTROL 2 name=Dummy earphone gain type=INTEGER count=2 min=0 max=255 value=190
+
+CONTROL 3 name=Dummy speaker gain type=INTEGER count=2 min=0 max=255 value=180
+
+CONTROL 4 name=Dummy speaker volume type=INTEGER count=1 min=0 max=40 value=40
+
+CONTROL 5 name=Dummy earphone volume type=INTEGER count=1 min=0 max=40 value=40
+
+CONTROL 6 name=Dummy mic num type=INTEGER count=1 min=0 max=2 value=1
+
+CONTROL 7 name=Adc0 Gain type=INTEGER count=2 min=0 max=15 value=9
+
+CONTROL 8 name=AMP1 Gain boost Range select type=INTEGER count=1 min=0 max=7 value=3
+
+CONTROL 9 name=ADC0 Digital Gain control type=INTEGER count=1 min=0 max=15 value=0
+
+CONTROL 10 name=Mic0 Mode Mux type=ENUMERATED count=1
+
+CONTROL 11 name=Dummy mic mode type=BOOLEAN count=1
+
+CONTROL 12 name=Dummy earphone detect method type=BOOLEAN count=1
+
+CONTROL 13 name=PA Output Swing Mux type=ENUMERATED count=1
+
+CONTROL 14 name=DAC PA Volume type=INTEGER count=1 min=0 max=40 value=40
+
+CONTROL 15 name=DAC FL FR PLAYBACK Switch type=BOOLEAN count=1
+
+CONTROL 16 name=DAC FL Gain type=INTEGER count=1 min=0 max=255 value=181
+
+CONTROL 17 name=DAC FR Gain type=INTEGER count=1 min=0 max=255 value=181
+
+CONTROL 18 name=DAC PA Switch type=BOOLEAN count=1
+
+CONTROL 19 name=DAC PA OUTPUT Stage Switch type=BOOLEAN count=1
+
+CONTROL 20 name=DAC Digital FL FR Switch type=BOOLEAN count=2
+
+CONTROL 21 name=Internal Mic Power Switch type=BOOLEAN count=1
+
+CONTROL 22 name=External Mic Power Switch type=BOOLEAN count=1
+
+CONTROL 23 name=External MIC Power Voltage type=INTEGER count=1 min=0 max=3 value=1
+
+CONTROL 24 name=Adc0 Digital Gain type=INTEGER count=1 min=0 max=15 value=0
+
+CONTROL 25 name=audio output mode switch type=ENUMERATED count=1
+
+CONTROL 26 name=audio input mode switch type=ENUMERATED count=1
+
+CONTROL 27 name=AOUT FL FR Mixer FL FR Switch type=BOOLEAN count=1
+
+CONTROL 28 name=AOUT FL FR Mixer MIC Switch type=BOOLEAN count=1
+
+CONTROL 29 name=AOUT FL FR Mixer FM Switch type=BOOLEAN count=1
+
+CONTROL 30 name=ADC0 Mux type=ENUMERATED count=1
+
+CONTROL 31 name=speaker on off switch type=BOOLEAN count=1
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,480
+

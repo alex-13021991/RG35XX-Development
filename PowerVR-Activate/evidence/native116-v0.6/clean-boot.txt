@@ -1,0 +1,7 @@
+Observed after removing v0.5 and rebooting:
+Linux 3.10.37 #116
+DTB SHA256 e7b1531aaeb7e92b8f37d35347785c571b83b5c3104671a3e494a7c6c39a3bfb
+uImage SHA256 1942cdac2445802d39415f7abbe50a70952fc0f350c99cc2f6878464183e8e8f
+Only stock atc260x_cap_gauge and gpio_keys_polled modules loaded.
+/dev/dri/card0, CFW/PowerVR and old APPS/PowerVR absent.
+Original stock backup retained. Same stock hashes checked after v0.6 restore.

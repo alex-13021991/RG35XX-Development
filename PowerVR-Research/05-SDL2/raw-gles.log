@@ -1,0 +1,16 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+
+SDL version=2.26.5 video=rg35xx audio=alsa
+
+JOYSTICKS 1
+
+JOYSTICK name=RG35XX Gamepad buttons=12 axes=6
+
+GL renderer=PowerVR SGX 544MP version=OpenGL ES 2.0 build 1.14@3625561 (MAIN) swap_interval=0
+
+RAW_GL frames=4303 fps=1434.293 error=0x0
+
+SDL_TEST_PASS
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+

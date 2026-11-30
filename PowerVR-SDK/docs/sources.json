@@ -1,0 +1,12 @@
+{
+  "archives_sha256": {
+    "alsa-lib-1.2.8.tar.bz2": "1ab01b74e33425ca99c2e36c0844fd6888273193bd898240fe8f93accbcbf347",
+    "SDL2-2.26.5.tar.gz": "ad8fea3da1be64c83c45b1d363a6b4ba8fd60f5bde3b23ec73855709ec5eabf7",
+    "glibc-2.37.tar.xz": "2257eff111a1815d74f46856daaf40b019c1e553156c69d48ba0cbfc1bb91a43",
+    "gl4es.tar.gz": "12f7bdf23973e40add274c2aff57519787ee5fefd79f903847ce66c36a3c72ec"
+  },
+  "gl4es_commit": "8b1a3da5d2331d0f88b70be25963182d46eed857",
+  "compiler": "arm-linux-gnueabihf-gcc-12 (Ubuntu 12.4.0-2ubuntu1~24.04.1) 12.4.0",
+  "policy": "-mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard -O2 -D_TIME_BITS=32 -D_FILE_OFFSET_BITS=64 -D_FORTIFY_SOURCE=2",
+  "glibc_headers": "2.37, built install-headers from bundled GNU source; fixed runtime glibc 2.37 unchanged"
+}

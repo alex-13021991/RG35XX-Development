@@ -1,0 +1,8 @@
+RUMBLE device=RG35XX Gamepad supported=1
+
+RUMBLE pulse=1 result=0
+
+RUMBLE pulse=2 result=0
+
+RUMBLE pulse=3 result=0
+

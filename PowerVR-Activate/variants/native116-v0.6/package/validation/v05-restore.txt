@@ -1,0 +1,9 @@
+Linux localhost 3.10.37 #116 SMP PREEMPT Thu Apr 6 20:31:58 CEST 2023 armv7l GNU/Linux
+1942cdac2445802d39415f7abbe50a70952fc0f350c99cc2f6878464183e8e8f  /misc/uImage
+e7b1531aaeb7e92b8f37d35347785c571b83b5c3104671a3e494a7c6c39a3bfb  /misc/kernel.dtb
+b6db43538c7f1b51058e0c3dfd25837507fda9ddce5fe5e9c59ed0417e25b12e  /misc/modules/gpio_keys_polled.ko
+9a0d25a264fcbf41610bf253a9faca75a04dfa15a945ae3fba327df17ec8b330  /misc/modules/atc260x_cap_gauge.ko
+kernel.dtb: OK
+Original DTB restored. Native kernel and hardware modules untouched.
+atc260x_cap_gauge 26067 0 - Live 0xbf005000
+gpio_keys_polled 6924 0 - Live 0xbf000000

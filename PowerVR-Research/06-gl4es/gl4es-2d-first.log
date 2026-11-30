@@ -1,0 +1,22 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,960
+
+LIBGL: Initialising gl4es
+
+LIBGL: v1.1.7 built on Nov 29 2026 21:35:04
+
+LIBGL: Using GLES 2.0 backend
+
+LIBGL: LIBGL:loaded: /mnt/mmc/CFW/PowerVR/runtime/libGLESv2.so
+
+LIBGL: Hardware test on current Context...
+
+LIBGL: warning, /home/alex/RG35XX/Work/powervr-sdk/sources/gl4es/src/glx/hardext.c line 317 function GetHardwareExtensions: gles_glGetString is NULL
+
+LIBGL: warning, /home/alex/RG35XX/Work/powervr-sdk/sources/gl4es/src/glx/hardext.c line 318 function GetHardwareExtensions: gles_glGetIntegerv is NULL
+
+LIBGL: warning, /home/alex/RG35XX/Work/powervr-sdk/sources/gl4es/src/glx/hardext.c line 319 function GetHardwareExtensions: gles_glGetError is NULL
+
+Segmentation fault 
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,960
+

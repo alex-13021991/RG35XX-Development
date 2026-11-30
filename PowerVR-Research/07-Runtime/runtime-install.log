@@ -1,0 +1,104 @@
+ld-linux-armhf.so.3: OK
+
+libc.so.6: OK
+
+libm.so.6: OK
+
+libEGL.so: OK
+
+libGLESv2.so: OK
+
+libIMGegl.so: OK
+
+libsrv_um.so: OK
+
+libpvr2d.so: OK
+
+libpvrPVR2D_FLIPWSEGL.so: OK
+
+libglslcompiler.so: OK
+
+libusc.so: OK
+
+libdrm.so.2: OK
+
+README-RU.md: OK
+
+REPORT-RU.md: OK
+
+SDK-VERSION: OK
+
+bin/display-state: OK
+
+etc/alsa.conf: OK
+
+lib/libGL.so.1: OK
+
+lib/libSDL2-2.0.so.0: OK
+
+lib/libasound.so.2: OK
+
+lib/libgcc_s.so.1: OK
+
+lib/librg-device.so.1: OK
+
+lib/librg-lcd.so.1: OK
+
+lib/libstdc++.so.6: OK
+
+licenses/PowerVR/GPL-2: OK
+
+licenses/PowerVR/GPL-3: OK
+
+licenses/PowerVR/LGPL-2.1: OK
+
+licenses/PowerVR/PowerVR-TERMS_OF_USE.TXT: OK
+
+licenses/PowerVR/dtc-GPL.txt: OK
+
+licenses/PowerVR/gcc-runtime-copyright.txt: OK
+
+licenses/PowerVR/glibc-copyright.txt: OK
+
+licenses/PowerVR/libdrm-copyright.txt: OK
+
+licenses/PowerVR/libfdt-BSD.txt: OK
+
+licenses/SDK-native-MIT.txt: OK
+
+licenses/SDL2-2.26.5-LICENSE.txt: OK
+
+licenses/alsa-lib-1.2.8-COPYING: OK
+
+licenses/gl4es-LICENSE: OK
+
+licenses/glibc-2.37-COPYING: OK
+
+licenses/glibc-2.37-COPYING.LIB: OK
+
+licenses/libasound2-copyright: OK
+
+licenses/libasound2-dev-copyright: OK
+
+licenses/libc6-copyright: OK
+
+licenses/libc6-dev-copyright: OK
+
+licenses/libegl-dev-copyright: OK
+
+licenses/libgl-dev-copyright: OK
+
+licenses/libgles-dev-copyright: OK
+
+licenses/libglvnd-core-dev-copyright: OK
+
+licenses/libglx-dev-copyright: OK
+
+licenses/linux-libc-dev-copyright: OK
+
+licenses/zlib1g-copyright: OK
+
+licenses/zlib1g-dev-copyright: OK
+
+Installed private ports runtime: /mnt/mmc/CFW/PowerVR/ports-runtime/0.1.0
+

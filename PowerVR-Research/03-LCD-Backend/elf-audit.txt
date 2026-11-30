@@ -1,0 +1,120 @@
+===== FLIP =====
+5a65aab5e4ab75327dd46c1b3a50f7effe11ff42a61f8f369a422ce1411e0942  /home/alex/RG35XX/RG35XX-Development/PowerVR-Activate/binaries/native116/runtime/libpvrPVR2D_FLIPWSEGL.so
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libpvr2d.so]
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libc.so.6]
+/home/alex/RG35XX/RG35XX-Development/PowerVR-Activate/binaries/native116/runtime/libpvrPVR2D_FLIPWSEGL.so:     формат файла elf32-littlearm
+00000ca4 g    DF .text	0000000c  Base        WSEGL_GetFunctionTablePointer
+00000000      DF *UND*	00000000              PVR2DPresentFlip
+00000000      DF *UND*	00000000              PVR2DGetFrameBuffer
+00000000      DF *UND*	00000000              PVR2DCreateDeviceContext
+00000000      DF *UND*	00000000              PVR2DEnumerateDevices
+00000000      DF *UND*	00000000              PVR2DDestroyDeviceContext
+00000000      DF *UND*	00000000              PVR2DGetDeviceInfo
+00000000      DF *UND*	00000000              PVR2DCreateFlipChain
+00000000      DF *UND*	00000000              PVR2DDestroyFlipChain
+00000000      DF *UND*	00000000              PVR2DGetFlipChainBuffers
+00000000      DF *UND*	00000000              PVR2DSetPresentFlipProperties
+===== BLIT =====
+48359433f06e309e379460163ae44652cf06345f5e6cd46d1fc22df03d488be5  /home/alex/RG35XX/RG35XX-Development/PowerVR-Activate/binaries/native116/runtime/libpvrPVR2D_BLITWSEGL.so
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libpvr2d.so]
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libc.so.6]
+/home/alex/RG35XX/RG35XX-Development/PowerVR-Activate/binaries/native116/runtime/libpvrPVR2D_BLITWSEGL.so:     формат файла elf32-littlearm
+00000c54 g    DF .text	0000000c  Base        WSEGL_GetFunctionTablePointer
+00000000      DF *UND*	00000000              PVR2DGetFrameBuffer
+00000000      DF *UND*	00000000              PVR2DMemFree
+00000000      DF *UND*	00000000              PVR2DCreateDeviceContext
+00000000      DF *UND*	00000000              PVR2DEnumerateDevices
+00000000      DF *UND*	00000000              PVR2DMemAlloc
+00000000      DF *UND*	00000000              PVR2DDestroyDeviceContext
+00000000      DF *UND*	00000000              PVR2DSetPresentBltProperties
+00000000      DF *UND*	00000000              PVR2DGetScreenMode
+00000000      DF *UND*	00000000              PVR2DQueryBlitsComplete
+00000000      DF *UND*	00000000              PVR2DPresentBlt
+===== FRONT =====
+d7bc9e1815af337c9e7c9fee183e983470b781f9a9bb1a2d489fde686def0538  /home/alex/RG35XX/RG35XX-Development/PowerVR-Activate/binaries/native116/runtime/libpvrPVR2D_FRONTWSEGL.so
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libpvr2d.so]
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libc.so.6]
+/home/alex/RG35XX/RG35XX-Development/PowerVR-Activate/binaries/native116/runtime/libpvrPVR2D_FRONTWSEGL.so:     формат файла elf32-littlearm
+00000a98 g    DF .text	0000000c  Base        WSEGL_GetFunctionTablePointer
+00000000      DF *UND*	00000000              PVR2DGetFrameBuffer
+00000000      DF *UND*	00000000              PVR2DCreateDeviceContext
+00000000      DF *UND*	00000000 (GLIBC_2.4)  memcpy
+00000000      DF *UND*	00000000              PVR2DEnumerateDevices
+00000000      DF *UND*	00000000              PVR2DDestroyDeviceContext
+00000000      DF *UND*	00000000              PVR2DGetDeviceInfo
+===== LINUXFB =====
+6217ef40966fdba9ae490df86886a80cc20246e61e42195a94b64b816c1632c8  /home/alex/RG35XX/RG35XX-Development/PowerVR-Activate/binaries/native116/runtime/libpvrPVR2D_LINUXFBWSEGL.so
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libpvr2d.so]
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libc.so.6]
+/home/alex/RG35XX/RG35XX-Development/PowerVR-Activate/binaries/native116/runtime/libpvrPVR2D_LINUXFBWSEGL.so:     формат файла elf32-littlearm
+00000d30 g    DF .text	0000000c  Base        WSEGL_GetFunctionTablePointer
+00000000      DF *UND*	00000000              PVR2DMemFree
+00000000      DF *UND*	00000000              PVR2DCreateDeviceContext
+00000000      DF *UND*	00000000              PVR2DMemAlloc
+00000000      DF *UND*	00000000              PVR2DDestroyDeviceContext
+00000000      DF *UND*	00000000 (GLIBC_2.4)  ioctl
+00000000      DF *UND*	00000000              PVR2DMemWrap
+00000000      DF *UND*	00000000              PVR2DBlt
+00000000      DF *UND*	00000000 (GLIBC_2.4)  mmap
+===== PVR2D exported API =====
+00002938 g    DF .text	00000532  Base        PVR2DBlt3DExt
+000031f0 g    DF .text	00000094  Base        PVR2DPresentFlip
+00003e50 g    DF .text	00000032  Base        PVR2DGetFrameBuffer
+00003b98 g    DF .text	00000082  Base        PVR2DMemFree
+00003460 g    DF .text	00000312  Base        PVR2DCreateDeviceContext
+000039c0 g    DF .text	00000030  Base        PVR2DMemExport
+00003d94 g    DF .text	0000001c  Base        PVR2DReleaseSyncToken
+0000332c g    DF .text	00000134  Base        PVR2DEnumerateDevices
+00003c8c g    DF .text	0000002a  Base        PVR2DModifyCompleteOps
+0000281c g    DF .text	0000001c  Base        PVR2DFreeUseCode
+000038f0 g    DF .text	000000ce  Base        PVR2DMemAlloc
+00003774 g    DF .text	000000d4  Base        PVR2DDestroyDeviceContext
+00002838 g    DF .text	000000fe  Base        PVR2DBlt3D
+00003e84 g    DF .text	00000084  Base        PVR2DGetDeviceInfo
+00003e28 g    DF .text	00000026  Base        PVR2DWaitForNextHardwareEvent
+00002f44 g    DF .text	000001f8  Base        PVR2DCreateFlipChain
+000039f0 g    DF .text	00000132  Base        PVR2DMemWrap
+000025fc g    DF .text	00000004  Base        PVR2DBltClipped
+00002600 g    DF .text	00000008  Base        PVR2DBlt
+000027b8 g    DF .text	00000064  Base        PVR2DLoadUseCode
+000027b0 g    DF .text	00000006  Base        PVR2DSet1555Alpha
+00003cb8 g    DF .text	0000005c  Base        PVR2DFlushToSyncModObj
+00003b24 g    DF .text	00000074  Base        PVR2DMemMap
+000026b4 g    DF .text	000000aa  Base        PVR2DSetPresentBltProperties
+0000313c g    DF .text	00000066  Base        PVR2DDestroyFlipChain
+000038d4 g    DF .text	0000001a  Base        PVR2DGetAPIRev
+00003f48 g    DF .text	00000086  Base        PVR2DGetScreenMode
+00002608 g    DF .text	000000ac  Base        PVR2DQueryBlitsComplete
+00003c1c g    DF .text	00000070  Base        PVR2DModifyPendingOps
+00003f08 g    DF .text	0000003e  Base        PVR2DGetMiscDisplayInfo
+000031a4 g    DF .text	0000004c  Base        PVR2DGetFlipChainBuffers
+00003284 g    DF .text	000000a6  Base        PVR2DSetPresentFlipProperties
+00003db0 g    DF .text	00000076  Base        PVR2DFlushToSyncToken
+00003d14 g    DF .text	00000080  Base        PVR2DTakeSyncToken
+00002760 g    DF .text	00000050  Base        PVR2DPresentBlt
+===== final benchmark ABI =====
+Раздел атрибутов: aeabi
+Атрибуты файлов
+  Tag_CPU_name: "7-A"
+  Tag_CPU_arch: v7
+  Tag_CPU_arch_profile: Приложение
+  Tag_ARM_ISA_use: Yes
+  Tag_THUMB_ISA_use: Thumb-2
+  Tag_FP_arch: VFPv3
+  Tag_Advanced_SIMD_arch: NEONv1
+  Tag_ABI_PCS_wchar_t: 4
+  Tag_ABI_FP_rounding: Needed
+  Tag_ABI_FP_denormal: Needed
+  Tag_ABI_FP_exceptions: Needed
+  Tag_ABI_FP_number_model: IEEE 754
+  Tag_ABI_align_needed: 8-байтовый
+  Tag_ABI_align_preserved: 8-байтовый, за исключением ответвления SP
+  Tag_ABI_enum_size: int
+  Tag_ABI_VFP_args: VFP registers
+  Tag_CPU_unaligned_access: v6
+  Tag_MPextension_use: Allowed
+  Tag_Virtualization_use: TrustZone
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libEGL.so]
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libGLESv2.so]
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [libc.so.6]
+ 0x00000001 (NEEDED)                     Совм. исп. библиотека: [ld-linux-armhf.so.3]

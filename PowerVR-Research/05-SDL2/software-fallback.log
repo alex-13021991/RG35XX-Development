@@ -1,0 +1,14 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,960
+
+SDL version=2.26.5 video=rg35xx audio=alsa
+
+JOYSTICKS 1
+
+JOYSTICK name=RG35XX Gamepad buttons=12 axes=6
+
+RENDERER name=opengles2 flags=0xe
+
+FAIL SDL_strcmp(info.name,software?"software":"opengles2")==0: 
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,960
+

@@ -1,0 +1,30 @@
+FBSTATE save bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+
+ALSA lib /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf.c:4555:(snd_config_update_r) Cannot access file /proc/self/fd/9
+
+SDL version=2.26.5 video=rg35xx audio=alsa
+
+JOYSTICKS 1
+
+JOYSTICK name=RG35XX Gamepad buttons=12 axes=6
+
+RENDERER name=opengles2 flags=0xe
+
+GL renderer=PowerVR SGX 544MP version=OpenGL ES 2.0 build 1.14@3625561 (MAIN)
+
+TEXTURE SDL_PIXELFORMAT_RGB565 OK
+
+TEXTURE SDL_PIXELFORMAT_RGB24 OK
+
+TEXTURE SDL_PIXELFORMAT_RGBA8888 OK
+
+TARGET_PIXEL 0xff0000ff OK
+
+ALSA lib /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/pcm/pcm.c:2666:(snd_pcm_open_noupdate) Unknown PCM default
+
+FAIL audio: ALSA: Couldn't open audio device: No such file or directory
+
+ALSA lib /home/alex/RG35XX/Work/powervr-sdk/sources/alsa-lib-1.2.8/src/conf.c:4555:(snd_config_update_r) Cannot access file /proc/self/fd/9
+
+FBSTATE restore bytes=12288000 640x480/640x1440 bpp=16 offset=0,0
+

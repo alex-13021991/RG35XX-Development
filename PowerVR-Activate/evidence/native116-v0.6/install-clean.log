@@ -1,0 +1,268 @@
+PowerVR native GarlicOS #116 installer v0.6
+README-RU.txt: OK
+audio-test.sh: OK
+autostart.sh: OK
+check-system.sh: OK
+common.sh: OK
+install.sh: OK
+licenses/GPL-2: OK
+licenses/GPL-3: OK
+licenses/LGPL-2.1: OK
+licenses/PowerVR-TERMS_OF_USE.TXT: OK
+licenses/dtc-GPL.txt: OK
+licenses/gcc-runtime-copyright.txt: OK
+licenses/glibc-copyright.txt: OK
+licenses/libdrm-copyright.txt: OK
+licenses/libfdt-BSD.txt: OK
+payload/installation.tar.gz: OK
+payload/modules/drm.ko: OK
+payload/modules/hdmi_compat.ko: OK
+payload/modules/pvrsrvkm.ko: OK
+payload/tools/audio-test: OK
+payload/tools/fdt-enable: OK
+restore.sh: OK
+sources/audio-test.c: OK
+sources/build.sh: OK
+sources/dtc-v1.7.0.tar.gz: OK
+sources/fdt-enable.c: OK
+sources/gles-probe.c: OK
+sources/hdmi-compat/Makefile: OK
+sources/hdmi-compat/build.log: OK
+sources/hdmi-compat/build.sh: OK
+sources/hdmi-compat/first-stock-gles-test.txt: OK
+sources/hdmi-compat/hdmi.c: OK
+sources/hdmi-compat/hdmi.h: OK
+sources/hdmi-compat/hdmi_compat.c: OK
+sources/hdmi-compat/hdmi_compat.ko: OK
+sources/hdmi-compat/prepare.log: OK
+sources/hdmi-compat/rg35xx_atm7039_defconfig: OK
+sources/hdmi-compat/start-stock.sh: OK
+sources/hdmi-compat/stock-after-reboot.txt: OK
+sources/hdmi-compat/stock-stress.txt: OK
+start.sh: OK
+test.sh: OK
+verify.sh: OK
+kernel.dtb: OK
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+tar: warning: skipping header 'x'
+ABI-ID: OK
+RUNTIME-VERSION: OK
+SDK-VERSION: OK
+audio-test: OK
+bin/display-state: OK
+etc/alsa.conf: OK
+licenses/PowerVR/GPL-2: OK
+licenses/PowerVR/GPL-3: OK
+licenses/PowerVR/LGPL-2.1: OK
+licenses/PowerVR/PowerVR-TERMS_OF_USE.TXT: OK
+licenses/PowerVR/dtc-GPL.txt: OK
+licenses/PowerVR/gcc-runtime-copyright.txt: OK
+licenses/PowerVR/glibc-copyright.txt: OK
+licenses/PowerVR/libdrm-copyright.txt: OK
+licenses/PowerVR/libfdt-BSD.txt: OK
+licenses/SDK-native-MIT.txt: OK
+licenses/SDL2-2.26.5-LICENSE.txt: OK
+licenses/alsa-lib-1.2.8-COPYING: OK
+licenses/gl4es-LICENSE: OK
+licenses/glibc-2.37-COPYING: OK
+licenses/glibc-2.37-COPYING.LIB: OK
+licenses/libasound2-copyright: OK
+licenses/libasound2-dev-copyright: OK
+licenses/libc6-copyright: OK
+licenses/libc6-dev-copyright: OK
+licenses/libegl-dev-copyright: OK
+licenses/libgl-dev-copyright: OK
+licenses/libgles-dev-copyright: OK
+licenses/libglvnd-core-dev-copyright: OK
+licenses/libglx-dev-copyright: OK
+licenses/linux-libc-dev-copyright: OK
+licenses/zlib1g-copyright: OK
+licenses/zlib1g-dev-copyright: OK
+modules/drm.ko: OK
+modules/hdmi_compat.ko: OK
+modules/pvrsrvkm.ko: OK
+run-app.sh: OK
+runtime/gles-probe: OK
+runtime/ld-linux-armhf.so.3: OK
+runtime/libEGL.so: OK
+runtime/libEGL.so.1: OK
+runtime/libEGL.so.1.14.3625561: OK
+runtime/libGL.so.1: OK
+runtime/libGLES_CM.so: OK
+runtime/libGLES_CM.so.1: OK
+runtime/libGLES_CM.so.1.14.3625561: OK
+runtime/libGLESv1_CM.so: OK
+runtime/libGLESv1_CM.so.1: OK
+runtime/libGLESv2.so: OK
+runtime/libGLESv2.so.1: OK
+runtime/libGLESv2.so.1.14.3625561: OK
+runtime/libGLESv2.so.2: OK
+runtime/libIMGegl.so: OK
+runtime/libIMGegl.so.1: OK
+runtime/libIMGegl.so.1.14.3625561: OK
+runtime/libSDL2-2.0.so.0: OK
+runtime/libasound.so.2: OK
+runtime/libc.so.6: OK
+runtime/libdl.so.2: OK
+runtime/libdrm.so.2: OK
+runtime/libgcc_s.so.1: OK
+runtime/libglslcompiler.so: OK
+runtime/libglslcompiler.so.1: OK
+runtime/libglslcompiler.so.1.14.3625561: OK
+runtime/libm.so.6: OK
+runtime/libpthread.so.0: OK
+runtime/libpvr2d.so: OK
+runtime/libpvr2d.so.1: OK
+runtime/libpvr2d.so.1.14.3625561: OK
+runtime/libpvrPVR2D_BLITWSEGL.so: OK
+runtime/libpvrPVR2D_BLITWSEGL.so.1: OK
+runtime/libpvrPVR2D_BLITWSEGL.so.1.14.3625561: OK
+runtime/libpvrPVR2D_DRIWSEGL.so: OK
+runtime/libpvrPVR2D_DRIWSEGL.so.1: OK
+runtime/libpvrPVR2D_DRIWSEGL.so.1.14.3625561: OK
+runtime/libpvrPVR2D_FLIPWSEGL.so: OK
+runtime/libpvrPVR2D_FLIPWSEGL.so.1: OK
+runtime/libpvrPVR2D_FLIPWSEGL.so.1.14.3625561: OK
+runtime/libpvrPVR2D_FRONTWSEGL.so: OK
+runtime/libpvrPVR2D_FRONTWSEGL.so.1: OK
+runtime/libpvrPVR2D_FRONTWSEGL.so.1.14.3625561: OK
+runtime/libpvrPVR2D_LINUXFBWSEGL.so: OK
+runtime/libpvrPVR2D_LINUXFBWSEGL.so.1: OK
+runtime/libpvrPVR2D_LINUXFBWSEGL.so.1.14.3625561: OK
+runtime/librg-device.so.1: OK
+runtime/librg-lcd.so.1: OK
+runtime/librt.so.1: OK
+runtime/libsrv_init.so: OK
+runtime/libsrv_init.so.1: OK
+runtime/libsrv_init.so.1.14.3625561: OK
+runtime/libsrv_um.so: OK
+runtime/libsrv_um.so.1: OK
+runtime/libsrv_um.so.1.14.3625561: OK
+runtime/libstdc++.so.6: OK
+runtime/libusc.so: OK
+runtime/libusc.so.1: OK
+runtime/libusc.so.1.14.3625561: OK
+runtime/pvrsrvctl: OK
+runtime/services_test: OK
+runtime/sgx_init_test: OK
+start.sh: OK
+tests/cxx-check: OK
+tests/gl4es-check: OK
+tests/lcd-check: OK
+tests/rumble-check: OK
+tests/sdl-check: OK
+verify.sh: OK
+Installed v0.6. Native kernel and stock libraries unchanged. GPU starts after 5 seconds.

@@ -1,0 +1,7 @@
+Linux localhost 3.10.37 #116 SMP PREEMPT Thu Apr 6 20:31:58 CEST 2023 armv7l GNU/Linux
+Gamepad REGISTERED
+Audio REGISTERED
+Version SGX_DDK_Linux_XOrg sgxddk MAIN@3625561 (release) omap_linux
+System Version String: SGX revision = 115
+crw-rw-rw-    1 0        1003     226,   0 Nov 30 21:31 /dev/dri/card0
+PowerVR READY

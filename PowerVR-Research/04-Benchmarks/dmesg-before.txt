@@ -1,0 +1,386 @@
+>[    1.826036] init: processing action 0x3b890 (property_service_init)
+>[    1.838272] init: Created socket '/dev/socket/property_service' with mode '666', user '0', group '0'
+>[    1.838360] init: processing action 0x3b8d8 (property_shutdown_check)
+>[    1.838468] init: persist.sys.shutok is init
+>[    1.838559] init: processing action 0x3b920 (signal_init)
+>[    1.838602] init: signal_init, recoverywhencrash: 4.
+>[    1.838687] init: signal_init, poweroffwhencrash not defined.
+>[    1.838910] init: processing action 0x3b968 (check_startup)
+>[    1.839047] init: processing action 0x3ae08 (early-boot)
+>[    1.843539] init: starting 'hwclock_update'
+>[    1.844975] init: starting 'loadapp'
+>[    1.846027] init: processing action 0x3ae80 (boot)
+[    1.846939] 
+[    1.846939] ----udc_set_plugstate--PLUGSTATE_OUT--
+[    1.847107] android_work: did not send uevent (0 0   (null))
+[    1.847394] [PowerGate] name: 'usb3', on: 0, before SPS_PG_CTL: 0x707760
+[    1.847431] [PowerGate] name: 'usb3', on: 0, after SPS_PG_CTL: 0x707360
+[    1.847455] 
+[    1.847455] ------------dwc3_clk_exit----------
+[    1.847745] 
+[    1.847745]  debug idpin set =1 !!
+[    1.855984] ATC260X_GAUGE: ========This is a new reconstructed gauge by actions==========
+[    1.856027] ATC260X_GAUGE: [atc260x_gauge_init] drv name:atc260x_cap_gauge, drv version:Actions-v1-20150720151405
+[    1.856984] ATC260X_GAUGE: [gauge_create_sysfs] create sysfs for gauge
+[    1.857176] ATC260X_GAUGE: cfg_items.support_battery_temperature not config
+[    1.857255] ATC260X_GAUGE: [get_pmu_ic_type]pmu type is 1
+[    1.857277] ATC260X_GAUGE: [init_gauge] PMU current ratio:3
+[    1.857525] ATC260X_GAUGE: [init_gauge] first_product:0
+[    1.857560] ATC260X_GAUGE: [resistor_init] inited ch_resistor : 150, inited disch_resistor:250
+[    1.857780] ATC260X_GAUGE: icm does not work normally!
+[    1.968494] 
+[    1.968494]  debug idpin set =0 !!
+[    1.968840] 
+[    1.968840] ----udc_set_plugstate--PLUGSTATE_IN-2--
+[    1.968877] 
+[    1.968877] ------------dwc3_clk_init-----ic=1-----
+[    1.970841] [PowerGate] name: 'usb3', on: 1, before SPS_PG_CTL: 0x703360
+[    1.970929] [PowerGate] name: 'usb3', on: 1, after SPS_PG_CTL: 0x707760
+[    2.140662] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.140709]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.141567] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.141588]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.142671] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[    2.143661] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 1
+[    2.144388] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.144413]  GS705A phy init for xhci 11:14:49
+[    2.148439] xhci-hcd xhci-hcd.0.auto: irq 55, io mem 0xb0400000
+[    2.148752] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+[    2.148806] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    2.148850] usb usb1: Product: xHCI Host Controller
+[    2.148880] usb usb1: Manufacturer: Linux 3.10.37 xhci-hcd
+[    2.148924] usb usb1: SerialNumber: xhci-hcd.0.auto
+[    2.152380] hub 1-0:1.0: USB hub found
+[    2.152501] hub 1-0:1.0: 1 port detected
+[    2.153972] xhci-hcd xhci-hcd.0.auto: xHCI Host Controller
+[    2.154734] xhci-hcd xhci-hcd.0.auto: new USB bus registered, assigned bus number 2
+[    2.154804] 
+[    2.154804] #xhci_start#
+[    2.154848] --allen--atc260x_enable_vbusotg: on=0 
+[    2.167486]  ss_try_next_mode:lfps_src_mode=1
+[    2.234937] FAT-fs (mmcblk0p4): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    2.279072] plug_mask :0x0000000f
+[    2.233104] ATC260X_GAUGE: [update_discharge_resistor]err:resp_ocv=3498,batv=3686!!
+[    2.333010] ATC260X_GAUGE: [update_discharge_resistor]err:resp_ocv=3680,batv=3682!!<3>[    2.337388] --allen--atc260x_enable_vbusotg: on=1 
+[    2.341661] usb usb2: New USB device found, idVendor=1d6b, idProduct=0003
+[    2.341669] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    2.341675] usb usb2: Product: xHCI Host Controller
+[    2.341680] usb usb2: Manufacturer: Linux 3.10.37 xhci-hcd
+[    2.341684] usb usb2: SerialNumber: xhci-hcd.0.auto
+[    2.343168] hub 2-0:1.0: USB hub found
+[    2.343192] hub 2-0:1.0: 1 port detected
+[    2.343394] 
+[    2.343394]  write usb_con_msg USB_A_IN
+>[    2.343593] init: waitpid returned pid 97, status = 00000000
+>[    2.343605] init: process 'hwclock_update', pid 97 exited
+>[    2.343669] init: processing action 0x3b9b0 (queue_property_triggers)
+>[    2.343690] init: processing action 0x3b120 (property:sys.powerctl=*)
+>[    2.343701] init: property 'sys.powerctl' doesn't exist while expanding '${sys.powerctl}'
+>[    2.343771] init: powerctl: cannot expand '${sys.powerctl}'
+>[    2.343822] init: processing action 0x3b170 (property:ro.debuggable=1)
+>[    2.343975] init: starting 'console'
+[    2.344624] open ttyS3    
+[    2.456361] FAT-fs (mmcblk1p1): Volume was not properly unmounted. Some data may be corrupt. Please run fsck.
+[    2.488627] 
+[    2.488627]  debug idpin set =1 !!
+[    2.488715] 
+[    2.488715] ----udc_set_plugstate--PLUGSTATE_OUT--
+[    2.488801] xhci-hcd xhci-hcd.0.auto: remove, state 1
+[    2.488822] usb usb2: USB disconnect, device number 1
+[    2.489472] xhci-hcd xhci-hcd.0.auto: USB bus 2 deregistered
+[    2.489651] xhci-hcd xhci-hcd.0.auto: remove, state 1
+[    2.489672] usb usb1: USB disconnect, device number 1
+[    2.490357] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.490363]  GS705A phy init for xhci 11:14:49
+[    2.490480] xhci-hcd xhci-hcd.0.auto: USB bus 1 deregistered
+[    2.490691] [PowerGate] name: 'usb3', on: 0, before SPS_PG_CTL: 0x707760
+[    2.490698] [PowerGate] name: 'usb3', on: 0, after SPS_PG_CTL: 0x707360
+[    2.490703] 
+[    2.490703] ------------dwc3_clk_exit----------
+[    2.490710] 
+[    2.490710]  write usb_con_msg USB_A_OUT
+[    2.490710] 
+[    2.490879] 
+[    2.490879] ----udc_set_plugstate--PLUGSTATE_IN-3--
+[    2.490887] 
+[    2.490887] ------------dwc3_clk_init-----ic=1-----
+[    2.492859] [PowerGate] name: 'usb3', on: 1, before SPS_PG_CTL: 0x703360
+[    2.492922] [PowerGate] name: 'usb3', on: 1, after SPS_PG_CTL: 0x707760
+[    2.659887] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.659896]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.660019] current_uref: 3, USB3PHY2 Swing value: 0x4
+[    2.660023]  GS705A phy init for dwc3 gadget 11:14:49
+[    2.660226] 
+[    2.660226]  write usb_con_msg USB_B_IN
+[    2.660226] 
+[    2.660455] android_usb: already disabled
+>[    2.669075] init: starting 'adbd'
+[    2.675682] adb_open
+[    2.675717] mtp_bind_config
+[    2.675770] adb_bind_config
+[    2.692005] EXT4-fs (loop0): warning: mounting unchecked fs, running e2fsck is recommended
+[    2.692645] EXT4-fs (loop0): mounted filesystem without journal. Opts: (null)
+[    3.368969] hdmi_compat: self-test PASS, AVI structure size=72
+[    3.439811] [drm] Initialized drm 1.1.0 20060810
+[    3.536950] can not get gpuvdd regulator,may be this board not need, or lost in dts!
+[    3.537912] mode: [0-->2] !
+[    3.537981] cputherm_register_notifier list 0
+[    3.537988] GPU Init success!
+[    3.537993] In normal mode 2
+[    3.538257] omaplfb: OMAPLFBInitFBDev: Device 1: Unknown FB format
+[    3.538276] omaplfb: OMAPLFBInitFBDev: Device 0: Unknown FB format
+[    3.538302] [drm] Initialized pvrsrvkm 1.14.3625561 20110701 on minor 0
+[    3.548178] temp:39
+[    3.704318] PVR_K: UM DDK-(3625561) and KM DDK-(3625561) match. [ OK ]
+[    3.736339] store_moto: set moto pwm (0) 
+[    3.961185] mtp_open
+[    4.574790] set_par(0)
+[    5.548110] temp:40
+[    7.548096] temp:40
+[    9.548091] temp:41
+[   11.548055] temp:39
+[   13.548118] temp:40
+[   15.548053] temp:39
+[   16.174502] dwc3_gadget_reset_interrupt!!!!!!!
+[   16.229304] [atc260x_set_usb_plugin_type]usb_pluged_type = 1
+[   16.263431] android_work: sent uevent USB_STATE=CONNECTED
+[   16.300560] usb serialnumber config is 1
+[   16.547535] android_usb gadget: high-speed config #1: android
+[   16.547984] android_work: sent uevent USB_STATE=CONFIGURED
+[   16.992004] usb serialnumber config is 1
+[   17.548151] temp:39
+[   12.642946] ATC260X_GAUGE: [update_discharge_resistor]err:resp_ocv=3498,batv=3665!!
+[   17.713771] ATC260X_POWER: update_charge_state:power  status change, cur=0x1, pre=0x0
+[   17.714755] ATC260X_POWER: atc260x_charger_adjust_current:set constant current:1000mA(binary:8)
+[   18.212760] --allen--<set_my_work_led> 11111 my_led_status=0 
+[   19.548157] temp:39
+[   21.548111] temp:40
+[   21.714280] ATC260X_POWER: turn_on_charger_if_needed:charger turn on
+[   22.812969] ATC260X_GAUGE: charge status changed!
+[   23.548094] temp:40
+[   25.548228] temp:40
+[   27.548409] temp:41
+[   29.244854] set_par(0)
+[   29.392333] set_par(0)
+[   29.548082] temp:40
+[   29.863884] input: j2k device as /devices/virtual/input/input2
+[   29.944197] set_par(0)
+[   31.181008] set_par(0)
+[   31.548187] temp:39
+[   31.608548] store_moto: set moto pwm (0) 
+[   32.294740] set_par(0)
+[   33.548113] temp:41
+[   35.548093] temp:41
+[   37.548120] temp:41
+[   39.548078] temp:41
+[   41.548122] temp:42
+[   43.548073] temp:41
+[   44.756420] [atc260x_set_charger_current]the current set to be:4(500)(old=1000)
+[   45.548098] temp:41
+[   46.813980] [atc260x_set_charger_current]the current set to be:1(100)(old=500)
+[   47.548058] temp:41
+[   48.374501] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[   49.548083] temp:41
+[   51.548104] temp:42
+[   53.548102] temp:42
+[   55.548244] temp:41
+[   57.548435] temp:42
+[   59.548043] temp:42
+[   61.548098] temp:42
+[   63.548065] temp:41
+[   65.548012] temp:40
+[   67.548088] temp:42
+[   69.548050] temp:42
+[   71.548110] temp:42
+[   73.548030] temp:42
+[   75.548060] temp:43
+[   77.548080] temp:43
+[   79.548078] temp:43
+[   81.548124] temp:43
+[   83.548098] temp:42
+[   85.548277] temp:41
+[   87.548101] temp:42
+[   89.548065] temp:42
+[   91.548100] temp:41
+[   93.548080] temp:41
+[   95.548244] temp:41
+[   97.548019] temp:42
+[   99.548073] temp:42
+[  100.478773] [atc260x_set_charger_current]the current set to be:4(500)(old=1000)
+[  101.548108] temp:40
+[  102.537258] [atc260x_set_charger_current]the current set to be:1(100)(old=500)
+[  103.548326] temp:42
+[  104.095562] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[  105.548495] temp:41
+[  107.548091] temp:42
+[  109.548153] temp:41
+[  111.548154] temp:42
+[  113.548090] temp:41
+[  115.548094] temp:42
+[  117.548049] temp:42
+[  119.548119] temp:42
+[  121.548112] temp:41
+[  123.548075] temp:42
+[  125.548159] temp:42
+[  127.548120] temp:42
+[  129.548097] temp:40
+[  131.548107] temp:41
+[  133.548330] temp:42
+[  135.548039] temp:42
+[  137.548120] temp:42
+[  139.548038] temp:42
+[  141.548171] temp:42
+[  143.548016] temp:42
+[  145.548089] temp:42
+[  147.548053] temp:42
+[  149.548189] temp:42
+[  151.548040] temp:42
+[  153.548100] temp:42
+[  155.548033] temp:42
+[  157.548158] temp:42
+[  159.548064] temp:42
+[  161.548146] temp:42
+[  163.548347] temp:42
+[  165.548069] temp:42
+[  166.558509] [atc260x_set_charger_current]the current set to be:4(500)(old=1000)
+[  167.548132] temp:42
+[  168.614637] [atc260x_set_charger_current]the current set to be:1(100)(old=500)
+[  169.548031] temp:42
+[  170.173629] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[  171.548055] temp:42
+[  173.548113] temp:43
+[  175.548015] temp:43
+[  177.548045] temp:43
+[  179.548130] temp:42
+[  181.548030] temp:43
+[  183.548537] temp:42
+[  185.548088] temp:42
+[  187.548132] temp:43
+[  189.548129] temp:43
+[  191.548180] temp:43
+[  193.548122] temp:43
+[  195.548050] temp:43
+[  197.548063] temp:42
+[  199.548071] temp:42
+[  201.548030] temp:42
+[  203.548056] temp:43
+[  205.548039] temp:42
+[  207.548078] temp:42
+[  209.548195] temp:43
+[  211.548374] temp:43
+[  213.548002] temp:42
+[  215.548090] temp:43
+[  217.548147] temp:43
+[  219.548071] temp:43
+[  221.548123] temp:43
+[  222.318887] [atc260x_set_charger_current]the current set to be:4(500)(old=1000)
+[  223.548056] temp:43
+[  224.373389] [atc260x_set_charger_current]the current set to be:1(100)(old=500)
+[  225.548102] temp:43
+[  225.936844] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[  227.548025] temp:42
+[  229.548088] temp:42
+[  231.548022] temp:43
+[  233.548073] temp:42
+[  235.548017] temp:43
+[  237.548046] temp:43
+[  239.548224] temp:43
+[  241.548380] temp:43
+[  243.548128] temp:43
+[  245.548070] temp:43
+[  247.548036] temp:43
+[  249.548045] temp:43
+[  251.548101] temp:43
+[  253.548014] temp:43
+[  255.548132] temp:43
+[  257.548041] temp:43
+[  259.548123] temp:43
+[  261.548017] temp:43
+[  263.548142] temp:43
+[  265.548043] temp:43
+[  267.548072] temp:44
+[  269.548244] temp:43
+[  271.548421] temp:44
+[  273.548109] temp:43
+[  275.548066] temp:43
+[  277.548096] temp:43
+[  279.548057] temp:44
+[  281.548090] temp:43
+[  283.548075] temp:42
+[  285.548161] temp:43
+[  287.548085] temp:42
+[  288.409108] [atc260x_set_charger_current]the current set to be:4(500)(old=1000)
+[  289.547999] temp:43
+[  290.464911] [atc260x_set_charger_current]the current set to be:1(100)(old=500)
+[  291.548223] temp:43
+[  292.026781] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[  293.548022] temp:43
+[  295.548111] temp:43
+[  297.548084] temp:44
+[  299.548079] temp:43
+[  301.548000] temp:43
+[  303.548101] temp:43
+[  305.547993] temp:43
+[  307.548073] temp:42
+[  309.548114] temp:43
+[  311.548035] temp:43
+[  313.548106] temp:43
+[  315.548146] temp:44
+[  317.548261] temp:43
+[  319.548072] temp:43
+[  321.548029] temp:43
+[  323.548083] temp:43
+[  325.548040] temp:43
+[  327.548135] temp:44
+[  329.548033] temp:43
+[  331.548068] temp:43
+[  333.548039] temp:43
+[  335.548143] temp:43
+[  337.548011] temp:42
+[  339.548184] temp:43
+[  341.548052] temp:42
+[  343.548043] temp:43
+[  345.548121] temp:43
+[  347.548295] temp:44
+[  349.548487] temp:42
+[  351.547994] temp:43
+[  353.548052] temp:43
+[  354.479295] [atc260x_set_charger_current]the current set to be:4(500)(old=1000)
+[  355.548019] temp:41
+[  356.536618] [atc260x_set_charger_current]the current set to be:1(100)(old=500)
+[  357.548001] temp:43
+[  358.096206] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[  359.548134] temp:43
+[  361.548006] temp:43
+[  363.548024] temp:43
+[  365.548073] temp:42
+[  367.548008] temp:43
+[  369.548125] temp:43
+[  371.547993] temp:43
+[  373.548208] temp:43
+[  375.548135] temp:42
+[  377.548322] temp:43
+[  379.548103] temp:43
+[  381.548061] temp:43
+[  383.548121] temp:44
+[  385.548056] temp:43
+[  387.548062] temp:43
+[  389.548031] temp:43
+[  391.547965] temp:40
+[  393.548043] temp:40
+[  395.548321] temp:43
+[  397.548516] temp:43
+[  399.548022] temp:43
+[  401.548035] temp:43
+[  403.548088] temp:43
+[  405.548042] temp:43
+[  407.548122] temp:44
+[  409.548037] temp:43
+[  410.240557] [atc260x_set_charger_current]the current set to be:4(500)(old=1000)
+[  411.548101] temp:44
+[  412.294893] [atc260x_set_charger_current]the current set to be:1(100)(old=500)
+[  413.548054] temp:44
+[  413.853388] [atc260x_set_charger_current]the current set to be:8(1000)(old=100)
+[  415.548065] temp:44
+[  417.548013] temp:43
+[  419.548000] temp:43
