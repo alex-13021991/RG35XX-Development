@@ -1,0 +1,12 @@
+/sources/
+/build/
+/dist/
+/downloads/
+/logs/
+
+*.o
+*.a
+*.so
+*.so.*
+*.log
+__pycache__/
