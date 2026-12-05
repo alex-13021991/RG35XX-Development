@@ -123,3 +123,13 @@ The SDL2 library is unchanged.
 
 Добавлен тест многопроходного аппаратного
 рендеринга с использованием FBO.
+
+## Release 0.1.0
+
+- Runtime: private SDL2 library for native ports.
+- SDK: library, headers and relocatable pkg-config file.
+- Test: complete installable hardware test package.
+
+Previous development archives remain available.
+
+Target firmware: GarlicOS Enhanced 1.4.9-0.4.
