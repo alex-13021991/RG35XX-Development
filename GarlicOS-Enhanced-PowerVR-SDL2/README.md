@@ -39,3 +39,10 @@ The SDL2 backend itself is under development.
 The first target application is Jazz2 Resurrection.
 
 The original system SDL2 and RetroArch remain unchanged.
+
+## Download precompiled tests
+
+- [PowerVR Direct Test 0.1.0](releases/PowerVR-Direct-Test-0.1.0.zip?raw=true)
+- [SDL2 PowerVR Test 0.1.0-dev](releases/SDL2-PowerVR-Test-0.1.0-dev.zip?raw=true)
+- [Installation instructions (EN/RU)](releases/README.md)
+- [SHA256 checksums](releases/SHA256SUMS)
