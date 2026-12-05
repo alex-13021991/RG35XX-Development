@@ -54,3 +54,12 @@ The original system SDL2 and RetroArch remain unchanged.
 
 Hardware accelerated rendering:
 1024 alpha-blended sprites at 60.46 FPS.
+
+### Updated test package r3
+
+- [Download Motion, Sprite and FBO Tests](releases/SDL2-PowerVR-Test-0.1.0-dev-r3.zip?raw=true)
+- [FBO Test results](docs/test-results/0.1.0-dev-fbo.md)
+
+Hardware multipass rendering:
+four intermediate passes at 60.46 FPS,
+eight intermediate passes at 44.50 FPS.

@@ -104,3 +104,22 @@ The SDL2 library is unchanged.
 Добавлен тест аппаратной отрисовки спрайтов.
 При 1024 спрайтах достигнуто 60,46 FPS.
 Версия библиотеки SDL2 не изменена.
+
+## SDL2 PowerVR Test r3
+
+Includes Motion, Sprite and FBO Tests.
+
+FBO Test verifies hardware render targets and
+multipass rendering using two 640x480 textures.
+
+Results with 256 sprites:
+
+- 1 intermediate pass: 60.15 FPS
+- 2 intermediate passes: 60.47 FPS
+- 4 intermediate passes: 60.46 FPS
+- 8 intermediate passes: 44.50 FPS
+
+The SDL2 library is unchanged.
+
+Добавлен тест многопроходного аппаратного
+рендеринга с использованием FBO.
