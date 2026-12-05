@@ -89,3 +89,18 @@ SDL2 с собственным видеодрайвером PowerVR.
 Штатная SDL2 и RetroArch не изменяются.
 
 Журналы сохраняются в соответствующих каталогах CFW.
+
+## SDL2 PowerVR Test r2
+
+Includes Motion Test and Sprite Test.
+
+Sprite Test: 64, 256, 512 and 1024
+alpha-blended sprites using hardware OpenGL ES 2.0.
+
+1024 sprites: 60.46 FPS / 61915 sprites per second.
+
+The SDL2 library is unchanged.
+
+Добавлен тест аппаратной отрисовки спрайтов.
+При 1024 спрайтах достигнуто 60,46 FPS.
+Версия библиотеки SDL2 не изменена.

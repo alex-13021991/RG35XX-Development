@@ -46,3 +46,11 @@ The original system SDL2 and RetroArch remain unchanged.
 - [SDL2 PowerVR Test 0.1.0-dev](releases/SDL2-PowerVR-Test-0.1.0-dev.zip?raw=true)
 - [Installation instructions (EN/RU)](releases/README.md)
 - [SHA256 checksums](releases/SHA256SUMS)
+
+### Updated test package r2
+
+- [Download Motion and Sprite Tests](releases/SDL2-PowerVR-Test-0.1.0-dev-r2.zip?raw=true)
+- [Sprite Test results](docs/test-results/0.1.0-dev-sprite.md)
+
+Hardware accelerated rendering:
+1024 alpha-blended sprites at 60.46 FPS.
